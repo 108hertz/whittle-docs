@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Get Whittle</title>
+  <meta name="description" content="Whittle installs, hosts and runs HTML apps offline on your phone. Get it on the App Store or Google Play." />
+  <link rel="canonical" href="https://108hertz.github.io/whittle-docs/get/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Get Whittle" />
+  <meta property="og:description" content="One home for every app that matters the most. Import, host and launch HTML apps on your phone." />
+  <meta property="og:url" content="https://108hertz.github.io/whittle-docs/get/" />
+  <meta property="og:image" content="https://108hertz.github.io/whittle-docs/assets/img/og-1200x630.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!--
+    The share link the app sends ("Share Whittle" in Settings, "Share" on an app). One URL for
+    every friend: a phone that already has Whittle opens it; otherwise iOS goes to the App Store and
+    Android to Google Play; anything else (desktop, unknown) sees both buttons. Lives one level
+    down, so links are absolute and styles are inlined.
+    Keep the store URLs in sync with the app's ConfigLinks, and the open link with AppDeepLink:
+    whittle://app/ with no id only brings Whittle forward, in every released version.
+    /get/?import (the link sent with a shared app) opens whittle://import instead: Whittle's
+    import page, ready for the attached file.
+  -->
+  <script>
+    (function () {
+      var ios = "https://apps.apple.com/app/id6796012035";
+      var android = "https://play.google.com/store/apps/details?id=app.whittle";
+      var host = /[?&]import\b/.test(location.search) ? "import" : "app/";
+      var openApp = "whittle://" + host;
+      var ua = navigator.userAgent || "";
+      // iPadOS reports itself as a Mac; a touch screen gives it away.
+      var isIos = /iPhone|iPad|iPod/i.test(ua) ||
+        (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+      var isAndroid = /Android/i.test(ua);
+      if (!isIos && !isAndroid) return;
+      var store = isIos ? ios : android;
+
+      // If the app opened, this page goes to the background; don't send the user to the store
+      // behind its back.
+      var left = false;
+      function gone() { left = true; }
+      document.addEventListener("visibilitychange", function () { if (document.hidden) gone(); });
+      window.addEventListener("pagehide", gone);
+      window.addEventListener("blur", gone);
+
+      if (isAndroid) {
+        // Chrome resolves this itself: opens Whittle when installed, else the fallback URL.
+        location.href = "intent://" + host + "#Intent;scheme=whittle;package=app.whittle;" +
+          "S.browser_fallback_url=" + encodeURIComponent(android) + ";end";
+      } else {
+        // iOS has no fallback built in. Try the app; if nothing took over, go to the App Store.
+        location.href = openApp;
+      }
+      // Covers iOS without the app, and in-app browsers that ignore intent:// links.
+      setTimeout(function () { if (!left && !document.hidden) location.replace(store); }, 1500);
+    })();
+  </script>
+
+  <style>
+    :root { --primary:#2A2D66; --accent:#D9793C; --bg:#f5f7fc; --surface:#fff; --muted:#6b7280; --border:rgba(42,45,102,.10); }
+    *, *::before, *::after { box-sizing: border-box }
+    body {
+      margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+      padding: 24px 16px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6; color: #1e2035; background: var(--bg); -webkit-font-smoothing: antialiased;
+    }
+    .card {
+      width: 100%; max-width: 420px; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; padding: 32px 24px; text-align: center;
+      box-shadow: 0 4px 16px rgba(42,45,102,.10), 0 2px 6px rgba(42,45,102,.07);
+    }
+    img.mark { width: 56px; height: 56px }
+    h1 { margin: 12px 0 4px; font-size: 1.6rem; color: var(--primary) }
+    p { margin: 0 0 24px; color: var(--muted) }
+    .btn {
+      display: block; margin: 0 0 12px; padding: 12px 16px; border-radius: 12px;
+      background: var(--primary); color: #fff; font-weight: 600; text-decoration: none;
+    }
+    .btn:hover { background: #3b3f8a }
+    .more { display: inline-block; margin-top: 8px; color: var(--accent); text-decoration: none; font-weight: 500 }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <img class="mark" src="https://108hertz.github.io/whittle-docs/assets/img/whittle-rings.svg" alt="" />
+    <h1>Get Whittle</h1>
+    <p>Import. Host. Launch! Your HTML apps, installed and running offline on your phone.</p>
+    <a class="btn" href="https://apps.apple.com/app/id6796012035">Download on the App Store</a>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=app.whittle">Get it on Google Play</a>
+    <a class="more" href="https://108hertz.github.io/whittle-docs/">Learn more about Whittle</a>
+  </main>
+</body>
+</html>
