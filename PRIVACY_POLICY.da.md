@@ -1,0 +1,121 @@
+# Privatlivspolitik
+
+**Ikrafttrædelsesdato:** 30. juli 2026
+
+*Dette er en oversættelse, der stilles til rådighed for nemheds skyld. Hvis den afviger fra den [engelske version](PRIVACY_POLICY.html), har den engelske version forrang.*
+
+Whittle ("appen", "vi") er bygget op omkring et enkelt princip: **dit arbejde forbliver på din enhed.** Der er ingen konti, ingen synkronisering til skyen og ingen servere hos os, der nogensinde ser de apps, du bygger.
+
+For at holde appen kørende indsamler vi en lille mængde **anonyme brugs- og nedbrudsdata**. Denne politik forklarer præcis, hvad det er, hvad det ikke er, og hvem der modtager det.
+
+## Kort fortalt
+
+| | |
+|---|---|
+| **Dine apps, deres kode og deres data** | Forbliver på din enhed. Vi modtager dem aldrig. |
+| **Anonyme brugs- og nedbrudsdata** | Indsamles via Google Firebase, så vi kan se, hvilke skærme der bruges, og rette nedbrud. |
+| **Konti, navne, e-mail, kontakter, placering, annoncer** | Indsamles ikke. Ingen annoncering, intet salg af data, ingen profilering af brugere. |
+
+## Hvad der forbliver på din enhed
+
+Alt, hvad du opretter i Whittle — de apps, du bygger eller importerer, deres kode (HTML, CSS, JavaScript), alle data, som disse apps gemmer, dit bibliotek og dine indstillinger — gemmes **lokalt i appens private lager**. Vi ser det aldrig, og det uploades aldrig.
+
+Fordi dit arbejde kun findes på din enhed:
+
+- Når du sletter appen, slettes dine apps og deres data.
+- Vi kan ikke gendanne dine data for dig, fordi vi aldrig har haft dem.
+- Hvis du vil flytte dit arbejde til en anden enhed, skal du selv eksportere eller dele det.
+
+De apps, du installerer, leveres til Whittles indbyggede visning af en **lokal forhåndsvisningsserver, der kun kører inde i appen** (`127.0.0.1`). Den kan ikke nås fra internettet og sender intet nogen steder hen.
+
+## Hvad vi indsamler
+
+### Brugsanalyse (Google Analytics for Firebase)
+
+Whittle bruger Google Analytics for Firebase til at forstå, hvordan appen bruges samlet set — hvilke skærme folk når frem til, og om en udgivelse har ødelagt noget. Dataene er knyttet til et tilfældigt genereret **app-instans-id**, ikke til dig.
+
+Følgende registreres:
+
+- **Skærmvisninger** — navnet på den skærm, du navigerer til (for eksempel "Mine apps", "Ny app", "Indstillinger"). Kun skærmnavne; aldrig indholdet af dine apps.
+- **Notifikationshændelser** — når en kampagnenotifikation fra os modtages eller åbnes, sammen med den destination i appen, som den peger på.
+- **Standardhændelser i Firebase** — første åbning, appopdateringer, sessionsstart og sessionslængde.
+- **Enheds- og appkontekst**, som indsamles automatisk af Firebase SDK — enhedsmodel, styresystemversion, appversion, sprog og et omtrentligt land eller en omtrentlig region udledt af din IP-adresse.
+
+Vi angiver **ingen** brugerdefinerede brugeregenskaber, og vi indsamler ikke et annoncerings-id. Whittle beder ikke om tilladelse via App Tracking Transparency på iOS, sporer dig ikke på tværs af andre apps eller websteder og viser ingen annoncer.
+
+### Nedbrudsrapporter (Firebase Crashlytics)
+
+Når Whittle går ned eller støder på en intern fejl, opretter Crashlytics en rapport, så vi kan rette fejlen. En rapport indeholder stakspor (stack trace), app- og styresystemversion, enhedens tilstand på tidspunktet for nedbruddet, et tilfældigt genereret Crashlytics-installations-id samt Whittles egne seneste advarsels- og fejllinjer fra loggen som såkaldte breadcrumbs.
+
+Disse breadcrumbs er diagnostiske meddelelser skrevet af Whittle, ikke dit indhold. De kan dog nævne det interne id eller lagringsstien for en app, du har installeret, eller gengive en fejlmeddelelse fra den pågældende apps egen JavaScript. Vi uploader aldrig koden til de apps, du bygger, de data, de gemmer, eller de prompts, du skriver.
+
+### Pushnotifikationer (Firebase Cloud Messaging)
+
+Hvis du tillader notifikationer, registrerer din enhed sig hos Firebase Cloud Messaging og modtager et **registreringstoken** fra Google, så vi kan sende lejlighedsvise meddelelser om appen. Tokenet identificerer en installation på en enhed, ikke en person; vi uploader det ikke til nogen af vores servere, og vi opbygger ikke målgrupper ud fra det. Kampagnenotifikationer sendes til alle (eller til et bredt segment), aldrig til en enkelt person.
+
+Notifikationer, som **apps, du bygger**, planlægger, er noget andet: Det er lokale påmindelser, der leveres af din enheds eget styresystem. Der er ingen servere involveret, og intet forlader din enhed. Du kan til enhver tid tilbagekalde tilladelsen til notifikationer i systemindstillingerne.
+
+### Sådan slår du det fra
+
+Der er i øjeblikket ingen kontakt i appen til at deaktivere analyse eller nedbrudsrapportering. Afinstallation af Whittle stopper det hele. Hvis du ønsker data knyttet til din installation slettet, kan du [kontakte os](#contact) — se [Dine rettigheder](#your-rights) nedenfor om, hvad vi kan og ikke kan gøre med pseudonyme data.
+
+## Hvad vi aldrig indsamler
+
+- Intet navn, ingen e-mailadresse, intet telefonnummer og ingen konto af nogen art — der er ingen tilmelding.
+- Ingen præcis placering, kontakter, fotos, kalender- eller mikrofondata.
+- Intet indhold fra de apps, du bygger, de prompts, du skriver, eller de data, dine apps gemmer.
+- Intet annoncerings-id, ingen sporing på tværs af apps eller websteder, ingen annoncenetværk.
+- Vi sælger eller deler ikke personoplysninger, og vi bruger ikke dine data til at træne AI-modeller.
+
+## Andre tjenester, og hvornår de bruges
+
+### AI-assistenter, du selv vælger
+
+Whittle kan overdrage en prompt til at bygge en app til en tredjeparts AI-chatassistent, som du allerede har (for eksempel ChatGPT, Claude, Gemini, Perplexity, Copilot eller Poe), og lade dig indsætte resultatet igen. Hvis du bruger dette arbejdsforløb, sendes prompten og eventuel kode, du deler, til den pågældende tjeneste **af dig, gennem deres app**, i henhold til **deres** vilkår og privatlivspolitik. Vi driver eller kontrollerer ikke disse tjenester og modtager intet fra dem.
+
+### Feedbackformular
+
+"Send feedback" åbner en Google Form i din browser. Alt, hvad du skriver der — herunder eventuelle kontaktoplysninger, du vælger at oplyse — sendes til os via Google Forms og er underlagt Googles privatlivspolitik. Undlad venligst at medtage adgangskoder eller API-nøgler.
+
+### Apps, du installerer
+
+En app, du bygger eller importerer, kører i en isoleret webvisning (sandbox) og kan foretage sine egne netværksanmodninger, hvis dens kode gør det. Whittle overvåger, videresender eller logger ikke denne trafik — men kan heller ikke stå inde for den. Gennemgå kode fra en AI eller en tredjepart, før du installerer den.
+
+### Oversigt
+
+| Tjeneste | Hvornår den bruges | Hvad den modtager |
+|---|---|---|
+| Google Analytics for Firebase | Altid, mens appen kører | Anonyme brugshændelser, enheds-/appkontekst, omtrentlig region ud fra IP |
+| Firebase Crashlytics | Ved et nedbrud eller en intern fejl | Stakspor, enhedens tilstand, breadcrumbs fra appens log, installations-id |
+| Firebase Cloud Messaging | Hvis du tillader notifikationer | Et registreringstoken for enheden |
+| Google Forms | Kun hvis du sender feedback | Det, du skriver i formularen |
+| Eksterne AI-assistenter | Kun hvis du bruger AI-arbejdsforløbet | Det, du selv deler med dem |
+| Google Play / Apple App Store | Installation og opdatering af appen | Underlagt Googles og Apples egne politikker |
+
+## Hvor dataene sendes hen, og hvor længe de opbevares
+
+Analyse- og nedbrudsdata behandles af **Google LLC** som vores tjenesteudbyder på Googles infrastruktur, som kan omfatte servere uden for dit land. Googles behandling er beskrevet i [Firebases dokumentation om privatliv](https://firebase.google.com/support/privacy) og [Googles privatlivspolitik](https://policies.google.com/privacy).
+
+- Analysedata opbevares i den periode, der er angivet i vores Firebase-projekt, i overensstemmelse med Googles standardopbevaringsperiode for data om app-instanser.
+- Nedbrudsrapporter opbevares af Crashlytics i ca. 90 dage.
+- Samlede statistikker, der ikke kan identificere nogen, kan opbevares længere.
+
+Hvis du befinder dig i EØS eller Storbritannien, er vores retsgrundlag for at indsamle anonyme brugs- og nedbrudsdata vores **legitime interesse** i at holde Whittle stabil og forbedre den (Art. 6(1)(f) GDPR / databeskyttelsesforordningen).
+
+## Dine rettigheder {#your-rights}
+
+Afhængigt af hvor du bor, kan du have ret til indsigt i, berigtigelse og sletning af dine personoplysninger, ret til at gøre indsigelse mod behandlingen af dem samt ret til at indgive en klage til din databeskyttelsesmyndighed.
+
+Bemærk venligst, at alt det, der er beskrevet ovenfor, er **pseudonymt**: Det er knyttet til et tilfældigt installations-id, og vi har ingen mulighed for at forbinde det med dig som person, så vi kan normalt ikke finde "dine" registreringer ud fra en e-mailadresse alene. Hvis du kontakter os med oplysninger om din installation, gør vi, hvad vi kan, og du kan altid stoppe al indsamling ved at afinstallere appen.
+
+## Børns privatliv
+
+Whittle er ikke rettet mod børn under 13 år (eller den tilsvarende minimumsalder, hvor du bor), og vi indsamler ikke bevidst personoplysninger fra dem. Hvis du mener, at et barn har givet os personoplysninger, så kontakt os, og vi sletter det, vi kan.
+
+## Ændringer af denne politik
+
+Hvis Whittles databehandlingspraksis ændres, opdaterer vi denne politik og dens ikrafttrædelsesdato, før ændringen udgives. Væsentlige ændringer vil også fremgå af appens udgivelsesnoter.
+
+## Kontakt {#contact}
+
+Spørgsmål om denne politik eller en anmodning vedrørende privatliv: **1008hertz@gmail.com** eller via vores [supportside](SUPPORT.da.html).

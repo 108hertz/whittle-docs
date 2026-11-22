@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="${if(lang)}${lang}${else}en${endif}">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
@@ -20,6 +20,21 @@
   <main class="content" role="main">
     $body$
   </main>
+
+$if(page)$
+  <nav class="lang-nav" aria-label="Language">
+    <a href="$page$.html" hreflang="en">English</a>
+    <a href="$page$.da.html" hreflang="da">Dansk</a>
+    <a href="$page$.de.html" hreflang="de">Deutsch</a>
+    <a href="$page$.es.html" hreflang="es">Español</a>
+    <a href="$page$.fil.html" hreflang="fil">Filipino</a>
+    <a href="$page$.fr.html" hreflang="fr">Français</a>
+    <a href="$page$.no.html" hreflang="no">Norsk</a>
+    <a href="$page$.ru.html" hreflang="ru">Русский</a>
+    <a href="$page$.sv.html" hreflang="sv">Svenska</a>
+    <a href="$page$.tr.html" hreflang="tr">Türkçe</a>
+  </nav>
+$endif$
 
   <footer class="site-footer" role="contentinfo">
     <div class="footer-inner">

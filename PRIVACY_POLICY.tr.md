@@ -1,0 +1,121 @@
+# Gizlilik Politikası
+
+**Yürürlük tarihi:** 30 Temmuz 2026
+
+*Bu çeviri kolaylık sağlamak amacıyla sunulmaktadır. [İngilizce sürüm](PRIVACY_POLICY.html) ile arasında bir farklılık bulunması hâlinde İngilizce sürüm esas alınır.*
+
+Whittle ("uygulama", "biz") basit bir ilke üzerine kurulmuştur: **çalışmalarınız cihazınızda kalır.** Hesap yoktur, bulut eşitlemesi yoktur ve oluşturduğunuz uygulamaları gören, bize ait hiçbir sunucu yoktur.
+
+Uygulamanın çalışmaya devam etmesi için az miktarda **anonim kullanım ve çökme verisi** topluyoruz. Bu politika, bu verilerin tam olarak ne olduğunu, ne olmadığını ve kimlere ulaştığını açıklar.
+
+## Kısaca
+
+| | |
+|---|---|
+| **Uygulamalarınız, kodları ve verileri** | Cihazınızda kalır. Bize hiçbir zaman ulaşmaz. |
+| **Anonim kullanım ve çökme verileri** | Hangi ekranların kullanıldığını görebilmek ve çökmeleri giderebilmek için Google Firebase aracılığıyla toplanır. |
+| **Hesaplar, adlar, e-posta, kişiler, konum, reklamlar** | Toplanmaz. Reklam yoktur, veri satışı yoktur, kullanıcı profili oluşturma yoktur. |
+
+## Cihazınızda kalanlar
+
+Whittle'da oluşturduğunuz her şey — oluşturduğunuz veya içe aktardığınız uygulamalar, bunların kodu (HTML, CSS, JavaScript), bu uygulamaların kaydettiği tüm veriler, kitaplığınız ve ayarlarınız — **yerel olarak, uygulamanın özel depolama alanında** saklanır. Bunları hiçbir zaman görmeyiz ve hiçbir zaman karşıya yüklenmezler.
+
+Çalışmalarınız yalnızca cihazınızda bulunduğundan:
+
+- Uygulamayı silmek, uygulamalarınızı ve verilerini de siler.
+- Verilerinizi sizin için kurtaramayız, çünkü bu veriler hiçbir zaman bizde olmamıştır.
+- Çalışmalarınızı başka bir cihaza taşımak için bunları kendiniz dışa aktarmanız veya paylaşmanız gerekir.
+
+Yüklediğiniz uygulamalar, Whittle'ın yerleşik görüntüleyicisine **uygulamanın içinde çalışan ve yalnızca yerel olan bir önizleme sunucusu** (`127.0.0.1`) tarafından sunulur. Bu sunucuya internetten erişilemez ve hiçbir yere hiçbir şey göndermez.
+
+## Topladıklarımız
+
+### Kullanım analizi (Google Analytics for Firebase)
+
+Whittle, uygulamanın toplu olarak nasıl kullanıldığını — kullanıcıların hangi ekranlara ulaştığını ve bir sürümün bir şeyi bozup bozmadığını — anlamak için Google Analytics for Firebase'i kullanır. Bu veriler size değil, rastgele oluşturulan bir **uygulama örneği kimliğine** bağlıdır.
+
+Kaydedilenler:
+
+- **Ekran görüntülemeleri** — gittiğiniz ekranın adı (örneğin "Kitaplık", "Oluştur", "Ayarlar"). Yalnızca ekran adları; uygulamalarınızın içeriği hiçbir zaman kaydedilmez.
+- **Bildirim olayları** — tarafımızdan gönderilen bir kampanya bildiriminin alınması veya açılması ile birlikte, bildirimin yönlendirdiği uygulama içi hedef.
+- **Standart Firebase olayları** — ilk açılış, uygulama güncellemeleri, oturum başlangıçları ve oturum süresi.
+- **Cihaz ve uygulama bağlamı** — Firebase SDK'sı tarafından otomatik olarak toplanan cihaz modeli, işletim sistemi sürümü, uygulama sürümü, dil ve IP adresinizden türetilen yaklaşık ülke veya bölge.
+
+Herhangi bir özel kullanıcı özelliği **tanımlamıyoruz** ve reklam kimliği toplamıyoruz. Whittle, iOS'ta Uygulama İzleme Şeffaflığı (App Tracking Transparency) izni istemez, sizi diğer uygulamalar veya web siteleri genelinde izlemez ve reklam göstermez.
+
+### Çökme raporları (Firebase Crashlytics)
+
+Whittle çöktüğünde veya dahili bir hatayla karşılaştığında, sorunu giderebilmemiz için Crashlytics bir rapor oluşturur. Rapor; yığın izini (stack trace), uygulama ve işletim sistemi sürümünü, çökme anındaki cihaz durumunu, rastgele oluşturulan bir Crashlytics kurulum kimliğini ve iz kayıtları (breadcrumb) olarak Whittle'ın kendi son uyarı ve hata günlüğü satırlarını içerir.
+
+Bu iz kayıtları, sizin içeriğiniz değil, Whittle tarafından yazılan tanılama mesajlarıdır. Ancak bunlar, yüklediğiniz bir uygulamanın dahili tanımlayıcısından veya depolama yolundan söz edebilir ya da o uygulamanın kendi JavaScript kodunun ürettiği bir hata mesajını tekrarlayabilir. Oluşturduğunuz uygulamaların kodunu, bu uygulamaların depoladığı verileri veya yazdığınız istemleri hiçbir zaman karşıya yüklemeyiz.
+
+### Anlık bildirimler (Firebase Cloud Messaging)
+
+Bildirimlere izin verirseniz, uygulamayla ilgili ara sıra duyurular gönderebilmemiz için cihazınız Firebase Cloud Messaging'e kaydolur ve Google'dan bir **kayıt belirteci** alır. Bu belirteç bir kişiyi değil, bir cihaz kurulumunu tanımlar; belirteci bize ait herhangi bir sunucuya yüklemeyiz ve bu belirteçten hedef kitleler oluşturmayız. Kampanya bildirimleri herkese (veya geniş bir kesime) gönderilir, hiçbir zaman tek bir kişiye gönderilmez.
+
+**Oluşturduğunuz uygulamaların** planladığı bildirimler ise ayrı bir konudur: bunlar, cihazınızın kendi işletim sistemi tarafından iletilen yerel hatırlatıcılardır. Hiçbir sunucu devreye girmez ve hiçbir şey cihazınızdan çıkmaz. Bildirim iznini dilediğiniz zaman sistem ayarlarından geri alabilirsiniz.
+
+### Kapatma
+
+Şu anda analizi veya çökme raporlamasını devre dışı bırakmaya yarayan bir uygulama içi anahtar bulunmamaktadır. Whittle'ı kaldırmak tüm veri toplamayı durdurur. Kurulumunuzla ilişkili verilerin silinmesini istiyorsanız [bizimle iletişime geçin](#contact) — takma adlı (pseudonim) verilerle neler yapabileceğimizi ve neler yapamayacağımızı öğrenmek için aşağıdaki [Haklarınız](#your-rights) bölümüne bakın.
+
+## Hiçbir zaman toplamadıklarımız
+
+- Ad, e-posta adresi, telefon numarası veya herhangi bir türde hesap yoktur — kayıt olma yoktur.
+- Kesin konum, kişiler, fotoğraflar, takvim veya mikrofon verisi yoktur.
+- Oluşturduğunuz uygulamaların içeriği, yazdığınız istemler veya uygulamalarınızın depoladığı veriler yoktur.
+- Reklam kimliği yoktur, uygulamalar veya siteler arası izleme yoktur, reklam ağı yoktur.
+- Kişisel bilgileri satmayız veya paylaşmayız ve verilerinizi yapay zekâ modellerini eğitmek için kullanmayız.
+
+## Diğer hizmetler ve ne zaman kullanıldıkları
+
+### Seçtiğiniz yapay zekâ asistanları
+
+Whittle, uygulama oluşturma istemini halihazırda kullandığınız üçüncü taraf bir yapay zekâ sohbet asistanına (örneğin ChatGPT, Claude, Gemini, Perplexity, Copilot veya Poe) aktarabilir ve sonucu geri yapıştırmanıza olanak tanır. Bu iş akışını kullanırsanız, istem ve paylaştığınız tüm kodlar o hizmete **sizin tarafınızdan, o hizmetin uygulaması aracılığıyla** ve **o hizmetin** koşulları ile gizlilik politikası kapsamında gönderilir. Bu hizmetleri işletmeyiz, kontrol etmeyiz ve onlardan hiçbir şey almayız.
+
+### Geri bildirim formu
+
+"Geri bildirim gönder", tarayıcınızda bir Google Form açar. Oraya yazdığınız her şey — vermeyi seçtiğiniz iletişim bilgileri de dahil — Google Forms aracılığıyla bize iletilir ve Google'ın gizlilik politikasına tabidir. Lütfen parola veya API anahtarı eklemeyin.
+
+### Yüklediğiniz uygulamalar
+
+Oluşturduğunuz veya içe aktardığınız bir uygulama, korumalı alanda (sandbox) çalışan bir web görünümünde yürütülür ve kodu bunu gerektiriyorsa kendi ağ isteklerini yapabilir. Whittle bu trafiği izlemez, bir ara sunucu üzerinden geçirmez veya günlüğe kaydetmez — ancak bu trafiğin güvenilirliğine de kefil olamaz. Yapay zekâdan veya üçüncü bir taraftan gelen kodu yüklemeden önce inceleyin.
+
+### Özet
+
+| Hizmet | Ne zaman kullanılır | Ne alır |
+|---|---|---|
+| Google Analytics for Firebase | Her zaman, uygulama çalışırken | Anonim kullanım olayları, cihaz/uygulama bağlamı, IP'den türetilen yaklaşık bölge |
+| Firebase Crashlytics | Bir çökme veya dahili hata olduğunda | Yığın izi, cihaz durumu, uygulama günlüğü iz kayıtları, kurulum kimliği |
+| Firebase Cloud Messaging | Bildirimlere izin verirseniz | Bir cihaz kayıt belirteci |
+| Google Forms | Yalnızca geri bildirim gönderirseniz | Forma yazdığınız her şey |
+| Harici yapay zekâ asistanları | Yalnızca yapay zekâ iş akışını kullanırsanız | Onlarla bizzat sizin paylaştığınız her şey |
+| Google Play / Apple App Store | Uygulamanın yüklenmesi ve güncellenmesi | Google'ın ve Apple'ın kendi politikalarına tabidir |
+
+## Verilerin nereye gittiği ve ne kadar süre saklandığı
+
+Analiz ve çökme verileri, hizmet sağlayıcımız olarak **Google LLC** tarafından, ülkeniz dışındaki sunucuları da içerebilen Google altyapısında işlenir. Google'ın verileri nasıl işlediği [Firebase gizlilik belgelerinde](https://firebase.google.com/support/privacy) ve [Google'ın gizlilik politikasında](https://policies.google.com/privacy) açıklanmaktadır.
+
+- Analiz verileri, Google'ın uygulama örneği verileri için varsayılan saklama süresine uygun olarak, Firebase projemizde belirlenen süre boyunca saklanır.
+- Çökme raporları Crashlytics tarafından yaklaşık 90 gün boyunca saklanır.
+- Toplulaştırılmış ve kimlik belirlemeyen istatistikler daha uzun süre saklanabilir.
+
+AEA'da (Avrupa Ekonomik Alanı) veya Birleşik Krallık'ta bulunuyorsanız, anonim kullanım ve çökme verilerini toplamamızın hukuki dayanağı, Whittle'ı istikrarlı tutma ve geliştirme konusundaki **meşru menfaatimizdir** (GDPR Madde 6(1)(f)).
+
+## Haklarınız {#your-rights}
+
+Yaşadığınız yere bağlı olarak, kişisel verilerinize erişme, bunları düzeltme, silme veya işlenmesine itiraz etme ve veri koruma otoritenize şikâyette bulunma hakkına sahip olabilirsiniz.
+
+Lütfen yukarıda açıklanan her şeyin **takma adlı (pseudonim)** olduğunu unutmayın: bu veriler rastgele bir kurulum tanımlayıcısına bağlıdır ve bunları kişi olarak sizinle ilişkilendirmemizin hiçbir yolu yoktur; bu nedenle genellikle yalnızca bir e-posta adresinden yola çıkarak "sizin" kayıtlarınızı bulamayız. Kurulumunuzun ayrıntılarıyla bizimle iletişime geçerseniz elimizden geleni yaparız; ayrıca uygulamayı kaldırarak tüm veri toplamayı her zaman durdurabilirsiniz.
+
+## Çocukların gizliliği
+
+Whittle, 13 yaşın (veya yaşadığınız yerdeki eşdeğer asgari yaşın) altındaki çocuklara yönelik değildir ve bu çocuklardan bilerek kişisel veri toplamayız. Bir çocuğun bize kişisel veri sağladığını düşünüyorsanız bizimle iletişime geçin; silebildiğimiz her şeyi sileriz.
+
+## Bu politikadaki değişiklikler
+
+Whittle'ın veri uygulamaları değişirse, değişiklik yayına girmeden önce bu politikayı ve yürürlük tarihini güncelleriz. Önemli değişiklikler ayrıca uygulamanın sürüm notlarında da belirtilir.
+
+## İletişim {#contact}
+
+Bu politikayla ilgili sorular veya gizlilikle ilgili talepler için: **1008hertz@gmail.com** ya da [Destek sayfamız](SUPPORT.tr.html) aracılığıyla.

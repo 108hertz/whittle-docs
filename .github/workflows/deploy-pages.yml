@@ -50,7 +50,13 @@ jobs:
             base=$(basename "${f%.*}")
             title=$(sed -n 's/^# //p' "$f" | head -1)
             [ -n "$title" ] || title="$base"
-            pandoc "$f" --template=templates/page.html --metadata title="$title" -s -o "site/${base}.html"
+            # Translations are named PAGE.<lang>.md (e.g. PRIVACY_POLICY.de.md) and publish flat
+            # next to the English page as PAGE.<lang>.html, so the template's relative assets/...
+            # links still resolve. page/lang drive <html lang> and the language switcher.
+            page="${base%%.*}"
+            case "$base" in *.*) lang="${base#*.}" ;; *) lang=en ;; esac
+            pandoc "$f" --template=templates/page.html --metadata title="$title" \
+              --metadata page="$page" --metadata lang="$lang" -s -o "site/${base}.html"
           done
 
           # The hand-written marketing landing page is the site root. Only when it is missing do we

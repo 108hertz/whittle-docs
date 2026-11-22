@@ -1,0 +1,68 @@
+# Condiciones de uso
+
+**Fecha de entrada en vigor:** 30 de julio de 2026
+
+*Esta es una traducción que se ofrece por comodidad. En caso de discrepancia con la [versión en inglés](TERMS_OF_USE.html), prevalecerá la versión en inglés.*
+
+Las presentes Condiciones de uso («Condiciones») regulan el uso de la aplicación móvil Whittle («la aplicación»). Al instalar o utilizar Whittle, aceptas estas Condiciones. Si no estás de acuerdo con ellas, no utilices la aplicación.
+
+## 1. Qué es Whittle
+
+Whittle te permite crear pequeñas aplicaciones web (HTML, CSS y JavaScript) en tu dispositivo con la ayuda de asistentes de chat de IA. Todo lo que creas se almacena y se ejecuta localmente en tu dispositivo.
+
+## 2. Tu contenido
+
+- **Lo que creas es tuyo.** Las apps, el código y el contenido que creas en Whittle te pertenecen. No reclamamos ningún derecho sobre ellos.
+- **Eres responsable de lo que creas.** Te comprometes a no utilizar Whittle para crear o ejecutar contenido ilícito, que vulnere los derechos de terceros o que esté diseñado para causar daños a personas o dispositivos.
+- **Tus datos son responsabilidad tuya.** Whittle almacena tu trabajo únicamente en tu dispositivo y no dispone de copia de seguridad en la nube. Eres responsable de hacer copia de seguridad de todo lo que no quieras perder. Al desinstalar la aplicación se eliminan tus apps y sus datos.
+
+## 3. Contenido generado por IA
+
+Whittle admite flujos de trabajo con asistentes de IA de terceros. Reconoces que:
+
+- El código y el contenido generados por IA pueden ser **inexactos, incompletos o no funcionar**. Revisa lo que produzca la IA antes de confiar en ello.
+- Eres responsable de las apps que crees con ayuda de la IA, incluido asegurarte de que no vulneran derechos de terceros.
+- Si utilizas un asistente de IA externo (por ejemplo, ChatGPT, Claude o Gemini), el uso de ese servicio se rige por las condiciones de **ese proveedor**, no por estas Condiciones.
+
+## 4. Uso aceptable
+
+Te comprometes a no:
+
+- Utilizar la aplicación con fines ilícitos ni para crear contenido ilícito;
+- Intentar utilizar las apps que crees para eludir la seguridad del dispositivo, recopilar datos de otras personas o interferir con otro software;
+- Redistribuir la propia aplicación infringiendo las condiciones de la tienda de aplicaciones;
+- Presentar falsamente las apps que crees con Whittle como hechas o respaldadas por nosotros.
+
+## 5. Licencia
+
+Te concedemos una licencia personal, no exclusiva, intransferible y revocable para utilizar Whittle en dispositivos de tu propiedad o bajo tu control, de conformidad con estas Condiciones y con las normas aplicables de la tienda de aplicaciones (Google Play o Apple App Store).
+
+## 6. Servicios de terceros
+
+Whittle utiliza Google Firebase para la analítica de uso anónima, los informes de fallos y los anuncios sobre la aplicación. Solo se contacta con otros servicios de terceros cuando tú lo indicas; por ejemplo, al compartir una instrucción con un asistente de IA externo o al enviar comentarios. No somos responsables de la disponibilidad, el contenido ni las políticas de los servicios de terceros. Consulta la [Política de privacidad](PRIVACY_POLICY.es.html) para conocer en detalle qué recibe cada uno de ellos.
+
+## 7. Exención de garantías
+
+Whittle se proporciona **«tal cual» y «según disponibilidad»**, sin garantías de ningún tipo, expresas o implícitas, incluidas las de idoneidad para un fin determinado, comerciabilidad y no infracción. No garantizamos que la aplicación funcione sin interrupciones ni errores, ni que los resultados de la IA sean correctos o seguros de usar sin revisión.
+
+## 8. Limitación de responsabilidad
+
+En la máxima medida permitida por la ley, no seremos responsables de ningún daño indirecto, incidental, especial, consecuente o punitivo —incluida la pérdida de datos, el lucro cesante o los problemas en el dispositivo— derivado del uso de la aplicación, de las apps que crees con ella o del contenido generado por IA. Cuando la responsabilidad no pueda excluirse, se limitará al importe que hayas pagado por la aplicación (si lo hubiera).
+
+## 9. Cambios en la aplicación y en estas Condiciones
+
+Podemos actualizar la aplicación y estas Condiciones periódicamente. Los cambios sustanciales en las Condiciones se reflejarán mediante una nueva fecha de entrada en vigor al principio de este documento. El uso continuado de la aplicación una vez que los cambios entren en vigor constituye la aceptación de las Condiciones actualizadas.
+
+## 10. Terminación
+
+Puedes dejar de utilizar Whittle en cualquier momento desinstalándola. Podemos rescindir o suspender la licencia prevista en la sección 5 si incumples estas Condiciones.
+
+## 11. Legislación aplicable
+
+Estas Condiciones se rigen por las leyes del país de residencia del desarrollador, sin tener en cuenta las normas sobre conflicto de leyes, salvo cuando sea de aplicación la legislación imperativa de protección de los consumidores de tu país de residencia.
+
+## 12. Contacto
+
+Para preguntas sobre estas Condiciones: **1008hertz@gmail.com**.
+
+Consulta también nuestra [Política de privacidad](PRIVACY_POLICY.es.html) y nuestra [página de soporte](SUPPORT.es.html).
