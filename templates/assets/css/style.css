@@ -310,3 +310,37 @@ tbody tr:last-child td { border-bottom: none }
 }
 .lang-nav a { color: inherit; opacity: 0.7; text-decoration: none }
 .lang-nav a:hover { opacity: 1; text-decoration: underline }
+
+/* "Also available in <your language>" bar on English docs pages */
+.lang-offer {
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 16px;
+  padding: 12px 16px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 0.95rem;
+}
+.lang-offer[hidden] { display: none }
+.lang-offer-go {
+  color: #fff;
+  font-weight: 600;
+  background: var(--accent);
+  padding: 6px 14px;
+  border-radius: 999px;
+  text-decoration: none;
+}
+.lang-offer-go:hover { background: var(--accent-light) }
+.lang-offer-stay {
+  background: none;
+  border: 0;
+  color: rgba(255,255,255,0.8);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}

@@ -106,9 +106,22 @@ jobs:
             done
           }
 
-          add_aliases PRIVACY_POLICY privacy_policy privacy-policy privacy
-          add_aliases SUPPORT support help
-          add_aliases TERMS_OF_USE terms_of_use terms-of-use terms
+          # Lowercase pages are canonical. The SCREAMING_CASE names are what shipped first (in-app
+          # links of installed builds and earlier App Store submissions), so they must keep
+          # serving 200 forever — including the translated PAGE.<lang>.html spellings.
+          add_aliases privacy PRIVACY_POLICY privacy_policy privacy-policy
+          add_aliases support SUPPORT help
+          add_aliases terms TERMS_OF_USE terms_of_use terms-of-use
+          for pair in privacy:PRIVACY_POLICY support:SUPPORT terms:TERMS_OF_USE; do
+            lower="${pair%%:*}"; upper="${pair##*:}"
+            # /privacy and /privacy/ themselves
+            mkdir -p "site/${lower}"
+            write_redirect "site/${lower}/index.html" "../${lower}.html"
+            for t in site/${lower}.*.html; do
+              lang="${t#site/${lower}.}"; lang="${lang%.html}"
+              cp "$t" "site/${upper}.${lang}.html"
+            done
+          done
 
           # Served by Pages for any unmatched path, so a near-miss URL lands on a branded page
           # offering the real Privacy and Support links rather than GitHub's stock error screen.

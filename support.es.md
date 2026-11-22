@@ -56,4 +56,4 @@ No incluyas contraseñas ni claves de API en tu informe.
 
 ---
 
-Consulta también: [Política de privacidad](PRIVACY_POLICY.es.html) · [Condiciones de uso](TERMS_OF_USE.es.html)
+Consulta también: [Política de privacidad](privacy.es.html) · [Condiciones de uso](terms.es.html)

@@ -56,4 +56,4 @@ Veuillez ne pas inclure de mots de passe ni de clés API dans votre signalement.
 
 ---
 
-Voir aussi : [Politique de confidentialité](PRIVACY_POLICY.fr.html) · [Conditions d'utilisation](TERMS_OF_USE.fr.html)
+Voir aussi : [Politique de confidentialité](privacy.fr.html) · [Conditions d'utilisation](terms.fr.html)

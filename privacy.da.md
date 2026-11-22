@@ -2,7 +2,7 @@
 
 **Ikrafttrædelsesdato:** 30. juli 2026
 
-*Dette er en oversættelse, der stilles til rådighed for nemheds skyld. Hvis den afviger fra den [engelske version](PRIVACY_POLICY.html), har den engelske version forrang.*
+*Dette er en oversættelse, der stilles til rådighed for nemheds skyld. Hvis den afviger fra den [engelske version](privacy.html), har den engelske version forrang.*
 
 Whittle ("appen", "vi") er bygget op omkring et enkelt princip: **dit arbejde forbliver på din enhed.** Der er ingen konti, ingen synkronisering til skyen og ingen servere hos os, der nogensinde ser de apps, du bygger.
 
@@ -118,4 +118,4 @@ Hvis Whittles databehandlingspraksis ændres, opdaterer vi denne politik og dens
 
 ## Kontakt {#contact}
 
-Spørgsmål om denne politik eller en anmodning vedrørende privatliv: **1008hertz@gmail.com** eller via vores [supportside](SUPPORT.da.html).
+Spørgsmål om denne politik eller en anmodning vedrørende privatliv: **1008hertz@gmail.com** eller via vores [supportside](support.da.html).

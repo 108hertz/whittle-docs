@@ -2,7 +2,7 @@
 
 **Petsa ng bisa:** Hulyo 30, 2026
 
-*Ito ay salin na ibinigay para sa inyong kaginhawahan. Kung may pagkakaiba ito sa [bersyong Ingles](TERMS_OF_USE.html), ang bersyong Ingles ang mananaig.*
+*Ito ay salin na ibinigay para sa inyong kaginhawahan. Kung may pagkakaiba ito sa [bersyong Ingles](terms.html), ang bersyong Ingles ang mananaig.*
 
 Ang Mga Tuntunin ng Paggamit na ito ("Mga Tuntunin") ay namamahala sa inyong paggamit ng mobile application na Whittle ("ang app"). Sa pag-install o paggamit ng Whittle, sumasang-ayon kayo sa Mga Tuntuning ito. Kung hindi kayo sumasang-ayon, huwag gamitin ang app.
 
@@ -39,7 +39,7 @@ Pinagkakalooban namin kayo ng isang personal, hindi eksklusibo, hindi maililipat
 
 ## 6. Mga serbisyo ng third party
 
-Gumagamit ang Whittle ng Google Firebase para sa anonimong analytics ng paggamit, pag-uulat ng crash, at mga anunsyo ng app. Ang ibang mga serbisyo ng third party ay kinokontak lamang ayon sa inyong utos — halimbawa, ang pagbabahagi ng prompt sa isang panlabas na AI assistant, o ang pagpapadala ng feedback. Hindi kami mananagot sa availability, nilalaman, o mga patakaran ng mga serbisyo ng third party. Tingnan ang [Patakaran sa Privacy](PRIVACY_POLICY.fil.html) para sa mga detalye kung ano ang natatanggap ng bawat isa.
+Gumagamit ang Whittle ng Google Firebase para sa anonimong analytics ng paggamit, pag-uulat ng crash, at mga anunsyo ng app. Ang ibang mga serbisyo ng third party ay kinokontak lamang ayon sa inyong utos — halimbawa, ang pagbabahagi ng prompt sa isang panlabas na AI assistant, o ang pagpapadala ng feedback. Hindi kami mananagot sa availability, nilalaman, o mga patakaran ng mga serbisyo ng third party. Tingnan ang [Patakaran sa Privacy](privacy.fil.html) para sa mga detalye kung ano ang natatanggap ng bawat isa.
 
 ## 7. Pagtatatwa ng mga warranty
 
@@ -65,4 +65,4 @@ Ang Mga Tuntuning ito ay saklaw ng mga batas ng bansang tinitirhan ng developer,
 
 Mga tanong tungkol sa Mga Tuntuning ito: **1008hertz@gmail.com**.
 
-Tingnan din ang aming [Patakaran sa Privacy](PRIVACY_POLICY.fil.html) at [pahina ng Suporta](SUPPORT.fil.html).
+Tingnan din ang aming [Patakaran sa Privacy](privacy.fil.html) at [pahina ng Suporta](support.fil.html).

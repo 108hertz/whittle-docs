@@ -2,7 +2,7 @@
 
 **Gäller från:** 30 juli 2026
 
-*Detta är en översättning som tillhandahålls för din bekvämlighet. Om den skiljer sig från den [engelska versionen](PRIVACY_POLICY.html) har den engelska versionen företräde.*
+*Detta är en översättning som tillhandahålls för din bekvämlighet. Om den skiljer sig från den [engelska versionen](privacy.html) har den engelska versionen företräde.*
 
 Whittle (”appen”, ”vi”) bygger på en enkel princip: **ditt arbete stannar på din enhet.** Det finns inga konton, ingen molnsynkronisering och inga servrar hos oss som någonsin ser de appar du bygger.
 
@@ -118,4 +118,4 @@ Om Whittles hantering av data ändras uppdaterar vi den här policyn och dess gi
 
 ## Kontakt {#contact}
 
-Frågor om den här policyn eller en begäran som rör integritet: **1008hertz@gmail.com**, eller via vår [supportsida](SUPPORT.sv.html).
+Frågor om den här policyn eller en begäran som rör integritet: **1008hertz@gmail.com**, eller via vår [supportsida](support.sv.html).

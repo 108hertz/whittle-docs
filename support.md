@@ -54,4 +54,4 @@ Please don't include passwords or API keys in your report.
 
 ---
 
-See also: [Privacy Policy](PRIVACY_POLICY.html) · [Terms of Use](TERMS_OF_USE.html)
+See also: [Privacy Policy](privacy.html) · [Terms of Use](terms.html)

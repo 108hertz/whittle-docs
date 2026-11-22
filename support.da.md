@@ -56,4 +56,4 @@ Undlad venligst at medtage adgangskoder eller API-nøgler i din rapport.
 
 ---
 
-Se også: [Privatlivspolitik](PRIVACY_POLICY.da.html) · [Brugsvilkår](TERMS_OF_USE.da.html)
+Se også: [Privatlivspolitik](privacy.da.html) · [Brugsvilkår](terms.da.html)

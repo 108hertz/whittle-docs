@@ -116,4 +116,4 @@ If Whittle's data practices change, we will update this policy and its effective
 
 ## Contact
 
-Questions about this policy, or a privacy request: **1008hertz@gmail.com**, or via our [Support page](SUPPORT.html).
+Questions about this policy, or a privacy request: **1008hertz@gmail.com**, or via our [Support page](support.html).

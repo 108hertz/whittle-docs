@@ -2,7 +2,7 @@
 
 **Petsa ng bisa:** Hulyo 30, 2026
 
-*Ito ay salin na ibinigay para sa inyong kaginhawahan. Kung may pagkakaiba ito sa [bersyong Ingles](PRIVACY_POLICY.html), ang bersyong Ingles ang mananaig.*
+*Ito ay salin na ibinigay para sa inyong kaginhawahan. Kung may pagkakaiba ito sa [bersyong Ingles](privacy.html), ang bersyong Ingles ang mananaig.*
 
 Ang Whittle ("ang app", "kami") ay binuo sa isang simpleng prinsipyo: **nananatili sa inyong device ang inyong gawa.** Walang mga account, walang cloud sync, at walang server namin na nakakakita kailanman sa mga app na inyong binubuo.
 
@@ -118,4 +118,4 @@ Kung magbabago ang mga gawi ng Whittle sa datos, ia-update namin ang patakarang 
 
 ## Makipag-ugnayan {#contact}
 
-Mga tanong tungkol sa patakarang ito, o isang kahilingan tungkol sa privacy: **1008hertz@gmail.com**, o sa pamamagitan ng aming [pahina ng Suporta](SUPPORT.fil.html).
+Mga tanong tungkol sa patakarang ito, o isang kahilingan tungkol sa privacy: **1008hertz@gmail.com**, o sa pamamagitan ng aming [pahina ng Suporta](support.fil.html).

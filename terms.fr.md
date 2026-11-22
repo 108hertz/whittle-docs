@@ -2,7 +2,7 @@
 
 **Date d'entrée en vigueur :** 30 juillet 2026
 
-*Cette traduction est fournie à titre indicatif. En cas de divergence avec la [version anglaise](TERMS_OF_USE.html), la version anglaise prévaut.*
+*Cette traduction est fournie à titre indicatif. En cas de divergence avec la [version anglaise](terms.html), la version anglaise prévaut.*
 
 Les présentes Conditions d'utilisation (les « Conditions ») régissent votre utilisation de l'application mobile Whittle (« l'application »). En installant ou en utilisant Whittle, vous acceptez les présentes Conditions. Si vous ne les acceptez pas, n'utilisez pas l'application.
 
@@ -39,7 +39,7 @@ Nous vous accordons une licence personnelle, non exclusive, non transférable et
 
 ## 6. Services tiers
 
-Whittle utilise Google Firebase pour les statistiques d'utilisation anonymes, les rapports de plantage et les annonces relatives à l'application. Les autres services tiers ne sont sollicités qu'à votre initiative — par exemple lorsque vous partagez un prompt avec un assistant d'IA externe ou envoyez un commentaire. Nous ne sommes pas responsables de la disponibilité, du contenu ou des politiques des services tiers. Consultez la [Politique de confidentialité](PRIVACY_POLICY.fr.html) pour savoir ce que reçoit chacun d'eux.
+Whittle utilise Google Firebase pour les statistiques d'utilisation anonymes, les rapports de plantage et les annonces relatives à l'application. Les autres services tiers ne sont sollicités qu'à votre initiative — par exemple lorsque vous partagez un prompt avec un assistant d'IA externe ou envoyez un commentaire. Nous ne sommes pas responsables de la disponibilité, du contenu ou des politiques des services tiers. Consultez la [Politique de confidentialité](privacy.fr.html) pour savoir ce que reçoit chacun d'eux.
 
 ## 7. Exclusion de garanties
 
@@ -65,4 +65,4 @@ Les présentes Conditions sont régies par le droit du pays de résidence du dé
 
 Pour toute question concernant les présentes Conditions : **1008hertz@gmail.com**.
 
-Consultez également notre [Politique de confidentialité](PRIVACY_POLICY.fr.html) et notre [page d'assistance](SUPPORT.fr.html).
+Consultez également notre [Politique de confidentialité](privacy.fr.html) et notre [page d'assistance](support.fr.html).

@@ -37,7 +37,7 @@ We grant you a personal, non-exclusive, non-transferable, revocable license to u
 
 ## 6. Third-party services
 
-Whittle uses Google Firebase for anonymous usage analytics, crash reporting, and app announcements. Other third-party services are contacted only at your direction — for example sharing a prompt with an external AI assistant, or sending feedback. We are not responsible for the availability, content, or policies of third-party services. See the [Privacy Policy](PRIVACY_POLICY.html) for details of what each one receives.
+Whittle uses Google Firebase for anonymous usage analytics, crash reporting, and app announcements. Other third-party services are contacted only at your direction — for example sharing a prompt with an external AI assistant, or sending feedback. We are not responsible for the availability, content, or policies of third-party services. See the [Privacy Policy](privacy.html) for details of what each one receives.
 
 ## 7. Disclaimer of warranties
 
@@ -63,4 +63,4 @@ These Terms are governed by the laws of the developer's country of residence, wi
 
 Questions about these Terms: **1008hertz@gmail.com**.
 
-See also our [Privacy Policy](PRIVACY_POLICY.html) and [Support page](SUPPORT.html).
+See also our [Privacy Policy](privacy.html) and [Support page](support.html).

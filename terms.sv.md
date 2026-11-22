@@ -2,7 +2,7 @@
 
 **Gäller från:** 30 juli 2026
 
-*Detta är en översättning som tillhandahålls för din bekvämlighet. Om den skiljer sig från den [engelska versionen](TERMS_OF_USE.html) har den engelska versionen företräde.*
+*Detta är en översättning som tillhandahålls för din bekvämlighet. Om den skiljer sig från den [engelska versionen](terms.html) har den engelska versionen företräde.*
 
 Dessa användarvillkor (”villkoren”) reglerar din användning av mobilappen Whittle (”appen”). Genom att installera eller använda Whittle godkänner du dessa villkor. Om du inte godkänner dem ska du inte använda appen.
 
@@ -39,7 +39,7 @@ Vi ger dig en personlig, icke-exklusiv, icke-överlåtbar och återkallelig lice
 
 ## 6. Tjänster från tredje part
 
-Whittle använder Google Firebase för anonym användningsanalys, kraschrapportering och meddelanden om appen. Andra tjänster från tredje part kontaktas endast på din begäran – till exempel när du delar en prompt med en extern AI-assistent eller skickar feedback. Vi ansvarar inte för tredjepartstjänsters tillgänglighet, innehåll eller policyer. I [integritetspolicyn](PRIVACY_POLICY.sv.html) finns information om vad var och en av dem tar emot.
+Whittle använder Google Firebase för anonym användningsanalys, kraschrapportering och meddelanden om appen. Andra tjänster från tredje part kontaktas endast på din begäran – till exempel när du delar en prompt med en extern AI-assistent eller skickar feedback. Vi ansvarar inte för tredjepartstjänsters tillgänglighet, innehåll eller policyer. I [integritetspolicyn](privacy.sv.html) finns information om vad var och en av dem tar emot.
 
 ## 7. Friskrivning från garantier
 
@@ -65,4 +65,4 @@ Dessa villkor regleras av lagarna i det land där utvecklaren är bosatt, utan h
 
 Frågor om dessa villkor: **1008hertz@gmail.com**.
 
-Se även vår [integritetspolicy](PRIVACY_POLICY.sv.html) och vår [supportsida](SUPPORT.sv.html).
+Se även vår [integritetspolicy](privacy.sv.html) och vår [supportsida](support.sv.html).

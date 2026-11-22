@@ -2,7 +2,7 @@
 
 **Gültig ab:** 30. Juli 2026
 
-*Diese Übersetzung wird ausschließlich zur Erleichterung bereitgestellt. Bei Abweichungen von der [englischen Fassung](TERMS_OF_USE.html) ist die englische Fassung maßgeblich.*
+*Diese Übersetzung wird ausschließlich zur Erleichterung bereitgestellt. Bei Abweichungen von der [englischen Fassung](terms.html) ist die englische Fassung maßgeblich.*
 
 Diese Nutzungsbedingungen („Bedingungen“) regeln Ihre Nutzung der mobilen Anwendung Whittle („die App“). Durch die Installation oder Nutzung von Whittle erklären Sie sich mit diesen Bedingungen einverstanden. Wenn Sie nicht einverstanden sind, nutzen Sie die App nicht.
 
@@ -39,7 +39,7 @@ Wir gewähren Ihnen eine persönliche, nicht ausschließliche, nicht übertragba
 
 ## 6. Dienste Dritter
 
-Whittle verwendet Google Firebase für anonyme Nutzungsanalysen, Absturzberichte und Mitteilungen zur App. Andere Dienste Dritter werden nur auf Ihre Veranlassung hin kontaktiert – zum Beispiel, wenn Sie einen Prompt mit einem externen KI-Assistenten teilen oder Feedback senden. Wir sind nicht verantwortlich für die Verfügbarkeit, die Inhalte oder die Richtlinien von Diensten Dritter. Einzelheiten dazu, was jeder dieser Dienste erhält, finden Sie in der [Datenschutzerklärung](PRIVACY_POLICY.de.html).
+Whittle verwendet Google Firebase für anonyme Nutzungsanalysen, Absturzberichte und Mitteilungen zur App. Andere Dienste Dritter werden nur auf Ihre Veranlassung hin kontaktiert – zum Beispiel, wenn Sie einen Prompt mit einem externen KI-Assistenten teilen oder Feedback senden. Wir sind nicht verantwortlich für die Verfügbarkeit, die Inhalte oder die Richtlinien von Diensten Dritter. Einzelheiten dazu, was jeder dieser Dienste erhält, finden Sie in der [Datenschutzerklärung](privacy.de.html).
 
 ## 7. Gewährleistungsausschluss
 
@@ -65,4 +65,4 @@ Diese Bedingungen unterliegen dem Recht des Landes, in dem der Entwickler seinen
 
 Fragen zu diesen Bedingungen: **1008hertz@gmail.com**.
 
-Siehe auch unsere [Datenschutzerklärung](PRIVACY_POLICY.de.html) und unsere [Support-Seite](SUPPORT.de.html).
+Siehe auch unsere [Datenschutzerklärung](privacy.de.html) und unsere [Support-Seite](support.de.html).

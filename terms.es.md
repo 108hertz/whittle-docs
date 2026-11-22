@@ -2,7 +2,7 @@
 
 **Fecha de entrada en vigor:** 30 de julio de 2026
 
-*Esta es una traducción que se ofrece por comodidad. En caso de discrepancia con la [versión en inglés](TERMS_OF_USE.html), prevalecerá la versión en inglés.*
+*Esta es una traducción que se ofrece por comodidad. En caso de discrepancia con la [versión en inglés](terms.html), prevalecerá la versión en inglés.*
 
 Las presentes Condiciones de uso («Condiciones») regulan el uso de la aplicación móvil Whittle («la aplicación»). Al instalar o utilizar Whittle, aceptas estas Condiciones. Si no estás de acuerdo con ellas, no utilices la aplicación.
 
@@ -39,7 +39,7 @@ Te concedemos una licencia personal, no exclusiva, intransferible y revocable pa
 
 ## 6. Servicios de terceros
 
-Whittle utiliza Google Firebase para la analítica de uso anónima, los informes de fallos y los anuncios sobre la aplicación. Solo se contacta con otros servicios de terceros cuando tú lo indicas; por ejemplo, al compartir una instrucción con un asistente de IA externo o al enviar comentarios. No somos responsables de la disponibilidad, el contenido ni las políticas de los servicios de terceros. Consulta la [Política de privacidad](PRIVACY_POLICY.es.html) para conocer en detalle qué recibe cada uno de ellos.
+Whittle utiliza Google Firebase para la analítica de uso anónima, los informes de fallos y los anuncios sobre la aplicación. Solo se contacta con otros servicios de terceros cuando tú lo indicas; por ejemplo, al compartir una instrucción con un asistente de IA externo o al enviar comentarios. No somos responsables de la disponibilidad, el contenido ni las políticas de los servicios de terceros. Consulta la [Política de privacidad](privacy.es.html) para conocer en detalle qué recibe cada uno de ellos.
 
 ## 7. Exención de garantías
 
@@ -65,4 +65,4 @@ Estas Condiciones se rigen por las leyes del país de residencia del desarrollad
 
 Para preguntas sobre estas Condiciones: **1008hertz@gmail.com**.
 
-Consulta también nuestra [Política de privacidad](PRIVACY_POLICY.es.html) y nuestra [página de soporte](SUPPORT.es.html).
+Consulta también nuestra [Política de privacidad](privacy.es.html) y nuestra [página de soporte](support.es.html).

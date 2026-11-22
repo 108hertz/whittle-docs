@@ -41,5 +41,61 @@ $endif$
       <p>© 2026 108hertz · <a href="mailto:1008hertz@gmail.com">1008hertz@gmail.com</a></p>
     </div>
   </footer>
+$if(page)$
+  <div class="lang-offer" id="lang-offer" hidden>
+    <span id="lang-offer-text"></span>
+    <a class="lang-offer-go" id="lang-offer-go" href="#"></a>
+    <button type="button" class="lang-offer-stay" id="lang-offer-stay"></button>
+  </div>
+  <script>
+  // On an English docs page, offer (never force) the translation matching the browser's
+  // language. No auto-redirect: App Review and crawlers must land on the URL they asked for.
+  (function () {
+    var KEY = "whittle-docs-lang";
+    var T = {
+      da: ["Denne side findes også på dansk.", "Læs på dansk", "Behold engelsk"],
+      de: ["Diese Seite gibt es auch auf Deutsch.", "Auf Deutsch lesen", "Englisch behalten"],
+      es: ["Esta página también está disponible en español.", "Leer en español", "Seguir en inglés"],
+      fil: ["Mayroon ding bersyon ng pahinang ito sa Filipino.", "Basahin sa Filipino", "Manatili sa English"],
+      fr: ["Cette page est aussi disponible en français.", "Lire en français", "Rester en anglais"],
+      no: ["Denne siden finnes også på norsk.", "Les på norsk", "Behold engelsk"],
+      ru: ["Эта страница доступна и на русском языке.", "Читать на русском", "Оставить английский"],
+      sv: ["Den här sidan finns även på svenska.", "Läs på svenska", "Behåll engelska"],
+      tr: ["Bu sayfa Türkçe olarak da mevcut.", "Türkçe oku", "İngilizce kalsın"]
+    };
+    var ALIAS = { nb: "no", nn: "no", tl: "fil" };
+    function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+    function load() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+    // An explicit pick in the footer switcher is remembered too.
+    var links = document.querySelectorAll(".lang-nav a[hreflang]");
+    for (var i = 0; i < links.length; i++) {
+      links[i].addEventListener("click", function () { save(this.getAttribute("hreflang")); });
+    }
+    if (document.documentElement.lang !== "en") return;
+    var saved = load();
+    if (saved === "en") return;
+    var match = saved && T[saved] ? saved : null;
+    var prefs = navigator.languages || [navigator.language || ""];
+    for (var j = 0; !match && j < prefs.length; j++) {
+      var code = String(prefs[j]).toLowerCase().split("-")[0];
+      if (code === "en") return; // English ranked above any translation we have
+      code = ALIAS[code] || code;
+      if (T[code]) match = code;
+    }
+    if (!match) return;
+    var box = document.getElementById("lang-offer");
+    var go = document.getElementById("lang-offer-go");
+    document.getElementById("lang-offer-text").textContent = T[match][0];
+    go.textContent = T[match][1];
+    go.href = "$page$." + match + ".html" + location.hash;
+    go.hreflang = match;
+    go.addEventListener("click", function () { save(match); });
+    var stay = document.getElementById("lang-offer-stay");
+    stay.textContent = T[match][2];
+    stay.addEventListener("click", function () { save("en"); box.hidden = true; });
+    box.hidden = false;
+  })();
+  </script>
+$endif$
 </body>
 </html>

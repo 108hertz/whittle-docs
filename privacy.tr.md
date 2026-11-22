@@ -2,7 +2,7 @@
 
 **Yürürlük tarihi:** 30 Temmuz 2026
 
-*Bu çeviri kolaylık sağlamak amacıyla sunulmaktadır. [İngilizce sürüm](PRIVACY_POLICY.html) ile arasında bir farklılık bulunması hâlinde İngilizce sürüm esas alınır.*
+*Bu çeviri kolaylık sağlamak amacıyla sunulmaktadır. [İngilizce sürüm](privacy.html) ile arasında bir farklılık bulunması hâlinde İngilizce sürüm esas alınır.*
 
 Whittle ("uygulama", "biz") basit bir ilke üzerine kurulmuştur: **çalışmalarınız cihazınızda kalır.** Hesap yoktur, bulut eşitlemesi yoktur ve oluşturduğunuz uygulamaları gören, bize ait hiçbir sunucu yoktur.
 
@@ -118,4 +118,4 @@ Whittle'ın veri uygulamaları değişirse, değişiklik yayına girmeden önce 
 
 ## İletişim {#contact}
 
-Bu politikayla ilgili sorular veya gizlilikle ilgili talepler için: **1008hertz@gmail.com** ya da [Destek sayfamız](SUPPORT.tr.html) aracılığıyla.
+Bu politikayla ilgili sorular veya gizlilikle ilgili talepler için: **1008hertz@gmail.com** ya da [Destek sayfamız](support.tr.html) aracılığıyla.

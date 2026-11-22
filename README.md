@@ -6,9 +6,9 @@ documents the app and the stores link to.
 | File | Published as |
 |---|---|
 | `index.html` | `/` — marketing landing page (hand-written HTML) |
-| `PRIVACY_POLICY.md` | `/PRIVACY_POLICY.html` |
-| `TERMS_OF_USE.md` | `/TERMS_OF_USE.html` |
-| `SUPPORT.md` | `/SUPPORT.html` |
+| `privacy.md` (+ `privacy.<lang>.md`) | `/privacy.html` (+ `/privacy.<lang>.html`) |
+| `terms.md` (+ `terms.<lang>.md`) | `/terms.html` (+ `/terms.<lang>.html`) |
+| `support.md` (+ `support.<lang>.md`) | `/support.html` (+ `/support.<lang>.html`) |
 
 ## How it builds
 

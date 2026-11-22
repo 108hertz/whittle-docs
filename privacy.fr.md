@@ -2,7 +2,7 @@
 
 **Date d'entrée en vigueur :** 30 juillet 2026
 
-*Cette traduction est fournie à titre indicatif. En cas de divergence avec la [version anglaise](PRIVACY_POLICY.html), la version anglaise prévaut.*
+*Cette traduction est fournie à titre indicatif. En cas de divergence avec la [version anglaise](privacy.html), la version anglaise prévaut.*
 
 Whittle (« l'application », « nous ») repose sur un principe simple : **votre travail reste sur votre appareil.** Il n'y a ni compte, ni synchronisation dans le cloud, ni serveur nous appartenant qui verrait un jour les apps que vous créez.
 
@@ -118,4 +118,4 @@ Si les pratiques de Whittle en matière de données changent, nous mettrons à j
 
 ## Contact {#contact}
 
-Pour toute question concernant la présente politique ou toute demande relative à la confidentialité : **1008hertz@gmail.com**, ou via notre [page d'assistance](SUPPORT.fr.html).
+Pour toute question concernant la présente politique ou toute demande relative à la confidentialité : **1008hertz@gmail.com**, ou via notre [page d'assistance](support.fr.html).

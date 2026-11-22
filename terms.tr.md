@@ -2,7 +2,7 @@
 
 **Yürürlük tarihi:** 30 Temmuz 2026
 
-*Bu çeviri kolaylık sağlamak amacıyla sunulmaktadır. [İngilizce sürüm](TERMS_OF_USE.html) ile arasında bir farklılık bulunması hâlinde İngilizce sürüm esas alınır.*
+*Bu çeviri kolaylık sağlamak amacıyla sunulmaktadır. [İngilizce sürüm](terms.html) ile arasında bir farklılık bulunması hâlinde İngilizce sürüm esas alınır.*
 
 Bu Kullanım Koşulları ("Koşullar"), Whittle mobil uygulamasını ("uygulama") kullanımınızı düzenler. Whittle'ı yükleyerek veya kullanarak bu Koşulları kabul etmiş olursunuz. Kabul etmiyorsanız uygulamayı kullanmayın.
 
@@ -39,7 +39,7 @@ Size, Whittle'ı sahibi olduğunuz veya kontrolünüz altındaki cihazlarda, bu 
 
 ## 6. Üçüncü taraf hizmetler
 
-Whittle; anonim kullanım analizi, çökme raporlaması ve uygulama duyuruları için Google Firebase'i kullanır. Diğer üçüncü taraf hizmetlerle yalnızca sizin yönlendirmenizle iletişime geçilir — örneğin bir istemi harici bir yapay zekâ asistanıyla paylaşmak veya geri bildirim göndermek gibi. Üçüncü taraf hizmetlerin erişilebilirliğinden, içeriğinden veya politikalarından sorumlu değiliz. Her birinin ne aldığına ilişkin ayrıntılar için [Gizlilik Politikası](PRIVACY_POLICY.tr.html)'na bakın.
+Whittle; anonim kullanım analizi, çökme raporlaması ve uygulama duyuruları için Google Firebase'i kullanır. Diğer üçüncü taraf hizmetlerle yalnızca sizin yönlendirmenizle iletişime geçilir — örneğin bir istemi harici bir yapay zekâ asistanıyla paylaşmak veya geri bildirim göndermek gibi. Üçüncü taraf hizmetlerin erişilebilirliğinden, içeriğinden veya politikalarından sorumlu değiliz. Her birinin ne aldığına ilişkin ayrıntılar için [Gizlilik Politikası](privacy.tr.html)'na bakın.
 
 ## 7. Garanti reddi
 
@@ -65,4 +65,4 @@ Bu Koşullar, kanunlar ihtilafı kurallarına bakılmaksızın, geliştiricinin 
 
 Bu Koşullarla ilgili sorular için: **1008hertz@gmail.com**.
 
-Ayrıca [Gizlilik Politikamıza](PRIVACY_POLICY.tr.html) ve [Destek sayfamıza](SUPPORT.tr.html) bakın.
+Ayrıca [Gizlilik Politikamıza](privacy.tr.html) ve [Destek sayfamıza](support.tr.html) bakın.

@@ -2,7 +2,7 @@
 
 **Gjelder fra:** 30. juli 2026
 
-*Dette er en oversettelse som tilbys av praktiske hensyn. Dersom den avviker fra den [engelske versjonen](TERMS_OF_USE.html), er det den engelske versjonen som gjelder.*
+*Dette er en oversettelse som tilbys av praktiske hensyn. Dersom den avviker fra den [engelske versjonen](terms.html), er det den engelske versjonen som gjelder.*
 
 Disse bruksvilkårene («vilkårene») regulerer din bruk av mobilapplikasjonen Whittle («appen»). Ved å installere eller bruke Whittle godtar du disse vilkårene. Hvis du ikke godtar dem, skal du ikke bruke appen.
 
@@ -39,7 +39,7 @@ Vi gir deg en personlig, ikke-eksklusiv, ikke-overførbar og tilbakekallelig lis
 
 ## 6. Tredjepartstjenester
 
-Whittle bruker Google Firebase til anonym bruksanalyse, krasjrapportering og kunngjøringer om appen. Andre tredjepartstjenester kontaktes bare etter ditt initiativ – for eksempel når du deler en instruksjon med en ekstern KI-assistent eller sender tilbakemelding. Vi er ikke ansvarlige for tilgjengeligheten, innholdet eller retningslinjene til tredjepartstjenester. Se [personvernerklæringen](PRIVACY_POLICY.no.html) for detaljer om hva hver av dem mottar.
+Whittle bruker Google Firebase til anonym bruksanalyse, krasjrapportering og kunngjøringer om appen. Andre tredjepartstjenester kontaktes bare etter ditt initiativ – for eksempel når du deler en instruksjon med en ekstern KI-assistent eller sender tilbakemelding. Vi er ikke ansvarlige for tilgjengeligheten, innholdet eller retningslinjene til tredjepartstjenester. Se [personvernerklæringen](privacy.no.html) for detaljer om hva hver av dem mottar.
 
 ## 7. Ansvarsfraskrivelse for garantier
 
@@ -65,4 +65,4 @@ Disse vilkårene er underlagt lovene i utviklerens bostedsland, uten hensyn til 
 
 Spørsmål om disse vilkårene: **1008hertz@gmail.com**.
 
-Se også vår [personvernerklæring](PRIVACY_POLICY.no.html) og [støttesiden](SUPPORT.no.html) vår.
+Se også vår [personvernerklæring](privacy.no.html) og [støttesiden](support.no.html) vår.

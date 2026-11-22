@@ -2,7 +2,7 @@
 
 **Gjelder fra:** 30. juli 2026
 
-*Dette er en oversettelse som tilbys av praktiske hensyn. Dersom den avviker fra den [engelske versjonen](PRIVACY_POLICY.html), er det den engelske versjonen som gjelder.*
+*Dette er en oversettelse som tilbys av praktiske hensyn. Dersom den avviker fra den [engelske versjonen](privacy.html), er det den engelske versjonen som gjelder.*
 
 Whittle («appen», «vi») er bygget rundt et enkelt prinsipp: **arbeidet ditt blir på enheten din.** Det finnes ingen kontoer, ingen skysynkronisering og ingen servere hos oss som noen gang ser appene du lager.
 
@@ -118,4 +118,4 @@ Endres Whittles praksis for behandling av data, oppdaterer vi denne erklæringen
 
 ## Kontakt {#contact}
 
-Spørsmål om denne erklæringen, eller en forespørsel om personvern: **1008hertz@gmail.com**, eller via [støttesiden](SUPPORT.no.html) vår.
+Spørsmål om denne erklæringen, eller en forespørsel om personvern: **1008hertz@gmail.com**, eller via [støttesiden](support.no.html) vår.

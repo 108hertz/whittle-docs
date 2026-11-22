@@ -2,7 +2,7 @@
 
 **Gültig ab:** 30. Juli 2026
 
-*Diese Übersetzung wird ausschließlich zur Erleichterung bereitgestellt. Bei Abweichungen von der [englischen Fassung](PRIVACY_POLICY.html) ist die englische Fassung maßgeblich.*
+*Diese Übersetzung wird ausschließlich zur Erleichterung bereitgestellt. Bei Abweichungen von der [englischen Fassung](privacy.html) ist die englische Fassung maßgeblich.*
 
 Whittle („die App“, „wir“) beruht auf einem einfachen Grundsatz: **Ihre Arbeit bleibt auf Ihrem Gerät.** Es gibt keine Konten, keine Cloud-Synchronisierung und keine eigenen Server, die jemals die von Ihnen erstellten Apps zu sehen bekommen.
 
@@ -118,4 +118,4 @@ Wenn sich der Umgang von Whittle mit Daten ändert, aktualisieren wir diese Erkl
 
 ## Kontakt {#contact}
 
-Fragen zu dieser Erklärung oder ein Datenschutzanliegen: **1008hertz@gmail.com** oder über unsere [Support-Seite](SUPPORT.de.html).
+Fragen zu dieser Erklärung oder ein Datenschutzanliegen: **1008hertz@gmail.com** oder über unsere [Support-Seite](support.de.html).

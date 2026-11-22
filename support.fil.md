@@ -56,4 +56,4 @@ Mangyaring huwag isama ang mga password o API key sa inyong ulat.
 
 ---
 
-Tingnan din: [Patakaran sa Privacy](PRIVACY_POLICY.fil.html) · [Mga Tuntunin ng Paggamit](TERMS_OF_USE.fil.html)
+Tingnan din: [Patakaran sa Privacy](privacy.fil.html) · [Mga Tuntunin ng Paggamit](terms.fil.html)

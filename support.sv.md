@@ -56,4 +56,4 @@ Ange inga lösenord eller API-nycklar i din rapport.
 
 ---
 
-Se även: [Integritetspolicy](PRIVACY_POLICY.sv.html) · [Användarvillkor](TERMS_OF_USE.sv.html)
+Se även: [Integritetspolicy](privacy.sv.html) · [Användarvillkor](terms.sv.html)

@@ -56,4 +56,4 @@ Ikke ta med passord eller API-nøkler i rapporten.
 
 ---
 
-Se også: [Personvernerklæring](PRIVACY_POLICY.no.html) · [Bruksvilkår](TERMS_OF_USE.no.html)
+Se også: [Personvernerklæring](privacy.no.html) · [Bruksvilkår](terms.no.html)

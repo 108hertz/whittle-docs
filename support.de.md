@@ -56,4 +56,4 @@ Bitte geben Sie in Ihrer Meldung keine Passwörter oder API-Schlüssel an.
 
 ---
 
-Siehe auch: [Datenschutzerklärung](PRIVACY_POLICY.de.html) · [Nutzungsbedingungen](TERMS_OF_USE.de.html)
+Siehe auch: [Datenschutzerklärung](privacy.de.html) · [Nutzungsbedingungen](terms.de.html)

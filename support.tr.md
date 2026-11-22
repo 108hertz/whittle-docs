@@ -56,4 +56,4 @@ Lütfen raporunuza parola veya API anahtarı eklemeyin.
 
 ---
 
-Ayrıca bakın: [Gizlilik Politikası](PRIVACY_POLICY.tr.html) · [Kullanım Koşulları](TERMS_OF_USE.tr.html)
+Ayrıca bakın: [Gizlilik Politikası](privacy.tr.html) · [Kullanım Koşulları](terms.tr.html)
