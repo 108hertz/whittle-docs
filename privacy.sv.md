@@ -34,7 +34,7 @@ De appar du installerar levereras till Whittles inbyggda visare av en **lokal f�
 Whittle använder aldrig själv din kamera, din mikrofon eller din plats. **Appar som du lägger till** kan be om dem via samma standardfunktioner på webben som en webbplats använder, och Whittle står emellan:
 
 - **Du bestämmer, för varje app.** Första gången en app frågar frågar Whittle dig först och talar om vilken app det är och vad den vill ha. Ditt svar sparas bara för den appen: att tillåta en app släpper aldrig in en annan. Om du tillåter det kan din enhet sedan fråga en gång om Whittle självt får använda det.
-- **Bara medan appen är öppen.** Plats gäller bara ”när appen används”, och Whittle ber aldrig din enhet om plats i bakgrunden. På iOS och på Android 10 och senare stänger din enhet dessutom av åtkomsten till kamera, mikrofon och plats när en app lämnar skärmen. Medan en app använder något av dem visas en liten indikator högst upp på skärmen.
+- **Bara medan appen är öppen.** Plats gäller bara ”när appen används”, och Whittle ber aldrig din enhet om plats i bakgrunden. När en app lämnar skärmen stoppar Whittle dessutom appens åtkomst till kamera, mikrofon och plats tills du går tillbaka till den. Medan en app använder något av dem visas en liten indikator högst upp på skärmen.
 - **Ändra dig när du vill** under **Inställningar → Behörighetscenter**, på appens egen sida (håll in appen och tryck sedan på **Behörigheter**) eller genom att stänga av åtkomsten för hela Whittle i enhetens inställningar.
 
 **Whittle skickar aldrig bilder från kameran, ljud från mikrofonen eller din plats till oss eller någon annan.** De lämnas bara vidare till appen som bad om dem, inne i Whittles visare på din enhet.

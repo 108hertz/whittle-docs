@@ -32,7 +32,7 @@ The apps you install are served to Whittle's built-in viewer by a **local-only p
 Whittle itself never uses your camera, microphone or location. **Apps you add** can ask for them through the same standard web features a website uses, and Whittle stands in between:
 
 - **You decide, per app.** The first time an app asks, Whittle asks you first, naming the app and what it wants. Your answer is remembered for that app only: allowing one app never lets another one in. If you allow it, your device may then ask once whether Whittle itself may use it.
-- **Only while the app is open.** Location is "while using the app" only, and Whittle never asks your device for background location. On iOS and on Android 10 and later, your device also cuts off camera, microphone and location access when an app leaves the screen. While an app is using one of them, a small indicator shows at the top of the screen.
+- **Only while the app is open.** Location is "while using the app" only, and Whittle never asks your device for background location. When an app leaves the screen, Whittle also stops its camera, microphone and location access until you return to it. While an app is using one of them, a small indicator shows at the top of the screen.
 - **Change your mind any time** in **Settings → Permission Center**, on the app's own page (hold the app, then tap **Permissions**), or by turning access off for Whittle as a whole in your device's settings.
 
 **Whittle never sends camera images, microphone audio or your location to us or anyone else.** It passes them only to the app that asked, inside Whittle's viewer on your device.
