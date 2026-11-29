@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-**Gültig ab:** 30. Juli 2026
+**Gültig ab:** 30. November 2026
 
 *Diese Übersetzung wird ausschließlich zur Erleichterung bereitgestellt. Bei Abweichungen von der [englischen Fassung](privacy.html) ist die englische Fassung maßgeblich.*
 
@@ -15,6 +15,7 @@ Damit die App funktioniert, erheben wir eine geringe Menge **anonymer Nutzungs- 
 | **Ihre Apps, deren Code und deren Daten** | Bleiben auf Ihrem Gerät. Wir erhalten sie nie. |
 | **Anonyme Nutzungs- und Absturzdaten** | Werden über Google Firebase erhoben, damit wir sehen können, welche Bildschirme genutzt werden, und Abstürze beheben können. |
 | **Konten, Namen, E-Mail-Adressen, Kontakte, Standort, Werbung** | Werden nicht erhoben. Keine Werbung, kein Verkauf von Daten, keine Profilbildung. |
+| **Kamera, Mikrofon, Standort** | Nur für Apps, die Sie hinzufügen, und erst nachdem Sie es für diese App erlaubt haben. Whittle sendet nichts davon an uns oder anderswohin. |
 
 ## Was auf Ihrem Gerät bleibt
 
@@ -27,6 +28,20 @@ Da Ihre Arbeit ausschließlich auf Ihrem Gerät gespeichert ist, gilt:
 - Um Ihre Arbeit auf ein anderes Gerät zu übertragen, exportieren oder teilen Sie sie selbst.
 
 Die von Ihnen installierten Apps werden dem integrierten Viewer von Whittle durch einen **ausschließlich lokalen Vorschauserver innerhalb der App** (`127.0.0.1`) bereitgestellt. Dieser ist aus dem Internet nicht erreichbar und sendet keinerlei Daten nach außen.
+
+## Kamera, Mikrofon und Standort {#camera-microphone-location}
+
+Whittle selbst verwendet niemals Ihre Kamera, Ihr Mikrofon oder Ihren Standort. **Apps, die Sie hinzufügen**, können über dieselben Standard-Webfunktionen danach fragen, die auch eine Website nutzt – und Whittle steht dazwischen:
+
+- **Sie entscheiden, für jede App einzeln.** Wenn eine App zum ersten Mal fragt, fragt Whittle zuerst Sie und nennt dabei die App und das, was sie möchte. Ihre Antwort gilt nur für diese App: Wenn Sie einer App etwas erlauben, erhält eine andere dadurch niemals Zugriff. Wenn Sie zustimmen, fragt Ihr Gerät danach möglicherweise einmal, ob Whittle selbst darauf zugreifen darf.
+- **Nur solange die App geöffnet ist.** Der Standort gilt nur „während der Nutzung der App“, und Whittle fragt Ihr Gerät nie nach Standortzugriff im Hintergrund. Unter iOS und ab Android 10 beendet Ihr Gerät außerdem den Zugriff auf Kamera, Mikrofon und Standort, sobald eine App den Bildschirm verlässt. Während eine App eines davon nutzt, wird oben auf dem Bildschirm eine kleine Anzeige eingeblendet.
+- **Sie können Ihre Entscheidung jederzeit ändern** – unter **Einstellungen → Berechtigungscenter**, auf der Seite der App (App gedrückt halten, dann **Berechtigungen** antippen) oder indem Sie den Zugriff für Whittle insgesamt in den Einstellungen Ihres Geräts ausschalten.
+
+**Whittle sendet niemals Kamerabilder, Mikrofonaufnahmen oder Ihren Standort an uns oder an Dritte.** Diese Daten werden nur an die App weitergegeben, die danach gefragt hat – innerhalb der Ansicht von Whittle auf Ihrem Gerät.
+
+**Was Whittle speichert, ausschließlich auf Ihrem Gerät:** Ihre Antwort für jede App und jede Berechtigung (erlaubt oder nicht, und wann) sowie ein kurzes Nutzungsprotokoll – wann jede Nutzung begann und endete, wobei etwa die letzten 50 pro App und Berechtigung aufbewahrt werden. Genau das zeigt das Berechtigungscenter an. Beides wird nicht an uns gesendet. Wenn Sie eine App löschen, werden ihre Antworten und ihr Protokoll mitgelöscht; bei der Deinstallation von Whittle wird alles gelöscht.
+
+**Was eine App mit dem gewährten Zugriff macht, liegt bei dieser App.** Apps, die Sie hinzufügen, sind Inhalte Dritter – ob Sie sie selbst geschrieben haben, eine KI sie erstellt hat oder jemand sie Ihnen geschickt hat –, und wir prüfen sie nicht. Wie jede Webseite kann eine App, der Sie Zugriff gewähren, das Empfangene über das Internet versenden, wenn ihr Code dies vorsieht. Gewähren Sie Zugriff nur Apps, denen Sie vertrauen.
 
 ## Was wir erheben
 
@@ -63,6 +78,7 @@ Derzeit gibt es in der App keinen Schalter, um die Analyse oder die Absturzberic
 
 - Keinen Namen, keine E-Mail-Adresse, keine Telefonnummer und keinerlei Konto – es gibt keine Registrierung.
 - Keine genauen Standortdaten, Kontakte, Fotos, Kalender- oder Mikrofondaten.
+- Keine Kamerabilder, Mikrofonaufnahmen oder Standortdaten aus den Apps, die Sie hinzufügen – diese gehen nur an die App, der Sie es erlaubt haben (siehe [Kamera, Mikrofon und Standort](#camera-microphone-location)).
 - Keine Inhalte der von Ihnen erstellten Apps, der von Ihnen verfassten Prompts oder der von Ihren Apps gespeicherten Daten.
 - Keine Werbe-ID, kein App- oder websiteübergreifendes Tracking, keine Werbenetzwerke.
 - Wir verkaufen oder teilen keine personenbezogenen Daten und verwenden Ihre Daten nicht zum Training von KI-Modellen.
@@ -79,7 +95,7 @@ Whittle kann einen Prompt zur App-Erstellung an einen KI-Chat-Assistenten eines 
 
 ### Von Ihnen installierte Apps
 
-Eine App, die Sie erstellen oder importieren, läuft in einer abgeschotteten Web-Ansicht (Sandbox) und kann eigene Netzwerkanfragen stellen, wenn ihr Code dies vorsieht. Whittle überwacht, vermittelt oder protokolliert diesen Datenverkehr nicht – kann aber auch nicht für ihn einstehen. Prüfen Sie Code von einer KI oder einem Dritten, bevor Sie ihn installieren.
+Eine App, die Sie erstellen oder importieren, läuft in einer abgeschotteten Web-Ansicht (Sandbox) und kann eigene Netzwerkanfragen stellen, wenn ihr Code dies vorsieht. Whittle überwacht, vermittelt oder protokolliert diesen Datenverkehr nicht – kann aber auch nicht für ihn einstehen. Prüfen Sie Code von einer KI oder einem Dritten, bevor Sie ihn installieren. Wenn Sie einer App die Nutzung Ihrer Kamera, Ihres Mikrofons oder Ihres Standorts erlauben, gilt dasselbe für das, was sie damit macht – siehe [Kamera, Mikrofon und Standort](#camera-microphone-location).
 
 ### Übersicht
 

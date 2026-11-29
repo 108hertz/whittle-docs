@@ -1,6 +1,6 @@
 # Terms of Use
 
-**Effective date:** July 30, 2026
+**Effective date:** November 30, 2026
 
 These Terms of Use ("Terms") govern your use of the Whittle mobile application ("the app"). By installing or using Whittle, you agree to these Terms. If you do not agree, do not use the app.
 
@@ -13,6 +13,7 @@ Whittle lets you create small web apps (HTML, CSS, and JavaScript) on your devic
 - **You own what you build.** Apps, code, and content you create in Whittle are yours. We claim no rights to them.
 - **You are responsible for what you build.** You agree not to use Whittle to create or run content that is unlawful, infringes the rights of others, or is designed to harm people or devices.
 - **Your data is your responsibility.** Whittle stores your work only on your device and has no cloud backup. You are responsible for backing up anything you don't want to lose. Uninstalling the app deletes your apps and their data.
+- **Apps you add, and the access you give them, are your responsibility.** Any app you build, import or receive is third-party content that we did not write and do not review. If you let an app use your camera, microphone or location, you choose to trust it with that access, and you can withdraw it at any time in Settings → Permission Center.
 
 ## 3. AI-generated content
 
@@ -38,6 +39,8 @@ We grant you a personal, non-exclusive, non-transferable, revocable license to u
 ## 6. Third-party services
 
 Whittle uses Google Firebase for anonymous usage analytics, crash reporting, and app announcements. Other third-party services are contacted only at your direction — for example sharing a prompt with an external AI assistant, or sending feedback. We are not responsible for the availability, content, or policies of third-party services. See the [Privacy Policy](privacy.html) for details of what each one receives.
+
+The same goes for apps you add to Whittle: they are third-party content, and we are not responsible for how they behave or for what they do with the camera, microphone, location or any other access you grant them.
 
 ## 7. Disclaimer of warranties
 

@@ -1,6 +1,6 @@
 # Patakaran sa Privacy
 
-**Petsa ng bisa:** Hulyo 30, 2026
+**Petsa ng bisa:** Nobyembre 30, 2026
 
 *Ito ay salin na ibinigay para sa inyong kaginhawahan. Kung may pagkakaiba ito sa [bersyong Ingles](privacy.html), ang bersyong Ingles ang mananaig.*
 
@@ -15,6 +15,7 @@ Upang patuloy na gumana ang app, nangongolekta kami ng kaunting **anonimong dato
 | **Ang inyong mga app, ang code nila at ang datos nila** | Nananatili sa inyong device. Hindi namin kailanman natatanggap ang mga ito. |
 | **Anonimong datos ng paggamit at ng mga crash** | Kinokolekta sa pamamagitan ng Google Firebase, upang makita namin kung aling mga screen ang ginagamit at maayos ang mga crash. |
 | **Mga account, pangalan, email, contact, lokasyon, ad** | Hindi kinokolekta. Walang advertising, walang pagbebenta ng datos, walang pag-profile ng user. |
+| **Camera, mikropono, lokasyon** | Para lamang sa mga app na idinaragdag ninyo, at pagkatapos lamang ninyong payagan ito para sa app na iyon. Hindi kailanman ipinapadala ng Whittle ang alinman dito sa amin o saanman. |
 
 ## Ano ang nananatili sa inyong device
 
@@ -27,6 +28,20 @@ Dahil ang inyong gawa ay nasa inyong device lamang:
 - Upang mailipat ang inyong gawa sa ibang device, i-export o i-share ito nang kayo mismo.
 
 Ang mga app na inyong ini-install ay inihahatid sa built-in na viewer ng Whittle ng isang **lokal na preview server na tumatakbo sa loob ng app** (`127.0.0.1`). Hindi ito naaabot mula sa internet at wala itong ipinapadala kahit saan.
+
+## Camera, mikropono at lokasyon {#camera-microphone-location}
+
+Hindi kailanman ginagamit ng Whittle mismo ang inyong camera, mikropono o lokasyon. **Ang mga app na idinaragdag ninyo** ay maaaring humingi ng mga ito sa pamamagitan ng parehong karaniwang web feature na ginagamit ng isang website, at ang Whittle ang namamagitan:
+
+- **Kayo ang nagpapasya, bawat app.** Sa unang beses na humingi ang isang app, tatanungin muna kayo ng Whittle, at sasabihin kung aling app ito at kung ano ang gusto nito. Ang inyong sagot ay naaalala para sa app na iyon lamang: ang pagpayag sa isang app ay hindi kailanman nagpapapasok sa iba. Kung papayag kayo, maaaring magtanong ang inyong device nang isang beses kung puwede itong gamitin ng Whittle mismo.
+- **Habang bukas lamang ang app.** Ang lokasyon ay "habang ginagamit ang app" lamang, at hindi kailanman humihingi ang Whittle sa inyong device ng lokasyon sa background. Sa iOS at sa Android 10 pataas, pinuputol din ng inyong device ang access sa camera, mikropono at lokasyon kapag umalis sa screen ang isang app. Habang ginagamit ng isang app ang alinman sa mga ito, may maliit na indicator sa itaas ng screen.
+- **Baguhin ang inyong pasya anumang oras** sa **Mga setting → Permission Center**, sa sariling pahina ng app (pindutin nang matagal ang app, saka i-tap ang **Mga pahintulot**), o sa pag-off ng access para sa buong Whittle sa mga setting ng inyong device.
+
+**Hindi kailanman nagpapadala ang Whittle ng mga larawan mula sa camera, audio mula sa mikropono o ng inyong lokasyon sa amin o kaninuman.** Ibinibigay lamang ang mga ito sa app na humingi, sa loob ng viewer ng Whittle sa inyong device.
+
+**Ang iniimbak ng Whittle, sa inyong device lamang:** ang inyong sagot para sa bawat app at pahintulot (pinayagan o hindi, at kailan), at isang maikling log ng paggamit — kung kailan nagsimula at natapos ang bawat paggamit, na itinatabi ang humigit-kumulang 50 pinakahuli bawat app at pahintulot — na siyang ipinapakita ng Permission Center. Wala sa mga ito ang ipinapadala sa amin. Kapag binura ninyo ang isang app, kasama nitong mabubura ang mga sagot at log nito; kapag in-uninstall ninyo ang Whittle, mabubura ang lahat.
+
+**Ang app mismo ang bahala sa kung ano ang gagawin nito sa access na ibinigay ninyo.** Ang mga app na idinaragdag ninyo ay nilalaman ng third party — kayo man ang sumulat, isang AI, o may nagpadala nito sa inyo — at hindi namin sinusuri ang mga ito. Gaya ng anumang web page, ang app na pinayagan ninyo ay maaaring magpadala ng natatanggap nito sa internet kung ganoon ang ginagawa ng code nito. Payagan lamang ang mga app na pinagkakatiwalaan ninyo.
 
 ## Ano ang aming kinokolekta
 
@@ -63,6 +78,7 @@ Sa kasalukuyan, walang switch sa loob ng app para i-disable ang analytics o ang 
 
 - Walang pangalan, email address, numero ng telepono, o anumang uri ng account — walang pag-sign up.
 - Walang eksaktong lokasyon, mga contact, mga larawan, kalendaryo, o datos ng mikropono.
+- Walang larawan mula sa camera, audio mula sa mikropono o lokasyon mula sa mga app na idinaragdag ninyo — napupunta lamang ang mga ito sa app na pinayagan ninyo (tingnan ang [Camera, mikropono at lokasyon](#camera-microphone-location)).
 - Walang nilalaman ng mga app na inyong binubuo, ng mga prompt na inyong isinusulat, o ng datos na iniimbak ng inyong mga app.
 - Walang advertising ID, walang pagsubaybay sa iba't ibang app o site, walang ad network.
 - Hindi kami nagbebenta o nagbabahagi ng personal na impormasyon, at hindi namin ginagamit ang inyong datos upang sanayin ang mga AI model.
@@ -79,7 +95,7 @@ Ang "Magpadala ng feedback" ay nagbubukas ng isang Google Form sa inyong browser
 
 ### Mga app na inyong ini-install
 
-Ang isang app na inyong binuo o in-import ay tumatakbo sa isang sandboxed na web view at maaaring gumawa ng sarili nitong mga network request kung gagawin iyon ng code nito. Hindi sinusubaybayan, pinapadaan sa proxy, o itinatala ng Whittle ang trapikong iyon — ngunit hindi rin nito ito magagarantiyahan. Suriin ang code mula sa isang AI o third party bago ito i-install.
+Ang isang app na inyong binuo o in-import ay tumatakbo sa isang sandboxed na web view at maaaring gumawa ng sarili nitong mga network request kung gagawin iyon ng code nito. Hindi sinusubaybayan, pinapadaan sa proxy, o itinatala ng Whittle ang trapikong iyon — ngunit hindi rin nito ito magagarantiyahan. Suriin ang code mula sa isang AI o third party bago ito i-install. Kung papayagan ninyo ang isang app na gamitin ang inyong camera, mikropono o lokasyon, ganoon din ang naaangkop sa ginagawa nito sa mga ito — tingnan ang [Camera, mikropono at lokasyon](#camera-microphone-location).
 
 ### Buod
 

@@ -1,6 +1,6 @@
 # Användarvillkor
 
-**Gäller från:** 30 juli 2026
+**Gäller från:** 30 november 2026
 
 *Detta är en översättning som tillhandahålls för din bekvämlighet. Om den skiljer sig från den [engelska versionen](terms.html) har den engelska versionen företräde.*
 
@@ -15,6 +15,7 @@ Med Whittle kan du skapa små webbappar (HTML, CSS och JavaScript) på din enhet
 - **Du äger det du bygger.** Appar, kod och innehåll som du skapar i Whittle tillhör dig. Vi gör inga anspråk på några rättigheter till dem.
 - **Du ansvarar för det du bygger.** Du förbinder dig att inte använda Whittle för att skapa eller köra innehåll som är olagligt, gör intrång i andras rättigheter eller är avsett att skada människor eller enheter.
 - **Du ansvarar för dina data.** Whittle lagrar ditt arbete endast på din enhet och har ingen säkerhetskopiering i molnet. Du ansvarar för att säkerhetskopiera allt du inte vill förlora. Om du avinstallerar appen raderas dina appar och deras data.
+- **Du ansvarar för appar som du lägger till och för den åtkomst du ger dem.** Varje app som du bygger, importerar eller tar emot är innehåll från tredje part som vi inte har skrivit och inte granskar. Om du låter en app använda din kamera, din mikrofon eller din plats är det du som väljer att anförtro den den åtkomsten, och du kan när som helst dra tillbaka den under Inställningar → Behörighetscenter.
 
 ## 3. AI-genererat innehåll
 
@@ -40,6 +41,8 @@ Vi ger dig en personlig, icke-exklusiv, icke-överlåtbar och återkallelig lice
 ## 6. Tjänster från tredje part
 
 Whittle använder Google Firebase för anonym användningsanalys, kraschrapportering och meddelanden om appen. Andra tjänster från tredje part kontaktas endast på din begäran – till exempel när du delar en prompt med en extern AI-assistent eller skickar feedback. Vi ansvarar inte för tredjepartstjänsters tillgänglighet, innehåll eller policyer. I [integritetspolicyn](privacy.sv.html) finns information om vad var och en av dem tar emot.
+
+Detsamma gäller appar som du lägger till i Whittle: de är innehåll från tredje part, och vi ansvarar inte för hur de beter sig eller för vad de gör med kameran, mikrofonen, platsen eller annan åtkomst som du ger dem.
 
 ## 7. Friskrivning från garantier
 

@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective date:** July 30, 2026
+**Effective date:** November 30, 2026
 
 Whittle ("the app", "we") is built around a simple principle: **your work stays on your device.** There are no accounts, no cloud sync, and no servers of ours that ever see the apps you build.
 
@@ -13,6 +13,7 @@ To keep the app working we do collect a small amount of **anonymous usage and cr
 | **Your apps, their code and their data** | Stay on your device. We never receive them. |
 | **Anonymous usage & crash data** | Collected via Google Firebase, so we can see which screens are used and fix crashes. |
 | **Accounts, names, email, contacts, location, ads** | Not collected. No advertising, no data selling, no user profiling. |
+| **Camera, microphone, location** | Only for apps you add, and only after you allow it for that app. Whittle never sends any of it to us or anywhere else. |
 
 ## What stays on your device
 
@@ -25,6 +26,20 @@ Because your work lives only on your device:
 - To move your work to another device, export or share it yourself.
 
 The apps you install are served to Whittle's built-in viewer by a **local-only preview server running inside the app** (`127.0.0.1`). It is not reachable from the internet and sends nothing anywhere.
+
+## Camera, microphone and location {#camera-microphone-location}
+
+Whittle itself never uses your camera, microphone or location. **Apps you add** can ask for them through the same standard web features a website uses, and Whittle stands in between:
+
+- **You decide, per app.** The first time an app asks, Whittle asks you first, naming the app and what it wants. Your answer is remembered for that app only: allowing one app never lets another one in. If you allow it, your device may then ask once whether Whittle itself may use it.
+- **Only while the app is open.** Location is "while using the app" only, and Whittle never asks your device for background location. On iOS and on Android 10 and later, your device also cuts off camera, microphone and location access when an app leaves the screen. While an app is using one of them, a small indicator shows at the top of the screen.
+- **Change your mind any time** in **Settings → Permission Center**, on the app's own page (hold the app, then tap **Permissions**), or by turning access off for Whittle as a whole in your device's settings.
+
+**Whittle never sends camera images, microphone audio or your location to us or anyone else.** It passes them only to the app that asked, inside Whittle's viewer on your device.
+
+**What Whittle stores, on your device only:** your answer for each app and permission (allowed or not, and when), and a short usage log — when each use started and ended, keeping roughly the last 50 per app and permission — which is what the Permission Center shows. Neither is sent to us. Deleting an app deletes its answers and log with it; uninstalling Whittle deletes everything.
+
+**What an app does with the access you grant is up to that app.** Apps you add are third-party content — whether you wrote them, an AI did, or someone sent them to you — and we don't review them. Like any web page, an app you allow can send what it receives over the internet if its code does so. Only allow apps you trust.
 
 ## What we collect
 
@@ -61,6 +76,7 @@ There is currently no in-app switch to disable analytics or crash reporting. Uni
 
 - No name, email address, phone number, or account of any kind — there is no sign-up.
 - No precise location, contacts, photos, calendar, or microphone data.
+- No camera images, microphone audio or location from the apps you add — those go only to the app you allowed (see [Camera, microphone and location](#camera-microphone-location)).
 - No contents of the apps you build, the prompts you write, or the data your apps store.
 - No advertising ID, no cross-app or cross-site tracking, no ad networks.
 - We do not sell or share personal information, and we do not use your data to train AI models.
@@ -77,7 +93,7 @@ Whittle can hand an app-building prompt to a third-party AI chat assistant you a
 
 ### Apps you install
 
-An app you build or import runs in a sandboxed web view and can make its own network requests if its code does so. Whittle does not monitor, proxy, or log that traffic — but it also cannot vouch for it. Review code from an AI or a third party before installing it.
+An app you build or import runs in a sandboxed web view and can make its own network requests if its code does so. Whittle does not monitor, proxy, or log that traffic — but it also cannot vouch for it. Review code from an AI or a third party before installing it. If you let an app use your camera, microphone or location, the same goes for what it does with them — see [Camera, microphone and location](#camera-microphone-location).
 
 ### Summary
 

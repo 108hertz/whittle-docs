@@ -1,6 +1,6 @@
 # Politique de confidentialité
 
-**Date d'entrée en vigueur :** 30 juillet 2026
+**Date d'entrée en vigueur :** 30 novembre 2026
 
 *Cette traduction est fournie à titre indicatif. En cas de divergence avec la [version anglaise](privacy.html), la version anglaise prévaut.*
 
@@ -15,6 +15,7 @@ Pour assurer le bon fonctionnement de l'application, nous collectons toutefois u
 | **Vos apps, leur code et leurs données** | Restent sur votre appareil. Nous ne les recevons jamais. |
 | **Données d'utilisation et de plantage anonymes** | Collectées via Google Firebase, afin que nous puissions voir quels écrans sont utilisés et corriger les plantages. |
 | **Comptes, noms, adresse e-mail, contacts, localisation, publicité** | Non collectés. Aucune publicité, aucune vente de données, aucun profilage des utilisateurs. |
+| **Caméra, micro, localisation** | Uniquement pour les apps que vous ajoutez, et seulement après que vous l'avez autorisé pour cette app. Whittle n'en envoie jamais rien, ni à nous ni ailleurs. |
 
 ## Ce qui reste sur votre appareil
 
@@ -27,6 +28,20 @@ Votre travail n'existant que sur votre appareil :
 - Pour transférer votre travail sur un autre appareil, exportez-le ou partagez-le vous-même.
 
 Les apps que vous installez sont servies à la visionneuse intégrée de Whittle par un **serveur d'aperçu strictement local fonctionnant à l'intérieur de l'application** (`127.0.0.1`). Il n'est pas accessible depuis Internet et n'envoie rien nulle part.
+
+## Caméra, micro et localisation {#camera-microphone-location}
+
+Whittle n'utilise jamais lui-même votre caméra, votre micro ou votre localisation. **Les apps que vous ajoutez** peuvent les demander grâce aux mêmes fonctionnalités web standard qu'utilise un site web, et Whittle s'interpose :
+
+- **Vous décidez, app par app.** La première fois qu'une app les demande, Whittle vous pose d'abord la question, en précisant de quelle app il s'agit et ce qu'elle souhaite. Votre réponse n'est retenue que pour cette app : autoriser une app ne donne jamais accès à une autre. Si vous acceptez, votre appareil peut ensuite vous demander, une seule fois, si Whittle lui-même peut y accéder.
+- **Uniquement lorsque l'app est ouverte.** La localisation n'est accordée que « lorsque l'app est active », et Whittle ne demande jamais à votre appareil l'accès à la localisation en arrière-plan. Sur iOS et sur Android 10 et versions ultérieures, votre appareil coupe en outre l'accès à la caméra, au micro et à la localisation dès qu'une app quitte l'écran. Lorsqu'une app utilise l'un d'eux, un petit indicateur s'affiche en haut de l'écran.
+- **Vous pouvez changer d'avis à tout moment** dans **Réglages → Centre des autorisations**, sur la page de l'app (maintenez l'app enfoncée, puis touchez **Autorisations**), ou en désactivant l'accès pour l'ensemble de Whittle dans les réglages de votre appareil.
+
+**Whittle n'envoie jamais d'images de la caméra, de son du micro ni votre localisation, ni à nous ni à qui que ce soit.** Il ne les transmet qu'à l'app qui les a demandés, dans la visionneuse de Whittle, sur votre appareil.
+
+**Ce que Whittle conserve, uniquement sur votre appareil :** votre réponse pour chaque app et chaque autorisation (autorisée ou non, et quand), ainsi qu'un bref historique d'utilisation — le début et la fin de chaque utilisation, en conservant environ les 50 dernières par app et par autorisation —, c'est-à-dire ce qu'affiche le Centre des autorisations. Rien de tout cela ne nous est envoyé. Supprimer une app supprime avec elle ses réponses et son historique ; désinstaller Whittle supprime tout.
+
+**Ce qu'une app fait de l'accès que vous lui accordez dépend de cette app.** Les apps que vous ajoutez sont des contenus tiers — que vous les ayez écrites vous-même, qu'une IA l'ait fait ou que quelqu'un vous les ait envoyées — et nous ne les examinons pas. Comme toute page web, une app à laquelle vous donnez accès peut envoyer ce qu'elle reçoit sur Internet si son code le prévoit. N'accordez l'accès qu'aux apps en qui vous avez confiance.
 
 ## Ce que nous collectons
 
@@ -63,6 +78,7 @@ Il n'existe actuellement aucun réglage dans l'application permettant de désact
 
 - Aucun nom, adresse e-mail, numéro de téléphone ni compte d'aucune sorte — il n'y a pas d'inscription.
 - Aucune donnée de localisation précise, de contacts, de photos, de calendrier ou de microphone.
+- Aucune image de la caméra, aucun son du micro ni aucune localisation provenant des apps que vous ajoutez : ils ne vont qu'à l'app que vous avez autorisée (voir [Caméra, micro et localisation](#camera-microphone-location)).
 - Aucun contenu des apps que vous créez, des prompts que vous rédigez ou des données stockées par vos apps.
 - Aucun identifiant publicitaire, aucun suivi entre apps ou entre sites, aucun réseau publicitaire.
 - Nous ne vendons ni ne partageons d'informations personnelles, et nous n'utilisons pas vos données pour entraîner des modèles d'IA.
@@ -79,7 +95,7 @@ Whittle peut transmettre un prompt de création d'app à un assistant conversati
 
 ### Les apps que vous installez
 
-Une app que vous créez ou importez s'exécute dans une vue web isolée (sandbox) et peut effectuer ses propres requêtes réseau si son code le prévoit. Whittle ne surveille, ne relaie ni n'enregistre ce trafic — mais ne peut pas non plus s'en porter garant. Examinez le code provenant d'une IA ou d'un tiers avant de l'installer.
+Une app que vous créez ou importez s'exécute dans une vue web isolée (sandbox) et peut effectuer ses propres requêtes réseau si son code le prévoit. Whittle ne surveille, ne relaie ni n'enregistre ce trafic — mais ne peut pas non plus s'en porter garant. Examinez le code provenant d'une IA ou d'un tiers avant de l'installer. Si vous autorisez une app à utiliser votre caméra, votre micro ou votre localisation, il en va de même pour ce qu'elle en fait — voir [Caméra, micro et localisation](#camera-microphone-location).
 
 ### Récapitulatif
 

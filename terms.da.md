@@ -1,6 +1,6 @@
 # Brugsvilkår
 
-**Ikrafttrædelsesdato:** 30. juli 2026
+**Ikrafttrædelsesdato:** 30. november 2026
 
 *Dette er en oversættelse, der stilles til rådighed for nemheds skyld. Hvis den afviger fra den [engelske version](terms.html), har den engelske version forrang.*
 
@@ -15,6 +15,7 @@ Med Whittle kan du oprette små webapps (HTML, CSS og JavaScript) på din enhed 
 - **Du ejer det, du bygger.** Apps, kode og indhold, som du opretter i Whittle, tilhører dig. Vi gør ingen rettigheder gældende over dem.
 - **Du er ansvarlig for det, du bygger.** Du accepterer ikke at bruge Whittle til at oprette eller køre indhold, der er ulovligt, krænker andres rettigheder eller er udformet til at skade personer eller enheder.
 - **Dine data er dit ansvar.** Whittle gemmer kun dit arbejde på din enhed og har ingen sikkerhedskopi i skyen. Du er ansvarlig for at sikkerhedskopiere alt, hvad du ikke vil miste. Afinstallation af appen sletter dine apps og deres data.
+- **Apps, du tilføjer, og den adgang, du giver dem, er dit ansvar.** Enhver app, du bygger, importerer eller modtager, er tredjepartsindhold, som vi ikke har skrevet og ikke gennemgår. Hvis du lader en app bruge dit kamera, din mikrofon eller din placering, er det dig, der vælger at betro den den adgang, og du kan til enhver tid trække den tilbage under Indstillinger → Tilladelsescenter.
 
 ## 3. AI-genereret indhold
 
@@ -40,6 +41,8 @@ Vi giver dig en personlig, ikke-eksklusiv, ikke-overdragelig og tilbagekaldelig 
 ## 6. Tredjepartstjenester
 
 Whittle bruger Google Firebase til anonym brugsanalyse, nedbrudsrapportering og meddelelser om appen. Andre tredjepartstjenester kontaktes kun efter din anvisning — for eksempel når du deler en prompt med en ekstern AI-assistent eller sender feedback. Vi er ikke ansvarlige for tredjepartstjenesters tilgængelighed, indhold eller politikker. Se [privatlivspolitikken](privacy.da.html) for nærmere oplysninger om, hvad hver enkelt tjeneste modtager.
+
+Det samme gælder apps, du tilføjer til Whittle: de er tredjepartsindhold, og vi er ikke ansvarlige for, hvordan de opfører sig, eller for, hvad de gør med kameraet, mikrofonen, placeringen eller anden adgang, du giver dem.
 
 ## 7. Ansvarsfraskrivelse for garantier
 

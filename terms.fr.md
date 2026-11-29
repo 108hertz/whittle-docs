@@ -1,6 +1,6 @@
 # Conditions d'utilisation
 
-**Date d'entrée en vigueur :** 30 juillet 2026
+**Date d'entrée en vigueur :** 30 novembre 2026
 
 *Cette traduction est fournie à titre indicatif. En cas de divergence avec la [version anglaise](terms.html), la version anglaise prévaut.*
 
@@ -15,6 +15,7 @@ Whittle vous permet de créer de petites apps web (HTML, CSS et JavaScript) sur 
 - **Ce que vous créez vous appartient.** Les apps, le code et le contenu que vous créez dans Whittle sont à vous. Nous ne revendiquons aucun droit sur ceux-ci.
 - **Vous êtes responsable de ce que vous créez.** Vous vous engagez à ne pas utiliser Whittle pour créer ou exécuter un contenu illicite, portant atteinte aux droits de tiers ou conçu pour nuire à des personnes ou à des appareils.
 - **Vos données relèvent de votre responsabilité.** Whittle stocke votre travail uniquement sur votre appareil et ne dispose d'aucune sauvegarde dans le cloud. Il vous appartient de sauvegarder tout ce que vous ne souhaitez pas perdre. La désinstallation de l'application supprime vos apps et leurs données.
+- **Les apps que vous ajoutez, et l'accès que vous leur accordez, relèvent de votre responsabilité.** Toute app que vous créez, importez ou recevez est un contenu tiers que nous n'avons pas écrit et que nous n'examinons pas. Si vous autorisez une app à utiliser votre caméra, votre micro ou votre localisation, c'est vous qui choisissez de lui confier cet accès, et vous pouvez le retirer à tout moment dans Réglages → Centre des autorisations.
 
 ## 3. Contenu généré par l'IA
 
@@ -40,6 +41,8 @@ Nous vous accordons une licence personnelle, non exclusive, non transférable et
 ## 6. Services tiers
 
 Whittle utilise Google Firebase pour les statistiques d'utilisation anonymes, les rapports de plantage et les annonces relatives à l'application. Les autres services tiers ne sont sollicités qu'à votre initiative — par exemple lorsque vous partagez un prompt avec un assistant d'IA externe ou envoyez un commentaire. Nous ne sommes pas responsables de la disponibilité, du contenu ou des politiques des services tiers. Consultez la [Politique de confidentialité](privacy.fr.html) pour savoir ce que reçoit chacun d'eux.
+
+Il en va de même pour les apps que vous ajoutez à Whittle : ce sont des contenus tiers, et nous ne sommes responsables ni de leur comportement, ni de ce qu'elles font de la caméra, du micro, de la localisation ou de tout autre accès que vous leur accordez.
 
 ## 7. Exclusion de garanties
 

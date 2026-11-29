@@ -1,6 +1,6 @@
 # Kullanım Koşulları
 
-**Yürürlük tarihi:** 30 Temmuz 2026
+**Yürürlük tarihi:** 30 Kasım 2026
 
 *Bu çeviri kolaylık sağlamak amacıyla sunulmaktadır. [İngilizce sürüm](terms.html) ile arasında bir farklılık bulunması hâlinde İngilizce sürüm esas alınır.*
 
@@ -15,6 +15,7 @@ Whittle, yapay zekâ sohbet asistanlarının yardımıyla cihazınızda küçük
 - **Oluşturduklarınız size aittir.** Whittle'da oluşturduğunuz uygulamalar, kodlar ve içerikler sizindir. Bunlar üzerinde hiçbir hak iddia etmeyiz.
 - **Oluşturduklarınızdan siz sorumlusunuz.** Whittle'ı hukuka aykırı olan, başkalarının haklarını ihlal eden veya kişilere ya da cihazlara zarar vermek üzere tasarlanmış içerik oluşturmak veya çalıştırmak için kullanmamayı kabul edersiniz.
 - **Verileriniz sizin sorumluluğunuzdadır.** Whittle çalışmalarınızı yalnızca cihazınızda saklar ve bulut yedeği yoktur. Kaybetmek istemediğiniz her şeyi yedeklemekten siz sorumlusunuz. Uygulamayı kaldırmak, uygulamalarınızı ve verilerini siler.
+- **Eklediğiniz uygulamalardan ve onlara verdiğiniz erişimden siz sorumlusunuz.** Oluşturduğunuz, içe aktardığınız veya aldığınız her uygulama, bizim yazmadığımız ve incelemediğimiz üçüncü taraf içeriktir. Bir uygulamanın kameranızı, mikrofonunuzu veya konumunuzu kullanmasına izin verirseniz, bu erişimi ona emanet etmeyi siz seçersiniz ve istediğiniz zaman Ayarlar → İzin Merkezi'nden geri alabilirsiniz.
 
 ## 3. Yapay zekâ tarafından üretilen içerik
 
@@ -40,6 +41,8 @@ Size, Whittle'ı sahibi olduğunuz veya kontrolünüz altındaki cihazlarda, bu 
 ## 6. Üçüncü taraf hizmetler
 
 Whittle; anonim kullanım analizi, çökme raporlaması ve uygulama duyuruları için Google Firebase'i kullanır. Diğer üçüncü taraf hizmetlerle yalnızca sizin yönlendirmenizle iletişime geçilir — örneğin bir istemi harici bir yapay zekâ asistanıyla paylaşmak veya geri bildirim göndermek gibi. Üçüncü taraf hizmetlerin erişilebilirliğinden, içeriğinden veya politikalarından sorumlu değiliz. Her birinin ne aldığına ilişkin ayrıntılar için [Gizlilik Politikası](privacy.tr.html)'na bakın.
+
+Aynısı Whittle'a eklediğiniz uygulamalar için de geçerlidir: bunlar üçüncü taraf içeriktir ve nasıl davrandıklarından ya da kamera, mikrofon, konum veya onlara verdiğiniz başka herhangi bir erişimle ne yaptıklarından sorumlu değiliz.
 
 ## 7. Garanti reddi
 

@@ -1,6 +1,6 @@
 # Privatlivspolitik
 
-**Ikrafttrædelsesdato:** 30. juli 2026
+**Ikrafttrædelsesdato:** 30. november 2026
 
 *Dette er en oversættelse, der stilles til rådighed for nemheds skyld. Hvis den afviger fra den [engelske version](privacy.html), har den engelske version forrang.*
 
@@ -15,6 +15,7 @@ For at holde appen kørende indsamler vi en lille mængde **anonyme brugs- og ne
 | **Dine apps, deres kode og deres data** | Forbliver på din enhed. Vi modtager dem aldrig. |
 | **Anonyme brugs- og nedbrudsdata** | Indsamles via Google Firebase, så vi kan se, hvilke skærme der bruges, og rette nedbrud. |
 | **Konti, navne, e-mail, kontakter, placering, annoncer** | Indsamles ikke. Ingen annoncering, intet salg af data, ingen profilering af brugere. |
+| **Kamera, mikrofon, placering** | Kun for apps, du tilføjer, og kun når du har tilladt det for den app. Whittle sender aldrig noget af det til os eller andre steder hen. |
 
 ## Hvad der forbliver på din enhed
 
@@ -27,6 +28,20 @@ Fordi dit arbejde kun findes på din enhed:
 - Hvis du vil flytte dit arbejde til en anden enhed, skal du selv eksportere eller dele det.
 
 De apps, du installerer, leveres til Whittles indbyggede visning af en **lokal forhåndsvisningsserver, der kun kører inde i appen** (`127.0.0.1`). Den kan ikke nås fra internettet og sender intet nogen steder hen.
+
+## Kamera, mikrofon og placering {#camera-microphone-location}
+
+Whittle bruger aldrig selv dit kamera, din mikrofon eller din placering. **Apps, du tilføjer**, kan bede om dem via de samme standardfunktioner på nettet, som et websted bruger, og Whittle står imellem:
+
+- **Du bestemmer, for hver app.** Første gang en app spørger, spørger Whittle dig først og fortæller, hvilken app det er, og hvad den vil have. Dit svar huskes kun for den app: at tillade én app lukker aldrig en anden ind. Hvis du tillader det, kan din enhed derefter spørge én gang, om Whittle selv må bruge det.
+- **Kun mens appen er åben.** Placering gælder kun "mens appen er i brug", og Whittle beder aldrig din enhed om placering i baggrunden. På iOS og på Android 10 og nyere afbryder din enhed desuden adgangen til kamera, mikrofon og placering, når en app forlader skærmen. Mens en app bruger en af dem, vises en lille indikator øverst på skærmen.
+- **Skift mening når som helst** under **Indstillinger → Tilladelsescenter**, på appens egen side (hold på appen, og tryk derefter på **Tilladelser**) eller ved at slå adgangen fra for hele Whittle i din enheds indstillinger.
+
+**Whittle sender aldrig billeder fra kameraet, lyd fra mikrofonen eller din placering til os eller nogen andre.** De gives kun videre til den app, der bad om dem, inde i Whittles visning på din enhed.
+
+**Det gemmer Whittle, kun på din enhed:** dit svar for hver app og tilladelse (tilladt eller ej, og hvornår) og en kort brugslog – hvornår hver brug begyndte og sluttede, med omkring de seneste 50 pr. app og tilladelse – som er det, Tilladelsescenter viser. Ingen af delene sendes til os. Når du sletter en app, slettes dens svar og log sammen med den; afinstallerer du Whittle, slettes det hele.
+
+**Hvad en app gør med den adgang, du giver den, er op til appen.** Apps, du tilføjer, er tredjepartsindhold – uanset om du selv har skrevet dem, en AI har gjort det, eller nogen har sendt dem til dig – og vi gennemgår dem ikke. Som enhver webside kan en app, du giver adgang, sende det, den modtager, over internettet, hvis dens kode gør det. Giv kun adgang til apps, du stoler på.
 
 ## Hvad vi indsamler
 
@@ -63,6 +78,7 @@ Der er i øjeblikket ingen kontakt i appen til at deaktivere analyse eller nedbr
 
 - Intet navn, ingen e-mailadresse, intet telefonnummer og ingen konto af nogen art — der er ingen tilmelding.
 - Ingen præcis placering, kontakter, fotos, kalender- eller mikrofondata.
+- Ingen billeder fra kameraet, lyd fra mikrofonen eller placering fra de apps, du tilføjer – de går kun til den app, du har givet lov (se [Kamera, mikrofon og placering](#camera-microphone-location)).
 - Intet indhold fra de apps, du bygger, de prompts, du skriver, eller de data, dine apps gemmer.
 - Intet annoncerings-id, ingen sporing på tværs af apps eller websteder, ingen annoncenetværk.
 - Vi sælger eller deler ikke personoplysninger, og vi bruger ikke dine data til at træne AI-modeller.
@@ -79,7 +95,7 @@ Whittle kan overdrage en prompt til at bygge en app til en tredjeparts AI-chatas
 
 ### Apps, du installerer
 
-En app, du bygger eller importerer, kører i en isoleret webvisning (sandbox) og kan foretage sine egne netværksanmodninger, hvis dens kode gør det. Whittle overvåger, videresender eller logger ikke denne trafik — men kan heller ikke stå inde for den. Gennemgå kode fra en AI eller en tredjepart, før du installerer den.
+En app, du bygger eller importerer, kører i en isoleret webvisning (sandbox) og kan foretage sine egne netværksanmodninger, hvis dens kode gør det. Whittle overvåger, videresender eller logger ikke denne trafik — men kan heller ikke stå inde for den. Gennemgå kode fra en AI eller en tredjepart, før du installerer den. Hvis du lader en app bruge dit kamera, din mikrofon eller din placering, gælder det samme for, hvad den gør med dem – se [Kamera, mikrofon og placering](#camera-microphone-location).
 
 ### Oversigt
 

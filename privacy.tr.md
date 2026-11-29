@@ -1,6 +1,6 @@
 # Gizlilik Politikası
 
-**Yürürlük tarihi:** 30 Temmuz 2026
+**Yürürlük tarihi:** 30 Kasım 2026
 
 *Bu çeviri kolaylık sağlamak amacıyla sunulmaktadır. [İngilizce sürüm](privacy.html) ile arasında bir farklılık bulunması hâlinde İngilizce sürüm esas alınır.*
 
@@ -15,6 +15,7 @@ Uygulamanın çalışmaya devam etmesi için az miktarda **anonim kullanım ve �
 | **Uygulamalarınız, kodları ve verileri** | Cihazınızda kalır. Bize hiçbir zaman ulaşmaz. |
 | **Anonim kullanım ve çökme verileri** | Hangi ekranların kullanıldığını görebilmek ve çökmeleri giderebilmek için Google Firebase aracılığıyla toplanır. |
 | **Hesaplar, adlar, e-posta, kişiler, konum, reklamlar** | Toplanmaz. Reklam yoktur, veri satışı yoktur, kullanıcı profili oluşturma yoktur. |
+| **Kamera, mikrofon, konum** | Yalnızca eklediğiniz uygulamalar için ve yalnızca o uygulamaya izin verdikten sonra. Whittle bunların hiçbirini bize ya da başka bir yere göndermez. |
 
 ## Cihazınızda kalanlar
 
@@ -27,6 +28,20 @@ Whittle'da oluşturduğunuz her şey — oluşturduğunuz veya içe aktardığı
 - Çalışmalarınızı başka bir cihaza taşımak için bunları kendiniz dışa aktarmanız veya paylaşmanız gerekir.
 
 Yüklediğiniz uygulamalar, Whittle'ın yerleşik görüntüleyicisine **uygulamanın içinde çalışan ve yalnızca yerel olan bir önizleme sunucusu** (`127.0.0.1`) tarafından sunulur. Bu sunucuya internetten erişilemez ve hiçbir yere hiçbir şey göndermez.
+
+## Kamera, mikrofon ve konum {#camera-microphone-location}
+
+Whittle'ın kendisi kameranızı, mikrofonunuzu veya konumunuzu hiçbir zaman kullanmaz. **Eklediğiniz uygulamalar**, herhangi bir web sitesinin kullandığı standart web özellikleriyle bunları isteyebilir; Whittle ise araya girer:
+
+- **Her uygulama için siz karar verirsiniz.** Bir uygulama ilk kez istediğinde Whittle önce size sorar ve hangi uygulamanın ne istediğini belirtir. Yanıtınız yalnızca o uygulama için hatırlanır: bir uygulamaya izin vermek, başka bir uygulamaya asla erişim açmaz. İzin verirseniz cihazınız ardından Whittle'ın kendisinin bunu kullanıp kullanamayacağını bir kez sorabilir.
+- **Yalnızca uygulama açıkken.** Konum yalnızca "uygulama kullanılırken" geçerlidir ve Whittle cihazınızdan hiçbir zaman arka planda konum erişimi istemez. iOS'ta ve Android 10 ve sonrasında cihazınız, bir uygulama ekrandan çıktığında kamera, mikrofon ve konum erişimini ayrıca keser. Bir uygulama bunlardan birini kullanırken ekranın üst kısmında küçük bir gösterge görünür.
+- **Fikrinizi istediğiniz zaman değiştirin**: **Ayarlar → İzin Merkezi**'nden, uygulamanın kendi sayfasından (uygulamayı basılı tutun, ardından **İzinler**'e dokunun) ya da cihazınızın ayarlarında Whittle'ın tamamı için erişimi kapatarak.
+
+**Whittle, kameradan görüntüleri, mikrofondan sesi veya konumunuzu hiçbir zaman bize ya da başka birine göndermez.** Bunları yalnızca isteyen uygulamaya, cihazınızdaki Whittle görüntüleyicisinin içinde iletir.
+
+**Whittle'ın yalnızca cihazınızda sakladıkları:** her uygulama ve izin için yanıtınız (izin verilip verilmediği ve ne zaman) ve kısa bir kullanım kaydı — her kullanımın ne zaman başlayıp bittiği; uygulama ve izin başına yaklaşık son 50 kullanım tutulur. İzin Merkezi'nin gösterdiği de budur. Bunların hiçbiri bize gönderilmez. Bir uygulamayı sildiğinizde yanıtları ve kaydı da onunla birlikte silinir; Whittle'ı kaldırdığınızda her şey silinir.
+
+**Bir uygulamanın verdiğiniz erişimle ne yapacağı o uygulamaya bağlıdır.** Eklediğiniz uygulamalar, ister kendiniz yazmış olun, ister bir yapay zekâ yazmış olsun, ister biri size göndermiş olsun, üçüncü taraf içeriktir ve biz bunları incelemeyiz. Her web sayfası gibi, erişim verdiğiniz bir uygulama da kodu böyle yapıyorsa aldıklarını internet üzerinden gönderebilir. Yalnızca güvendiğiniz uygulamalara erişim verin.
 
 ## Topladıklarımız
 
@@ -63,6 +78,7 @@ Bildirimlere izin verirseniz, uygulamayla ilgili ara sıra duyurular gönderebil
 
 - Ad, e-posta adresi, telefon numarası veya herhangi bir türde hesap yoktur — kayıt olma yoktur.
 - Kesin konum, kişiler, fotoğraflar, takvim veya mikrofon verisi yoktur.
+- Eklediğiniz uygulamalardan kamera görüntüsü, mikrofon sesi veya konum yok — bunlar yalnızca izin verdiğiniz uygulamaya gider (bkz. [Kamera, mikrofon ve konum](#camera-microphone-location)).
 - Oluşturduğunuz uygulamaların içeriği, yazdığınız istemler veya uygulamalarınızın depoladığı veriler yoktur.
 - Reklam kimliği yoktur, uygulamalar veya siteler arası izleme yoktur, reklam ağı yoktur.
 - Kişisel bilgileri satmayız veya paylaşmayız ve verilerinizi yapay zekâ modellerini eğitmek için kullanmayız.
@@ -79,7 +95,7 @@ Whittle, uygulama oluşturma istemini halihazırda kullandığınız üçüncü 
 
 ### Yüklediğiniz uygulamalar
 
-Oluşturduğunuz veya içe aktardığınız bir uygulama, korumalı alanda (sandbox) çalışan bir web görünümünde yürütülür ve kodu bunu gerektiriyorsa kendi ağ isteklerini yapabilir. Whittle bu trafiği izlemez, bir ara sunucu üzerinden geçirmez veya günlüğe kaydetmez — ancak bu trafiğin güvenilirliğine de kefil olamaz. Yapay zekâdan veya üçüncü bir taraftan gelen kodu yüklemeden önce inceleyin.
+Oluşturduğunuz veya içe aktardığınız bir uygulama, korumalı alanda (sandbox) çalışan bir web görünümünde yürütülür ve kodu bunu gerektiriyorsa kendi ağ isteklerini yapabilir. Whittle bu trafiği izlemez, bir ara sunucu üzerinden geçirmez veya günlüğe kaydetmez — ancak bu trafiğin güvenilirliğine de kefil olamaz. Yapay zekâdan veya üçüncü bir taraftan gelen kodu yüklemeden önce inceleyin. Bir uygulamanın kameranızı, mikrofonunuzu veya konumunuzu kullanmasına izin verirseniz, bunlarla ne yaptığı için de aynısı geçerlidir — bkz. [Kamera, mikrofon ve konum](#camera-microphone-location).
 
 ### Özet
 

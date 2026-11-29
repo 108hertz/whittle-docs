@@ -1,6 +1,6 @@
 # Mga Tuntunin ng Paggamit
 
-**Petsa ng bisa:** Hulyo 30, 2026
+**Petsa ng bisa:** Nobyembre 30, 2026
 
 *Ito ay salin na ibinigay para sa inyong kaginhawahan. Kung may pagkakaiba ito sa [bersyong Ingles](terms.html), ang bersyong Ingles ang mananaig.*
 
@@ -15,6 +15,7 @@ Pinapayagan kayo ng Whittle na lumikha ng maliliit na web app (HTML, CSS, at Jav
 - **Pag-aari ninyo ang inyong binubuo.** Ang mga app, code, at nilalamang nilikha ninyo sa Whittle ay sa inyo. Wala kaming inaangking anumang karapatan sa mga ito.
 - **Kayo ang may pananagutan sa inyong binubuo.** Sumasang-ayon kayong hindi gagamitin ang Whittle upang lumikha o magpatakbo ng nilalamang labag sa batas, lumalabag sa mga karapatan ng iba, o idinisenyo upang makapinsala sa mga tao o device.
 - **Kayo ang may pananagutan sa inyong datos.** Iniimbak lamang ng Whittle ang inyong gawa sa inyong device at wala itong cloud backup. Kayo ang may pananagutang mag-back up ng anumang ayaw ninyong mawala. Ang pag-uninstall sa app ay nagbubura sa inyong mga app at sa datos ng mga ito.
+- **Kayo ang may pananagutan sa mga app na idinaragdag ninyo at sa access na ibinibigay ninyo sa kanila.** Ang anumang app na binubuo, ini-import o natatanggap ninyo ay nilalaman ng third party na hindi namin isinulat at hindi namin sinusuri. Kung papayagan ninyo ang isang app na gamitin ang inyong camera, mikropono o lokasyon, kayo ang nagpapasyang ipagkatiwala rito ang access na iyon, at maaari ninyo itong bawiin anumang oras sa Mga setting → Permission Center.
 
 ## 3. Nilalamang nilikha ng AI
 
@@ -40,6 +41,8 @@ Pinagkakalooban namin kayo ng isang personal, hindi eksklusibo, hindi maililipat
 ## 6. Mga serbisyo ng third party
 
 Gumagamit ang Whittle ng Google Firebase para sa anonimong analytics ng paggamit, pag-uulat ng crash, at mga anunsyo ng app. Ang ibang mga serbisyo ng third party ay kinokontak lamang ayon sa inyong utos — halimbawa, ang pagbabahagi ng prompt sa isang panlabas na AI assistant, o ang pagpapadala ng feedback. Hindi kami mananagot sa availability, nilalaman, o mga patakaran ng mga serbisyo ng third party. Tingnan ang [Patakaran sa Privacy](privacy.fil.html) para sa mga detalye kung ano ang natatanggap ng bawat isa.
+
+Ganoon din sa mga app na idinaragdag ninyo sa Whittle: nilalaman ng third party ang mga ito, at hindi kami mananagot sa kung paano kumikilos ang mga ito o sa kung ano ang ginagawa nila sa camera, mikropono, lokasyon o anumang ibang access na ibinibigay ninyo sa kanila.
 
 ## 7. Pagtatatwa ng mga warranty
 

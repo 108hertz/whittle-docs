@@ -1,6 +1,6 @@
 # Nutzungsbedingungen
 
-**Gültig ab:** 30. Juli 2026
+**Gültig ab:** 30. November 2026
 
 *Diese Übersetzung wird ausschließlich zur Erleichterung bereitgestellt. Bei Abweichungen von der [englischen Fassung](terms.html) ist die englische Fassung maßgeblich.*
 
@@ -15,6 +15,7 @@ Mit Whittle können Sie mithilfe von KI-Chat-Assistenten kleine Web-Apps (HTML, 
 - **Was Sie erstellen, gehört Ihnen.** Apps, Code und Inhalte, die Sie in Whittle erstellen, sind Ihr Eigentum. Wir beanspruchen keine Rechte daran.
 - **Sie sind für das verantwortlich, was Sie erstellen.** Sie verpflichten sich, Whittle nicht zu nutzen, um Inhalte zu erstellen oder auszuführen, die rechtswidrig sind, Rechte Dritter verletzen oder darauf ausgelegt sind, Menschen oder Geräten zu schaden.
 - **Für Ihre Daten sind Sie selbst verantwortlich.** Whittle speichert Ihre Arbeit ausschließlich auf Ihrem Gerät und bietet keine Cloud-Sicherung. Sie sind dafür verantwortlich, alles zu sichern, was Sie nicht verlieren möchten. Bei der Deinstallation der App werden Ihre Apps und deren Daten gelöscht.
+- **Für Apps, die Sie hinzufügen, und den Zugriff, den Sie ihnen gewähren, sind Sie verantwortlich.** Jede App, die Sie erstellen, importieren oder erhalten, ist ein Inhalt Dritter, den wir weder geschrieben haben noch prüfen. Wenn Sie einer App die Nutzung Ihrer Kamera, Ihres Mikrofons oder Ihres Standorts erlauben, entscheiden Sie sich, ihr diesen Zugriff anzuvertrauen, und Sie können ihn jederzeit unter Einstellungen → Berechtigungscenter widerrufen.
 
 ## 3. KI-generierte Inhalte
 
@@ -40,6 +41,8 @@ Wir gewähren Ihnen eine persönliche, nicht ausschließliche, nicht übertragba
 ## 6. Dienste Dritter
 
 Whittle verwendet Google Firebase für anonyme Nutzungsanalysen, Absturzberichte und Mitteilungen zur App. Andere Dienste Dritter werden nur auf Ihre Veranlassung hin kontaktiert – zum Beispiel, wenn Sie einen Prompt mit einem externen KI-Assistenten teilen oder Feedback senden. Wir sind nicht verantwortlich für die Verfügbarkeit, die Inhalte oder die Richtlinien von Diensten Dritter. Einzelheiten dazu, was jeder dieser Dienste erhält, finden Sie in der [Datenschutzerklärung](privacy.de.html).
+
+Dasselbe gilt für Apps, die Sie zu Whittle hinzufügen: Sie sind Inhalte Dritter, und wir sind weder für ihr Verhalten verantwortlich noch dafür, was sie mit der Kamera, dem Mikrofon, dem Standort oder einem anderen Zugriff tun, den Sie ihnen gewähren.
 
 ## 7. Gewährleistungsausschluss
 
