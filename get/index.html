@@ -2,7 +2,14 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="referrer" content="no-referrer" />
+  <!--
+    Governs this page and the shared app in the frame, which inherits it. Inline, data: and eval'd
+    scripts are the app itself; everything that would reach the network is closed.
+  -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' data: blob:; worker-src blob:; style-src 'unsafe-inline' data:; img-src data: blob:; font-src data:; media-src data: blob:; connect-src data: blob:; form-action 'none'; base-uri 'none'; object-src 'none'" />
   <title>Get Whittle</title>
   <meta name="description" content="Whittle installs, hosts and runs HTML apps offline on your phone. Get it on the App Store or Google Play." />
   <link rel="canonical" href="https://108hertz.github.io/whittle-docs/get/" />
@@ -22,75 +29,653 @@
     whittle://app/ with no id only brings Whittle forward, in every released version.
     /get/?import (the link sent with a shared app) opens whittle://import instead: Whittle's
     import page, ready for the attached file.
+    /get/#a=... (an app sent as a link) runs that app here, in a sandboxed frame, and offers to
+    install it. The app travels in the fragment, which browsers never send to a server, so nothing
+    on this page may read location.href and send it anywhere: no analytics, no third-party scripts.
+    Format, limits and safety model: docs/share-link-page.md in the app's repo.
+
+    The hero mirrors the app's onboarding (OnboardingScreen.AppCluster): the breathing Rings mark
+    with six sample-app tiles flying out of it. Timings, orbit and tile colours are copied from the
+    app's WhittleMotion / WhittleSizes / tile palette — keep them in step. The page paints before it
+    tries the app, and replays the hero when the user comes back to it, so it's never a blank tab.
   -->
+
+  <style>
+    :root {
+      --bg: #F5F4F0; --card: #FDFCF9; --ink: #2A2D66; --ink2: #454A56; --ink3: #68676F;
+      --line: #E3E1D9; --accent: #2A2D66; --on-accent: #FDFCF9; --accent-soft: #E8E8F1;
+      --apricot: #EE9A62; --apricot-deep: #9A4C1A; --sky: #4FA8CC;
+      --t-orange: #FAE6CF; --t-red: #F7DEDF; --t-green: #E0EEDB;
+      --t-blue: #DFE8F3; --t-purple: #EFE1EF; --t-cyan: #D9EDED;
+      --tile-shadow: 0 4px 10px rgba(42,45,102,.14), 0 1px 3px rgba(42,45,102,.10);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #2B323B; --card: #343D46; --ink: #E8EBF0; --ink2: #C0C5CE; --ink3: #A3ADB8;
+        --line: #3D4650; --accent: #A9B1EC; --on-accent: #1F252C; --accent-soft: #3B4260;
+        --apricot: #F9AE58; --apricot-deep: #F9AE58; --sky: #6CB6D9;
+        --t-orange: #F9AE58; --t-red: #F27C82; --t-green: #99C794;
+        --t-blue: #6699CC; --t-purple: #C695C6; --t-cyan: #5FB4B4;
+        --tile-shadow: 0 4px 12px rgba(0,0,0,.35), 0 1px 3px rgba(0,0,0,.25);
+      }
+    }
+    *, *::before, *::after { box-sizing: border-box }
+    html { background: var(--bg) }
+    body {
+      margin: 0; min-height: 100vh; min-height: 100dvh;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: max(24px, env(safe-area-inset-top)) 16px max(24px, env(safe-area-inset-bottom));
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.5; color: var(--ink2); background: var(--bg); -webkit-font-smoothing: antialiased;
+    }
+    main { width: 100%; max-width: 400px; text-align: center }
+
+    /* ---- Hero: the onboarding cluster ---- */
+    .hero { position: relative; height: 232px; margin: 0 auto 28px; max-width: 320px }
+    .mark { position: absolute; left: 50%; top: 50%; width: 72px; height: 72px; margin: -36px 0 0 -36px }
+    .mark .r1 { stroke: var(--ink) } .mark .r2 { stroke: var(--apricot) } .mark .r3 { stroke: var(--sky) }
+    .mark .dot { fill: var(--ink) }
+    .mark > * { transform-origin: 50px 54px; animation: breathe 4s ease-in-out infinite alternate }
+    .mark .r3 { animation-delay: 0ms } .mark .r2 { animation-delay: 220ms }
+    .mark .r1 { animation-delay: 440ms } .mark .dot { animation-delay: 660ms }
+    @keyframes breathe {
+      from { transform: scale(.955); opacity: .45 }
+      to   { transform: scale(1.045); opacity: 1 }
+    }
+    .tile {
+      position: absolute; left: 50%; top: 50%; width: 56px; height: 56px; margin: -28px 0 0 -28px;
+      border-radius: 14px; display: grid; place-items: center; font-size: 26px; line-height: 1;
+      box-shadow: var(--tile-shadow);
+      transform: translate(0, 0) scale(.35) rotate(0deg); opacity: 0;
+    }
+    .play .tile { animation: fly 720ms cubic-bezier(.16, 1, .3, 1) both; animation-delay: calc(var(--i) * 90ms) }
+    @keyframes fly {
+      0%   { transform: translate(0, 0) scale(.35) rotate(0deg); opacity: 0 }
+      50%  { opacity: 1 }
+      100% { transform: translate(var(--dx), var(--dy)) scale(1) rotate(var(--tilt)); opacity: 1 }
+    }
+
+    /* ---- Copy ---- */
+    h1 { margin: 0 0 10px; font-size: 1.75rem; line-height: 1.2; letter-spacing: -.01em; color: var(--ink) }
+    .lede { margin: 0 0 14px; font-size: 1.02rem }
+    .promise { margin: 0 0 28px; font-size: .8rem; font-weight: 500; color: var(--ink3) }
+    .steps { list-style: none; margin: 0 0 28px; padding: 0; text-align: left; counter-reset: s }
+    .steps li {
+      counter-increment: s; position: relative; padding: 12px 14px 12px 52px; margin-bottom: 8px;
+      background: var(--card); border: 1px solid var(--line); border-radius: 14px; color: var(--ink2);
+    }
+    .steps li::before {
+      content: counter(s); position: absolute; left: 14px; top: 50%; margin-top: -13px;
+      width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center;
+      background: var(--accent-soft); color: var(--ink); font-weight: 700; font-size: .85rem;
+    }
+    .steps b { color: var(--ink) }
+
+    /* ---- Actions ---- */
+    .btn {
+      display: block; margin: 0 0 10px; padding: 14px 16px; border-radius: 14px;
+      background: var(--accent); color: var(--on-accent); font-weight: 600; text-decoration: none;
+      transition: transform .12s ease, opacity .12s ease;
+    }
+    .btn:active { transform: scale(.98); opacity: .9 }
+    .status { min-height: 1.5em; margin: 6px 0 14px; font-size: .85rem; color: var(--ink3) }
+    .status .spin {
+      display: inline-block; width: 10px; height: 10px; margin-right: 6px; vertical-align: -1px;
+      border: 2px solid var(--apricot); border-right-color: transparent; border-radius: 50%;
+      animation: spin .8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg) } }
+    .more { display: inline-block; margin-top: 10px; color: var(--apricot-deep); text-decoration: none; font-weight: 500; font-size: .9rem }
+    [hidden] { display: none !important }
+
+    /* ---- A shared app, running here ---- */
+    .sharing { justify-content: flex-start }
+    .sharing .hero { display: none }
+    .sharing h1 { font-size: 1.5rem; overflow-wrap: anywhere }
+    .frame {
+      height: min(72vh, 760px); height: min(72dvh, 760px); min-height: 380px; margin: 0 0 16px; overflow: hidden;
+      border: 1px solid var(--line); border-radius: 24px; background: var(--card);
+    }
+    .frame iframe { display: block; width: 100%; height: 100%; border: 0 }
+    .note { margin: 0 0 16px; font-size: .9rem; color: var(--ink2) }
+    button.btn { width: 100%; border: 0; font: inherit; font-weight: 600; cursor: pointer }
+    .btn.quiet { background: var(--accent-soft); color: var(--ink) }
+    .btn:focus-visible, .more:focus-visible { outline: 3px solid var(--apricot); outline-offset: 3px }
+
+    @media (prefers-reduced-motion: reduce) {
+      .mark > *, .status .spin { animation: none }
+      .tile, .play .tile {
+        animation: none; opacity: 1; transform: translate(var(--dx), var(--dy)) rotate(var(--tilt));
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="hero" id="hero" aria-hidden="true">
+      <svg class="mark" viewBox="0 0 100 100" fill="none" stroke-linecap="round" stroke-width="9">
+        <path class="r1" d="M75.5 28.5 A36 36 0 1 0 82.6 69.2" />
+        <path class="r2" d="M68.4 35.6 A26 26 0 1 0 73.6 65.0" />
+        <path class="r3" d="M61.3 42.7 A16 16 0 1 0 64.5 60.8" />
+        <circle class="dot" cx="50" cy="54" r="4.5" />
+      </svg>
+    </div>
+
+    <!-- /get/ : someone sent a link to Whittle itself -->
+    <section id="get">
+      <h1>Make the app you wish existed.</h1>
+      <p class="lede">Describe it to the AI chat you already use, or bring code you have. Whittle runs it right on your phone.</p>
+      <p class="promise">Works offline · Stays on your device · Opens from your home screen</p>
+    </section>
+
+    <!-- /get/?import : sent along with a shared app file -->
+    <section id="import" hidden>
+      <h1>Someone shared an app with you.</h1>
+      <p class="lede">It came as a file. Whittle turns it into a real app on your phone in three taps.</p>
+      <ol class="steps">
+        <li><b>Save the file</b> from the message to your phone.</li>
+        <li><b>Open Whittle</b> — it lands on the import page.</li>
+        <li><b>Pick the file.</b> It's on your home screen, ready to use.</li>
+      </ol>
+    </section>
+
+    <!-- /get/#a=... : an app sent as a link -->
+    <section id="share" hidden>
+      <h1 id="app-name">An app made with Whittle</h1>
+      <p class="lede" id="share-lede">Try it here. Nothing is installed, and what you enter isn't saved.</p>
+      <div class="frame" id="frame">
+        <iframe id="app" title="The shared app" sandbox="allow-scripts allow-forms allow-modals" referrerpolicy="no-referrer"></iframe>
+      </div>
+      <p class="note" id="limited" role="status" hidden>This app also uses the internet, which is switched off here. It can do more in Whittle.</p>
+      <button class="btn" id="install" type="button" hidden>Install in Whittle</button>
+      <p class="note" id="install-help" role="status" hidden>Nothing happened? Get Whittle below, then open this link again. If you have it already, open Whittle, tap +, choose “I already have the code” and paste: this link is on your clipboard.</p>
+      <p class="note" id="on-phone" hidden>Want to keep it? Open this link on a phone with Whittle.</p>
+      <button class="btn quiet" id="copy" type="button">Copy link</button>
+    </section>
+
+    <!-- A link that is cut off, forged, or from a newer Whittle -->
+    <section id="broken" hidden>
+      <h1>This app didn’t come through</h1>
+      <p class="lede" id="broken-why">Part of the link may be missing. Ask for the link again, or for the app as a file.</p>
+    </section>
+
+    <p class="status" id="status" aria-live="polite"></p>
+    <a class="btn" id="open" href="whittle://app/" hidden>Open Whittle</a>
+    <a class="btn" id="ios" href="https://apps.apple.com/app/id6796012035">Download on the App Store</a>
+    <a class="btn" id="android" href="https://play.google.com/store/apps/details?id=app.whittle">Get it on Google Play</a>
+    <a class="more" href="https://108hertz.github.io/whittle-docs/">Learn more about Whittle</a>
+  </main>
+
+  <script>
+  /**
+   * Turns a share link's payload into a page for the frame. The payload is anyone's text: every size,
+   * offset and path is checked, and the app's text reaches this page only as textContent or srcdoc.
+   */
+  const WhittleShare = (() => {
+    'use strict';
+    // The same limits as ShareLink.kt.
+    const MAX_PAYLOAD_CHARS = 96000;
+    const MAX_INFLATED_BYTES = 4 * 1024 * 1024;
+    const MAX_ENTRIES = 5001;
+    const PACKAGE_VERSION = 1;
+
+    function base64UrlToBytes(text) {
+      if (text.length > MAX_PAYLOAD_CHARS) throw new Error('too-large');
+      if (!/^[A-Za-z0-9_-]+$/.test(text) || text.length % 4 === 1) throw new Error('invalid');
+      let b64 = text.replace(/-/g, '+').replace(/_/g, '/');
+      while (b64.length % 4) b64 += '=';
+      const bin = atob(b64);
+      const out = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+      return out;
+    }
+
+    async function inflateRaw(bytes) {
+      if (typeof DecompressionStream === 'undefined') throw new Error('old-browser');
+      let inflater;
+      try { inflater = new DecompressionStream('deflate-raw'); } catch { throw new Error('old-browser'); }
+      const reader = new Blob([bytes]).stream().pipeThrough(inflater).getReader();
+      const chunks = [];
+      let total = 0;
+      for (;;) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        total += value.length;
+        if (total > MAX_INFLATED_BYTES) { await reader.cancel(); throw new Error('invalid'); }
+        chunks.push(value);
+      }
+      const out = new Uint8Array(total);
+      let at = 0;
+      for (const c of chunks) { out.set(c, at); at += c.length; }
+      return out;
+    }
+
+    /** A stored-only zip (what BackupCodec writes) as Map<name, Uint8Array>. Bounds-checked throughout. */
+    function readStoredZip(bytes) {
+      const dv = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
+      const u16 = (p) => dv.getUint16(p, true);
+      const u32 = (p) => dv.getUint32(p, true);
+      const fail = () => { throw new Error('invalid'); };
+      if (bytes.length < 22) fail();
+      let eocd = -1;
+      for (let i = bytes.length - 22; i >= Math.max(0, bytes.length - 22 - 65535); i--) {
+        if (u32(i) === 0x06054b50) { eocd = i; break; }
+      }
+      if (eocd < 0) fail();
+      const count = u16(eocd + 10);
+      if (count > MAX_ENTRIES) fail();
+      let p = u32(eocd + 16);
+      const names = new TextDecoder('utf-8', { fatal: true });
+      const entries = new Map();
+      for (let n = 0; n < count; n++) {
+        if (p + 46 > bytes.length || u32(p) !== 0x02014b50) fail();
+        const method = u16(p + 10), size = u32(p + 20), usize = u32(p + 24);
+        const nameLen = u16(p + 28), extraLen = u16(p + 30), commentLen = u16(p + 32);
+        const local = u32(p + 42);
+        if (method !== 0 || size !== usize || p + 46 + nameLen > bytes.length) fail();
+        const name = names.decode(bytes.subarray(p + 46, p + 46 + nameLen));
+        if (local + 30 > bytes.length || u32(local) !== 0x04034b50) fail();
+        const start = local + 30 + u16(local + 26) + u16(local + 28);
+        if (start + size > bytes.length || entries.has(name)) fail();
+        entries.set(name, bytes.subarray(start, start + size));
+        p += 46 + nameLen + extraLen + commentLen;
+      }
+      return entries;
+    }
+
+    function isSafePath(path) {
+      return typeof path === 'string' && path.length > 0 && path.length <= 512 &&
+        !path.includes('\\') && !path.includes('\0') && !path.startsWith('/') && !/^[A-Za-z]:/.test(path) &&
+        path.split('/').every((s) => s !== '' && s !== '.' && s !== '..') && !path.startsWith('.whittle/');
+    }
+
+    /** { name, kind, files: Map<path, Uint8Array> } — the same checks BackupCodec.decodePackage makes. */
+    function readPackage(entries) {
+      const raw = entries.get('app.json');
+      if (!raw) throw new Error('invalid');
+      let manifest;
+      try { manifest = JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(raw)); }
+      catch { throw new Error('invalid'); }
+      if (!manifest || manifest.format !== 'whittle-app') throw new Error('invalid');
+      if (manifest.version > PACKAGE_VERSION) throw new Error('newer');
+      if (!(manifest.version >= 1) || !Array.isArray(manifest.files)) throw new Error('invalid');
+      const files = new Map();
+      for (const path of manifest.files) {
+        if (!isSafePath(path) || files.has(path)) throw new Error('invalid');
+        const data = entries.get('files/' + path);
+        if (!data) throw new Error('invalid');
+        files.set(path, data);
+      }
+      if (!files.has('index.html')) throw new Error('invalid');
+      const name = String(manifest.name || '').trim().slice(0, 200) || 'Untitled App';
+      return { name, kind: manifest.kind, style: (manifest.metadata && manifest.metadata.style) || {}, files };
+    }
+
+    // ---- Package -> one document ----
+
+    const MIME = {
+      html: 'text/html', htm: 'text/html', css: 'text/css', js: 'text/javascript', mjs: 'text/javascript',
+      json: 'application/json', svg: 'image/svg+xml', png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg',
+      gif: 'image/gif', webp: 'image/webp', ico: 'image/x-icon', woff: 'font/woff', woff2: 'font/woff2',
+      ttf: 'font/ttf', otf: 'font/otf', mp3: 'audio/mpeg', wav: 'audio/wav', ogg: 'audio/ogg', mp4: 'video/mp4',
+    };
+    const mimeOf = (path) => MIME[(path.split('.').pop() || '').toLowerCase()] || 'application/octet-stream';
+
+    function dataUrl(path, bytes) {
+      let bin = '';
+      for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+      return 'data:' + mimeOf(path) + ';base64,' + btoa(bin);
+    }
+
+    /** Resolves a reference in the app to one of its own files, or null (external, absolute, a fragment…). */
+    function resolve(ref, files) {
+      if (!ref || /^[a-z][a-z0-9+.-]*:/i.test(ref) || ref.startsWith('//') || ref.startsWith('#')) return null;
+      const path = ref.split(/[?#]/)[0].replace(/^\.\//, '');
+      try { return files.has(decodeURI(path)) ? decodeURI(path) : (files.has(path) ? path : null); }
+      catch { return files.has(path) ? path : null; }
+    }
+
+    function rewriteCssUrls(css, files) {
+      return css.replace(/url\(\s*(['"]?)([^'")]+)\1\s*\)/g, (m, q, ref) => {
+        const path = resolve(ref.trim(), files);
+        return path ? 'url("' + dataUrl(path, files.get(path)) + '")' : m;
+      });
+    }
+
+    /**
+     * Runs first in the frame. The frame has no origin of its own to store under, so localStorage
+     * throws: an in-memory one takes its place. Links: "#x" would resolve against this page and any
+     * other would replace the app with an error, so the first is done by hand and the rest are
+     * stopped. Tells the page when the app wanted the network, which is closed here.
+     */
+    const FRAME_SCRIPT = `(() => {
+      const offline = () => parent.postMessage("whittle:offline", "*");
+      const memory = () => {
+        const m = new Map();
+        const api = {
+          key: (i) => [...m.keys()][i] ?? null,
+          getItem: (k) => m.has(String(k)) ? m.get(String(k)) : null,
+          setItem: (k, v) => { m.set(String(k), String(v)); },
+          removeItem: (k) => { m.delete(String(k)); },
+          clear: () => m.clear()
+        };
+        return new Proxy(api, {
+          get: (t, k) => k === "length" ? m.size : k in t ? t[k] : m.get(k),
+          set: (t, k, v) => { m.set(String(k), String(v)); return true; },
+          has: (t, k) => k in t || m.has(k),
+          deleteProperty: (t, k) => { m.delete(k); return true; },
+          ownKeys: () => [...m.keys()],
+          getOwnPropertyDescriptor: (t, k) => m.has(k) ? { value: m.get(k), writable: true, enumerable: true, configurable: true } : undefined
+        });
+      };
+      for (const name of ["localStorage", "sessionStorage"]) {
+        try { window[name].length; }
+        catch { Object.defineProperty(window, name, { value: memory(), configurable: true }); }
+      }
+      document.addEventListener("securitypolicyviolation", (e) => {
+        if (/^(https?|wss?)/.test(e.blockedURI)) offline();
+      });
+      window.addEventListener("click", (e) => {
+        const a = e.target.closest?.("a[href]");
+        if (!a || e.defaultPrevented) return;
+        const href = a.getAttribute("href");
+        if (/^(javascript|blob|data):/i.test(href)) return;
+        e.preventDefault();
+        if (href.startsWith("#")) location.hash = href;
+        else if (/^(https?:)?\\/\\//i.test(href)) offline();
+      });
+    })();`;
+
+    // ---- The look Whittle gives its own apps ----
+    // An app made in Whittle travels without the stylesheet Whittle adds when it installs it, so it is
+    // added here. A copy of AppShell.kt's stylesheet(): change them together.
+
+    const PALETTES = {
+        Default: ["#3b6cf5", "#ffffff", "#6a92ff", "#0c1220"],
+        Indigo: ["#5b53d6", "#ffffff", "#8a82f0", "#0e0c1c"],
+        Violet: ["#8b3fd6", "#ffffff", "#b072f0", "#160a1c"],
+        Rose: ["#d6427e", "#ffffff", "#f072a0", "#1c0a12"],
+        Crimson: ["#d63b47", "#ffffff", "#f06a74", "#1c0708"],
+        Sunset: ["#ef6a3d", "#ffffff", "#ff8a5c", "#1c0d06"],
+        Amber: ["#c98a1e", "#1a1204", "#f0b64e", "#1c1404"],
+        Forest: ["#2f8f5b", "#ffffff", "#46b378", "#06140c"],
+        Teal: ["#0f9488", "#ffffff", "#34c0b2", "#04140f"],
+        Ocean: ["#1c8fa8", "#ffffff", "#38b6cf", "#04141a"],
+        Slate: ["#4a6480", "#ffffff", "#7f9fbf", "#0a121c"],
+        Monochrome: ["#1a1c1e", "#ffffff", "#f2f3f5", "#121316"],
+    };
+    const FONTS = {
+      Default: "-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif",
+      System: "-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif",
+      Serif: "Georgia,'Times New Roman',serif",
+      Rounded: "ui-rounded,'SF Pro Rounded',system-ui,sans-serif",
+      Mono: "ui-monospace,'SF Mono',Menlo,monospace"
+    };
+    const BASE_CSS = `*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--font);font-size:16px;line-height:1.5;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased;min-height:100vh;min-height:100dvh;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+ul,ol{list-style:none}
+a{text-decoration:none;color:var(--primary)}
+img,svg{display:block;max-width:100%}
+*{-webkit-user-select:none;user-select:none}
+input,textarea,[contenteditable]{-webkit-user-select:text;user-select:text}
+button{appearance:none;-webkit-appearance:none;border:none;background:none;font:inherit;color:inherit;cursor:pointer}
+.ctd-container{max-width:640px;margin:0 auto;padding:16px;display:flex;flex-direction:column;gap:16px}
+.ctd-row{display:flex;align-items:center;gap:12px}
+.ctd-col{display:flex;flex-direction:column;gap:12px}
+.ctd-title{font-size:20px;font-weight:700;color:var(--text)}
+.ctd-subtitle{font-size:16px;font-weight:600;color:var(--text)}
+.ctd-body{font-size:16px;color:var(--text)}
+.ctd-caption,.ctd-muted{font-size:13px;color:var(--text-secondary)}
+.ctd-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--primary);color:var(--primary-ink);border-radius:12px;padding:13px 20px;font-size:15px;font-weight:600;touch-action:manipulation;transition:opacity .15s ease;min-height:44px;min-width:44px}
+.ctd-btn:active{opacity:.75}
+.ctd-btn-secondary{background:var(--surface);color:var(--text);border:1.5px solid var(--border)}
+.ctd-btn-ghost{background:transparent;color:var(--primary);padding:10px 12px}
+.ctd-btn-pill{border-radius:999px}
+.ctd-card{background:var(--surface);border-radius:var(--radius-lg);padding:16px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.ctd-input,.ctd-textarea{width:100%;background:var(--surface);border:1.5px solid var(--border);border-radius:10px;padding:12px 14px;font-size:16px;font-family:inherit;color:var(--text);outline:none}
+.ctd-input:focus,.ctd-textarea:focus{border-color:var(--primary)}
+.ctd-list{display:flex;flex-direction:column;gap:8px}
+.ctd-list-item{display:flex;align-items:center;gap:12px;background:var(--surface);border-radius:12px;padding:12px 14px}
+.ctd-toolbar{display:flex;align-items:center;gap:12px;min-height:52px;padding:8px 16px;background:var(--surface);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10}
+.ctd-empty{text-align:center;color:var(--text-secondary);padding:40px 16px}`;
+
+    function customPalette(hex) {
+      let h = String(hex).trim().replace(/^#/, '');
+      if (/^[0-9a-f]{3}$/i.test(h)) h = h.replace(/./g, '$&$&');
+      if (!/^[0-9a-f]{6}$/i.test(h)) return null;
+      const rgb = [0, 2, 4].map((i) => parseInt(h.slice(i, i + 2), 16));
+      const lit = rgb.map((v) => v + Math.floor((255 - v) * 40 / 100));
+      const toHex = (c) => '#' + c.map((v) => v.toString(16).padStart(2, '0')).join('');
+      const isLight = ([r, g, b]) => Math.floor((r * 299 + g * 587 + b * 114) / 1000) > 150;
+      return [toHex(rgb), isLight(rgb) ? '#111318' : '#ffffff', toHex(lit), isLight(lit) ? '#111318' : '#0c1220'];
+    }
+
+    function stylesheet(style) {
+      const own = (table, key) => Object.hasOwn(table, key) ? table[key] : table.Default;
+      const p = (style.customAccentHex && customPalette(style.customAccentHex)) || own(PALETTES, style.palette);
+      const vars = (bg, surface, text, soft, border, primary, ink) => `--bg:${bg};--surface:${surface};--text:${text};` +
+        `--text-secondary:${soft};--border:${border};--primary:${primary};--primary-ink:${ink};`;
+      const dark = vars('#121316', '#1e2024', '#f2f3f5', '#a2a6ad', '#2c2f35', p[2], p[3]);
+      return ':root{' + vars('#f5f6f8', '#ffffff', '#1a1c1e', '#5c5f66', '#e2e5ea', p[0], p[1]) +
+        '--font:' + own(FONTS, style.font) + ';--radius:12px;--radius-lg:16px;--space:8px;}' +
+        '@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){' + dark + '}}' +
+        ':root[data-theme="dark"]{' + dark + '}' + BASE_CSS;
+    }
+
+    /** The app as one self-contained document for the frame. */
+    function buildDocument(pkg) {
+      const text = (bytes) => new TextDecoder('utf-8').decode(bytes);
+      const files = pkg.files;
+      // DOMParser documents are inert: no script runs and nothing loads while this rewrites it.
+      const doc = new DOMParser().parseFromString(text(files.get('index.html')), 'text/html');
+      const add = (tag, content) => {
+        const el = doc.createElement(tag);
+        el.textContent = content;
+        return el;
+      };
+
+      for (const el of doc.querySelectorAll('base, meta[http-equiv], link[rel~="manifest"]')) el.remove();
+      for (const el of doc.querySelectorAll('link[rel~="stylesheet"][href]')) {
+        const path = resolve(el.getAttribute('href'), files);
+        if (path) el.replaceWith(add('style', text(files.get(path))));
+      }
+      for (const el of doc.querySelectorAll('[src], link[href], [poster]')) {
+        for (const attr of ['src', 'href', 'poster']) {
+          const path = el.hasAttribute(attr) ? resolve(el.getAttribute(attr), files) : null;
+          // A data: script keeps defer, async and module as they are, unlike inlining its text.
+          if (path) el.setAttribute(attr, dataUrl(path, files.get(path)));
+        }
+      }
+      for (const el of doc.querySelectorAll('style')) el.textContent = rewriteCssUrls(el.textContent, files);
+
+      const head = [];
+      if (pkg.kind === 'project') {
+        // What installing does (AppShell.assemble): Whittle's look goes first, so the app's own wins.
+        head.push(add('style', stylesheet(pkg.style)));
+        if (pkg.style.appearance === 'Light') doc.documentElement.setAttribute('data-theme', 'light');
+        if (pkg.style.appearance === 'Dark') doc.documentElement.setAttribute('data-theme', 'dark');
+      }
+      head.push(add('script', FRAME_SCRIPT));
+      doc.head.prepend(...head);
+      if (!doc.querySelector('meta[name="viewport"]')) {
+        const viewport = doc.createElement('meta');
+        viewport.name = 'viewport';
+        viewport.content = 'width=device-width, initial-scale=1';
+        doc.head.prepend(viewport);
+      }
+      return '<!doctype html>\n' + doc.documentElement.outerHTML;
+    }
+
+    return {
+      inflate: async (payload) => inflateRaw(base64UrlToBytes(payload)),
+      read: (bytes) => readPackage(readStoredZip(bytes)),
+      document: buildDocument,
+      stylesheet
+    };
+  })();
+  </script>
+
   <script>
     (function () {
-      var ios = "https://apps.apple.com/app/id6796012035";
-      var android = "https://play.google.com/store/apps/details?id=app.whittle";
-      var host = /[?&]import\b/.test(location.search) ? "import" : "app/";
+      var IOS_STORE = "https://apps.apple.com/app/id6796012035";
+      var ANDROID_STORE = "https://play.google.com/store/apps/details?id=app.whittle";
+      var importMode = /[?&]import\b/.test(location.search);
+      var host = importMode ? "import" : "app/";
       var openApp = "whittle://" + host;
       var ua = navigator.userAgent || "";
       // iPadOS reports itself as a Mac; a touch screen gives it away.
       var isIos = /iPhone|iPad|iPod/i.test(ua) ||
         (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
       var isAndroid = /Android/i.test(ua);
-      if (!isIos && !isAndroid) return;
-      var store = isIos ? ios : android;
+      var $ = function (id) { return document.getElementById(id); };
 
+      // ---- /get/#a=... : run the shared app ----
+      // Before anything else: this link must never open Whittle by itself or go to a store.
+      // A second link opened in this tab only changes the fragment, so start over for it.
+      window.addEventListener("hashchange", function () { location.reload(); });
+      var payload = new URLSearchParams(location.hash.slice(1)).get("a");
+      if (payload !== null) { startShare(payload); return; }
+
+      // ---- Content for the mode ----
+      if (importMode) {
+        $("get").hidden = true;
+        $("import").hidden = false;
+        document.title = "Open a shared Whittle app";
+      }
+
+      // ---- Hero: six sample apps fly out of the mark (app: OnboardingScreen.AppCluster) ----
+      var tiles = [
+        ["🎮", "--t-purple", -7], ["🌤", "--t-blue", 5], ["🍅", "--t-red", -4],
+        ["🛒", "--t-green", 6], ["💰", "--t-orange", -5], ["✅", "--t-cyan", 4]
+      ];
+      var hero = $("hero");
+      var orbitX = Math.min(124, (hero.clientWidth - 56) / 2);
+      var orbitY = Math.min(80, (hero.clientHeight - 56) / 2);
+      tiles.forEach(function (t, i) {
+        // Evenly round the mark from top-right: one tile above, one below, four on the corners.
+        var a = Math.PI / 6 + i * Math.PI / 3;
+        var el = document.createElement("div");
+        el.className = "tile";
+        el.textContent = t[0];
+        el.style.background = "var(" + t[1] + ")";
+        el.style.setProperty("--i", i);
+        el.style.setProperty("--dx", (orbitX * Math.cos(a)).toFixed(1) + "px");
+        el.style.setProperty("--dy", (orbitY * Math.sin(a)).toFixed(1) + "px");
+        el.style.setProperty("--tilt", t[2] + "deg");
+        hero.appendChild(el);
+      });
+      function play() {
+        hero.classList.remove("play");
+        void hero.offsetWidth; // restart the CSS animation
+        hero.classList.add("play");
+      }
+      play();
+
+      // ---- Buttons ----
+      $("open").href = openApp;
+      if (isIos) $("android").hidden = true;
+      if (isAndroid) $("ios").hidden = true;
+      if (!isIos && !isAndroid) return; // desktop: both stores, nothing to open
+
+      var status = $("status");
+      function setStatus(html) { status.innerHTML = html; }
+
+      // ---- Try the app, then fall back to the store ----
       // If the app opened, this page goes to the background; don't send the user to the store
-      // behind its back.
+      // behind its back. When they come back, replay the hero and offer the buttons by hand.
       var left = false;
       function gone() { left = true; }
-      document.addEventListener("visibilitychange", function () { if (document.hidden) gone(); });
+      function back() {
+        if (!left) return;
+        $("open").hidden = false;
+        setStatus(importMode
+          ? "Whittle didn't open? Tap below — or get it first."
+          : "Have Whittle? Open it. New here? Get it below.");
+        play();
+      }
+      document.addEventListener("visibilitychange", function () {
+        if (document.hidden) gone(); else back();
+      });
       window.addEventListener("pagehide", gone);
       window.addEventListener("blur", gone);
+      window.addEventListener("pageshow", function (e) { if (e.persisted) { left = true; back(); } });
 
-      if (isAndroid) {
-        // Chrome resolves this itself: opens Whittle when installed, else the fallback URL.
-        location.href = "intent://" + host + "#Intent;scheme=whittle;package=app.whittle;" +
-          "S.browser_fallback_url=" + encodeURIComponent(android) + ";end";
-      } else {
-        // iOS has no fallback built in. Try the app; if nothing took over, go to the App Store.
-        location.href = openApp;
+      setStatus('<span class="spin"></span>Opening Whittle…');
+      // Let the page paint and the hero start before handing off, so it's never a blank tab.
+      setTimeout(function () {
+        if (isAndroid) {
+          // Chrome resolves this itself: opens Whittle when installed, else the fallback URL.
+          location.href = "intent://" + host + "#Intent;scheme=whittle;package=app.whittle;" +
+            "S.browser_fallback_url=" + encodeURIComponent(ANDROID_STORE) + ";end";
+        } else {
+          // iOS has no fallback built in. Try the app; if nothing took over, go to the App Store.
+          location.href = openApp;
+        }
+        // Covers iOS without the app, and in-app browsers that ignore intent:// links.
+        setTimeout(function () {
+          if (!left && !document.hidden) {
+            setStatus("Taking you to the store…");
+            location.replace(isIos ? IOS_STORE : ANDROID_STORE);
+          }
+        }, 1500);
+      }, 450);
+
+      async function startShare(payload) {
+        document.body.classList.add("sharing");
+        $("get").hidden = true;
+        if (isIos) $("android").hidden = true;
+        if (isAndroid) $("ios").hidden = true;
+        document.title = "An app made with Whittle";
+        var pkg;
+        try {
+          // Missing when the browser is too old to read the script above.
+          if (typeof WhittleShare === "undefined") throw new Error("old-browser");
+          pkg = WhittleShare.read(await WhittleShare.inflate(payload));
+        } catch (e) {
+          if (e.message === "old-browser" && /^[A-Za-z0-9_-]+$/.test(payload)) {
+            // Whittle reads the link itself, so installing still works.
+            $("share-lede").textContent = "This browser is too old to run it here. You can still install it in Whittle.";
+            $("frame").hidden = true;
+            offerInstall(payload);
+            return;
+          }
+          if (e.message === "newer") $("broken-why").textContent = "It was shared from a newer Whittle. Update Whittle, then open the link again.";
+          $("broken").hidden = false;
+          return;
+        }
+        $("app-name").textContent = pkg.name;
+        document.title = pkg.name + " · made with Whittle";
+        window.addEventListener("message", function (e) {
+          if (e.source === $("app").contentWindow && e.data === "whittle:offline") $("limited").hidden = false;
+        });
+        offerInstall(payload);
+        $("app").srcdoc = WhittleShare.document(pkg);
       }
-      // Covers iOS without the app, and in-app browsers that ignore intent:// links.
-      setTimeout(function () { if (!left && !document.hidden) location.replace(store); }, 1500);
+
+      function offerInstall(payload) {
+        $("share").hidden = false;
+        var onPhone = isIos || isAndroid;
+        $("install").hidden = !onPhone;
+        $("on-phone").hidden = onPhone;
+        $("install").addEventListener("click", async function () {
+          await copyLink(); // the way in by hand, should the link not reach Whittle
+          // Android: Chrome opens Whittle if installed, else the Play listing.
+          location.href = isAndroid
+            ? "intent://create?pkg=" + payload + "#Intent;scheme=whittle;package=app.whittle;" +
+              "S.browser_fallback_url=" + encodeURIComponent(ANDROID_STORE) + ";end"
+            : "whittle://create?pkg=" + payload;
+          setTimeout(function () { if (!document.hidden) $("install-help").hidden = false; }, 1500);
+        });
+        $("copy").addEventListener("click", async function () {
+          $("copy").textContent = (await copyLink()) ? "Link copied" : "Copy it from the address bar";
+        });
+      }
+
+      async function copyLink() {
+        try { await navigator.clipboard.writeText(location.href); return true; } catch (e) { return false; }
+      }
     })();
   </script>
-
-  <style>
-    :root { --primary:#2A2D66; --accent:#D9793C; --bg:#f5f7fc; --surface:#fff; --muted:#6b7280; --border:rgba(42,45,102,.10); }
-    *, *::before, *::after { box-sizing: border-box }
-    body {
-      margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
-      padding: 24px 16px;
-      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      line-height: 1.6; color: #1e2035; background: var(--bg); -webkit-font-smoothing: antialiased;
-    }
-    .card {
-      width: 100%; max-width: 420px; background: var(--surface); border: 1px solid var(--border);
-      border-radius: 16px; padding: 32px 24px; text-align: center;
-      box-shadow: 0 4px 16px rgba(42,45,102,.10), 0 2px 6px rgba(42,45,102,.07);
-    }
-    img.mark { width: 56px; height: 56px }
-    h1 { margin: 12px 0 4px; font-size: 1.6rem; color: var(--primary) }
-    p { margin: 0 0 24px; color: var(--muted) }
-    .btn {
-      display: block; margin: 0 0 12px; padding: 12px 16px; border-radius: 12px;
-      background: var(--primary); color: #fff; font-weight: 600; text-decoration: none;
-    }
-    .btn:hover { background: #3b3f8a }
-    .more { display: inline-block; margin-top: 8px; color: var(--accent); text-decoration: none; font-weight: 500 }
-  </style>
-</head>
-<body>
-  <main class="card">
-    <img class="mark" src="https://108hertz.github.io/whittle-docs/assets/img/whittle-rings.svg" alt="" />
-    <h1>Get Whittle</h1>
-    <p>Import. Host. Launch! Your HTML apps, installed and running offline on your phone.</p>
-    <a class="btn" href="https://apps.apple.com/app/id6796012035">Download on the App Store</a>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=app.whittle">Get it on Google Play</a>
-    <a class="more" href="https://108hertz.github.io/whittle-docs/">Learn more about Whittle</a>
-  </main>
 </body>
 </html>
