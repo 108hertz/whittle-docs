@@ -1,6 +1,6 @@
 # Personvernerklæring
 
-**Gjelder fra:** 30. november 2026
+**Gjelder fra:** 30. desember 2026
 
 *Dette er en oversettelse som tilbys av praktiske hensyn. Dersom den avviker fra den [engelske versjonen](privacy.html), er det den engelske versjonen som gjelder.*
 
@@ -93,6 +93,10 @@ Whittle kan overlevere en instruksjon for å bygge en app til en tredjeparts KI-
 
 «Send tilbakemelding» åpner et Google-skjema i nettleseren din. Det du skriver der – inkludert eventuelle kontaktopplysninger du velger å oppgi – sendes til oss via Google Forms og er underlagt Googles personvernerklæring. Ikke oppgi passord eller API-nøkler.
 
+### Utforsk
+
+Når du åpner Utforsk, laster Whittle ned listen over ferdige apper fra nettstedet vårt, **zerobeat.space**, høyst omtrent én gang om dagen. Hvis du forhåndsviser eller legger til en av disse appene, laster Whittle den også ned derfra. Nedlastingene inneholder ingen identifikator og ingenting om deg eller appene dine. Som med alle nettsteder mottar vertsleverandøren vår, Cloudflare, IP-adressen din for å kunne levere filene.
+
 ### Apper du installerer
 
 En app du lager eller importerer, kjører i en isolert nettvisning (sandkasse) og kan sende egne nettverksforespørsler dersom koden gjør det. Whittle overvåker, videreformidler eller logger ikke denne trafikken – men kan heller ikke gå god for den. Gå gjennom kode fra en KI eller en tredjepart før du installerer den. Hvis du lar en app bruke kameraet, mikrofonen eller posisjonen din, gjelder det samme for hva den gjør med dem – se [Kamera, mikrofon og posisjon](#camera-microphone-location).
@@ -104,6 +108,7 @@ En app du lager eller importerer, kjører i en isolert nettvisning (sandkasse) o
 | Google Analytics for Firebase | Alltid, mens appen kjører | Anonyme brukshendelser, enhets-/appkontekst, omtrentlig område fra IP |
 | Firebase Crashlytics | Ved krasj eller intern feil | Stakksporing, enhetens tilstand, brødsmuler fra appens logg, installasjons-ID |
 | Firebase Cloud Messaging | Hvis du tillater varsler | Et registreringstoken for enheten |
+| zerobeat.space (driftet av Cloudflare) | Når du åpner Utforsk, eller forhåndsviser eller legger til en nedlastet app | IP-adressen din og hvilken fil som hentes |
 | Google Forms | Bare hvis du sender tilbakemelding | Det du skriver i skjemaet |
 | Eksterne KI-assistenter | Bare hvis du bruker KI-arbeidsflyten | Det du selv deler med dem |
 | Google Play / Apple App Store | Ved installasjon og oppdatering av appen | Underlagt Googles og Apples egne retningslinjer |

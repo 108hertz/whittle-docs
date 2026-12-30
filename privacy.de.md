@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-**Gültig ab:** 30. November 2026
+**Gültig ab:** 30. Dezember 2026
 
 *Diese Übersetzung wird ausschließlich zur Erleichterung bereitgestellt. Bei Abweichungen von der [englischen Fassung](privacy.html) ist die englische Fassung maßgeblich.*
 
@@ -93,6 +93,10 @@ Whittle kann einen Prompt zur App-Erstellung an einen KI-Chat-Assistenten eines 
 
 „Feedback senden“ öffnet ein Google-Formular in Ihrem Browser. Alles, was Sie dort eingeben – einschließlich etwaiger Kontaktdaten, die Sie freiwillig angeben –, wird über Google Forms an uns übermittelt und unterliegt der Datenschutzerklärung von Google. Bitte geben Sie keine Passwörter oder API-Schlüssel an.
 
+### Entdecken
+
+Wenn Sie „Entdecken“ öffnen, lädt Whittle die Liste der fertigen Apps von unserer Website **zerobeat.space** herunter, höchstens etwa einmal am Tag. Wenn Sie eine dieser Apps in der Vorschau ansehen oder hinzufügen, lädt Whittle sie ebenfalls von dort. Diese Downloads enthalten keine Kennung und nichts über Sie oder Ihre Apps. Wie bei jeder Website erhält unser Hosting-Anbieter Cloudflare Ihre IP-Adresse, um die Dateien auszuliefern.
+
 ### Von Ihnen installierte Apps
 
 Eine App, die Sie erstellen oder importieren, läuft in einer abgeschotteten Web-Ansicht (Sandbox) und kann eigene Netzwerkanfragen stellen, wenn ihr Code dies vorsieht. Whittle überwacht, vermittelt oder protokolliert diesen Datenverkehr nicht – kann aber auch nicht für ihn einstehen. Prüfen Sie Code von einer KI oder einem Dritten, bevor Sie ihn installieren. Wenn Sie einer App die Nutzung Ihrer Kamera, Ihres Mikrofons oder Ihres Standorts erlauben, gilt dasselbe für das, was sie damit macht – siehe [Kamera, Mikrofon und Standort](#camera-microphone-location).
@@ -104,6 +108,7 @@ Eine App, die Sie erstellen oder importieren, läuft in einer abgeschotteten Web
 | Google Analytics for Firebase | Immer, während die App läuft | Anonyme Nutzungsereignisse, Geräte-/App-Kontext, ungefähre Region aus der IP-Adresse |
 | Firebase Crashlytics | Bei einem Absturz oder internen Fehler | Stacktrace, Gerätezustand, Breadcrumbs aus dem App-Protokoll, Installations-ID |
 | Firebase Cloud Messaging | Wenn Sie Benachrichtigungen zulassen | Ein Registrierungstoken des Geräts |
+| zerobeat.space (gehostet von Cloudflare) | Wenn Sie „Entdecken“ öffnen oder eine heruntergeladene App ansehen oder hinzufügen | Ihre IP-Adresse und welche Datei angefordert wird |
 | Google Forms | Nur wenn Sie Feedback senden | Alles, was Sie in das Formular schreiben |
 | Externe KI-Assistenten | Nur wenn Sie den KI-Ablauf nutzen | Alles, was Sie selbst mit ihnen teilen |
 | Google Play / Apple App Store | Installation und Aktualisierung der App | Unterliegt den eigenen Richtlinien von Google bzw. Apple |

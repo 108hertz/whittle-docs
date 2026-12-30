@@ -1,6 +1,6 @@
 # Política de privacidad
 
-**Fecha de entrada en vigor:** 30 de noviembre de 2026
+**Fecha de entrada en vigor:** 30 de diciembre de 2026
 
 *Esta es una traducción que se ofrece por comodidad. En caso de discrepancia con la [versión en inglés](privacy.html), prevalecerá la versión en inglés.*
 
@@ -93,6 +93,10 @@ Whittle puede pasar una instrucción para crear una app a un asistente de chat d
 
 «Enviar comentarios» abre un formulario de Google Forms en tu navegador. Todo lo que escribas en él —incluidos los datos de contacto que decidas facilitar— se nos envía a través de Google Forms y se rige por la política de privacidad de Google. Te rogamos que no incluyas contraseñas ni claves de API.
 
+### Explorar
+
+Cuando abres Explorar, Whittle descarga la lista de apps listas para usar desde nuestro sitio web, **zerobeat.space**, como máximo una vez al día aproximadamente. Si ves una vista previa de una de esas apps o la añades, Whittle también la descarga de ahí. Estas descargas no incluyen ningún identificador ni nada sobre ti o tus apps. Como en cualquier sitio web, nuestro proveedor de alojamiento, Cloudflare, recibe tu dirección IP para entregar los archivos.
+
 ### Apps que instalas
 
 Una app que creas o importas se ejecuta en una vista web aislada (sandbox) y puede realizar sus propias solicitudes de red si su código lo hace. Whittle no supervisa, no intermedia ni registra ese tráfico, pero tampoco puede responder de él. Revisa el código procedente de una IA o de un tercero antes de instalarlo. Si permites que una app use tu cámara, tu micrófono o tu ubicación, lo mismo se aplica a lo que haga con ellos: consulta [Cámara, micrófono y ubicación](#camera-microphone-location).
@@ -104,6 +108,7 @@ Una app que creas o importas se ejecuta en una vista web aislada (sandbox) y pue
 | Google Analytics for Firebase | Siempre, mientras la aplicación está en uso | Eventos de uso anónimos, contexto del dispositivo y de la aplicación, región aproximada a partir de la IP |
 | Firebase Crashlytics | Ante un fallo o un error interno | Seguimiento de la pila, estado del dispositivo, rastro del registro de la aplicación, ID de instalación |
 | Firebase Cloud Messaging | Si permites las notificaciones | Un token de registro del dispositivo |
+| zerobeat.space (alojado por Cloudflare) | Cuando abres Explorar, o ves o añades una app descargada | Tu dirección IP y qué archivo se solicita |
 | Google Forms | Solo si envías comentarios | Lo que escribas en el formulario |
 | Asistentes de IA externos | Solo si utilizas el flujo con IA | Lo que tú mismo compartas con ellos |
 | Google Play / Apple App Store | Al instalar y actualizar la aplicación | Se rige por las políticas propias de Google y de Apple |

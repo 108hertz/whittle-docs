@@ -1,6 +1,6 @@
 # Gizlilik Politikası
 
-**Yürürlük tarihi:** 30 Kasım 2026
+**Yürürlük tarihi:** 30 Aralık 2026
 
 *Bu çeviri kolaylık sağlamak amacıyla sunulmaktadır. [İngilizce sürüm](privacy.html) ile arasında bir farklılık bulunması hâlinde İngilizce sürüm esas alınır.*
 
@@ -93,6 +93,10 @@ Whittle, uygulama oluşturma istemini halihazırda kullandığınız üçüncü 
 
 "Geri bildirim gönder", tarayıcınızda bir Google Form açar. Oraya yazdığınız her şey — vermeyi seçtiğiniz iletişim bilgileri de dahil — Google Forms aracılığıyla bize iletilir ve Google'ın gizlilik politikasına tabidir. Lütfen parola veya API anahtarı eklemeyin.
 
+### Keşfet
+
+Keşfet'i açtığınızda Whittle, hazır uygulamaların listesini web sitemiz **zerobeat.space** üzerinden, günde en fazla yaklaşık bir kez indirir. Bu uygulamalardan birini önizler veya eklerseniz Whittle onu da oradan indirir. Bu indirmeler herhangi bir tanımlayıcı ya da siz veya uygulamalarınız hakkında bilgi içermez. Her web sitesinde olduğu gibi, barındırma sağlayıcımız Cloudflare dosyaları iletmek için IP adresinizi alır.
+
 ### Yüklediğiniz uygulamalar
 
 Oluşturduğunuz veya içe aktardığınız bir uygulama, korumalı alanda (sandbox) çalışan bir web görünümünde yürütülür ve kodu bunu gerektiriyorsa kendi ağ isteklerini yapabilir. Whittle bu trafiği izlemez, bir ara sunucu üzerinden geçirmez veya günlüğe kaydetmez — ancak bu trafiğin güvenilirliğine de kefil olamaz. Yapay zekâdan veya üçüncü bir taraftan gelen kodu yüklemeden önce inceleyin. Bir uygulamanın kameranızı, mikrofonunuzu veya konumunuzu kullanmasına izin verirseniz, bunlarla ne yaptığı için de aynısı geçerlidir — bkz. [Kamera, mikrofon ve konum](#camera-microphone-location).
@@ -104,6 +108,7 @@ Oluşturduğunuz veya içe aktardığınız bir uygulama, korumalı alanda (sand
 | Google Analytics for Firebase | Her zaman, uygulama çalışırken | Anonim kullanım olayları, cihaz/uygulama bağlamı, IP'den türetilen yaklaşık bölge |
 | Firebase Crashlytics | Bir çökme veya dahili hata olduğunda | Yığın izi, cihaz durumu, uygulama günlüğü iz kayıtları, kurulum kimliği |
 | Firebase Cloud Messaging | Bildirimlere izin verirseniz | Bir cihaz kayıt belirteci |
+| zerobeat.space (Cloudflare üzerinde barındırılır) | Keşfet'i açtığınızda veya indirilen bir uygulamayı önizlediğinizde ya da eklediğinizde | IP adresiniz ve hangi dosyanın istendiği |
 | Google Forms | Yalnızca geri bildirim gönderirseniz | Forma yazdığınız her şey |
 | Harici yapay zekâ asistanları | Yalnızca yapay zekâ iş akışını kullanırsanız | Onlarla bizzat sizin paylaştığınız her şey |
 | Google Play / Apple App Store | Uygulamanın yüklenmesi ve güncellenmesi | Google'ın ve Apple'ın kendi politikalarına tabidir |

@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective date:** November 30, 2026
+**Effective date:** December 30, 2026
 
 Whittle ("the app", "we") is built around a simple principle: **your work stays on your device.** There are no accounts, no cloud sync, and no servers of ours that ever see the apps you build.
 
@@ -91,6 +91,10 @@ Whittle can hand an app-building prompt to a third-party AI chat assistant you a
 
 "Send feedback" opens a Google Form in your browser. Whatever you type there — including any contact details you choose to give — is submitted to us through Google Forms and governed by Google's privacy policy. Please don't include passwords or API keys.
 
+### Explore
+
+When you open Explore, Whittle downloads its list of ready-made apps from our website, **zerobeat.space**, at most about once a day. If you preview or add one of those apps, Whittle downloads it from there too. These downloads carry no identifier and nothing about you or your apps. As with any website, our hosting provider, Cloudflare, receives your IP address to deliver the files.
+
 ### Apps you install
 
 An app you build or import runs in a sandboxed web view and can make its own network requests if its code does so. Whittle does not monitor, proxy, or log that traffic — but it also cannot vouch for it. Review code from an AI or a third party before installing it. If you let an app use your camera, microphone or location, the same goes for what it does with them — see [Camera, microphone and location](#camera-microphone-location).
@@ -102,6 +106,7 @@ An app you build or import runs in a sandboxed web view and can make its own net
 | Google Analytics for Firebase | Always, while the app runs | Anonymous usage events, device/app context, approximate region from IP |
 | Firebase Crashlytics | On a crash or internal error | Stack trace, device state, app log breadcrumbs, installation ID |
 | Firebase Cloud Messaging | If you allow notifications | A device registration token |
+| zerobeat.space (hosted by Cloudflare) | When you open Explore, or preview or add a downloaded app | Your IP address and which file is requested |
 | Google Forms | Only if you send feedback | Whatever you write in the form |
 | External AI assistants | Only if you use the AI workflow | Whatever you yourself share with them |
 | Google Play / Apple App Store | Installing and updating the app | Governed by Google's and Apple's own policies |

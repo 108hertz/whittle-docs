@@ -1,6 +1,6 @@
 # Patakaran sa Privacy
 
-**Petsa ng bisa:** Nobyembre 30, 2026
+**Petsa ng bisa:** Disyembre 30, 2026
 
 *Ito ay salin na ibinigay para sa inyong kaginhawahan. Kung may pagkakaiba ito sa [bersyong Ingles](privacy.html), ang bersyong Ingles ang mananaig.*
 
@@ -93,6 +93,10 @@ Maaaring ipasa ng Whittle ang isang prompt para sa pagbuo ng app sa isang third-
 
 Ang "Magpadala ng feedback" ay nagbubukas ng isang Google Form sa inyong browser. Anuman ang inyong i-type doon — kasama ang anumang detalye sa pakikipag-ugnayan na pipiliin ninyong ibigay — ay isinusumite sa amin sa pamamagitan ng Google Forms at saklaw ng patakaran sa privacy ng Google. Mangyaring huwag isama ang mga password o API key.
 
+### Tuklasin
+
+Kapag binuksan ninyo ang Tuklasin, dina-download ng Whittle ang listahan ng mga handang gamiting app mula sa aming website, ang **zerobeat.space**, nang humigit-kumulang isang beses sa isang araw at hindi na hihigit pa. Kung i-preview o idagdag ninyo ang isa sa mga app na iyon, doon din ito dina-download ng Whittle. Walang identifier ang mga download na ito at walang anumang tungkol sa inyo o sa inyong mga app. Gaya ng sa anumang website, natatanggap ng aming hosting provider na Cloudflare ang inyong IP address para maihatid ang mga file.
+
 ### Mga app na inyong ini-install
 
 Ang isang app na inyong binuo o in-import ay tumatakbo sa isang sandboxed na web view at maaaring gumawa ng sarili nitong mga network request kung gagawin iyon ng code nito. Hindi sinusubaybayan, pinapadaan sa proxy, o itinatala ng Whittle ang trapikong iyon — ngunit hindi rin nito ito magagarantiyahan. Suriin ang code mula sa isang AI o third party bago ito i-install. Kung papayagan ninyo ang isang app na gamitin ang inyong camera, mikropono o lokasyon, ganoon din ang naaangkop sa ginagawa nito sa mga ito — tingnan ang [Camera, mikropono at lokasyon](#camera-microphone-location).
@@ -104,6 +108,7 @@ Ang isang app na inyong binuo o in-import ay tumatakbo sa isang sandboxed na web
 | Google Analytics for Firebase | Palagi, habang tumatakbo ang app | Mga anonimong event ng paggamit, konteksto ng device/app, tinatayang rehiyon mula sa IP |
 | Firebase Crashlytics | Sa isang crash o internal na error | Stack trace, estado ng device, mga breadcrumb mula sa log ng app, installation ID |
 | Firebase Cloud Messaging | Kung papayagan ninyo ang mga notification | Isang registration token ng device |
+| zerobeat.space (naka-host sa Cloudflare) | Kapag binuksan ninyo ang Tuklasin, o nag-preview o nagdagdag ng na-download na app | Ang inyong IP address at kung aling file ang hinihingi |
 | Google Forms | Kung magpapadala lamang kayo ng feedback | Anuman ang inyong isulat sa form |
 | Mga panlabas na AI assistant | Kung gagamitin lamang ninyo ang AI workflow | Anuman ang kayo mismo ang magbahagi sa kanila |
 | Google Play / Apple App Store | Pag-install at pag-update ng app | Saklaw ng sariling mga patakaran ng Google at ng Apple |

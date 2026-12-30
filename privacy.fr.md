@@ -1,6 +1,6 @@
 # Politique de confidentialité
 
-**Date d'entrée en vigueur :** 30 novembre 2026
+**Date d'entrée en vigueur :** 30 décembre 2026
 
 *Cette traduction est fournie à titre indicatif. En cas de divergence avec la [version anglaise](privacy.html), la version anglaise prévaut.*
 
@@ -93,6 +93,10 @@ Whittle peut transmettre un prompt de création d'app à un assistant conversati
 
 « Envoyer un commentaire » ouvre un formulaire Google Forms dans votre navigateur. Tout ce que vous y saisissez — y compris les coordonnées que vous choisissez de fournir — nous est transmis via Google Forms et est régi par la politique de confidentialité de Google. Veuillez ne pas y inclure de mots de passe ni de clés API.
 
+### Explorer
+
+Lorsque vous ouvrez Explorer, Whittle télécharge la liste des apps prêtes à l'emploi depuis notre site web, **zerobeat.space**, au plus une fois par jour environ. Si vous affichez l'aperçu de l'une de ces apps ou l'ajoutez, Whittle la télécharge également depuis ce site. Ces téléchargements ne contiennent aucun identifiant ni aucune information sur vous ou vos apps. Comme pour tout site web, notre hébergeur, Cloudflare, reçoit votre adresse IP afin de transmettre les fichiers.
+
 ### Les apps que vous installez
 
 Une app que vous créez ou importez s'exécute dans une vue web isolée (sandbox) et peut effectuer ses propres requêtes réseau si son code le prévoit. Whittle ne surveille, ne relaie ni n'enregistre ce trafic — mais ne peut pas non plus s'en porter garant. Examinez le code provenant d'une IA ou d'un tiers avant de l'installer. Si vous autorisez une app à utiliser votre caméra, votre micro ou votre localisation, il en va de même pour ce qu'elle en fait — voir [Caméra, micro et localisation](#camera-microphone-location).
@@ -104,6 +108,7 @@ Une app que vous créez ou importez s'exécute dans une vue web isolée (sandbox
 | Google Analytics for Firebase | En permanence, pendant le fonctionnement de l'application | Événements d'utilisation anonymes, contexte de l'appareil et de l'application, région approximative déduite de l'IP |
 | Firebase Crashlytics | Lors d'un plantage ou d'une erreur interne | Trace d'appels, état de l'appareil, breadcrumbs du journal de l'application, identifiant d'installation |
 | Firebase Cloud Messaging | Si vous autorisez les notifications | Un jeton d'enregistrement de l'appareil |
+| zerobeat.space (hébergé par Cloudflare) | Lorsque vous ouvrez Explorer, ou affichez ou ajoutez une app téléchargée | Votre adresse IP et le fichier demandé |
 | Google Forms | Uniquement si vous envoyez un commentaire | Tout ce que vous écrivez dans le formulaire |
 | Assistants IA externes | Uniquement si vous utilisez le processus avec l'IA | Tout ce que vous partagez vous-même avec eux |
 | Google Play / Apple App Store | Installation et mise à jour de l'application | Régi par les politiques propres à Google et à Apple |
