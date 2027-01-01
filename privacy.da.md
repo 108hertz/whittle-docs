@@ -2,9 +2,11 @@
 
 **Ikrafttrædelsesdato:** 1. januar 2027
 
+Zeromade hed Whittle før version 2.0.0.
+
 *Dette er en oversættelse, der stilles til rådighed for nemheds skyld. Hvis den afviger fra den [engelske version](privacy.html), har den engelske version forrang.*
 
-Whittle ("appen", "vi") er bygget op omkring et enkelt princip: **dit arbejde forbliver på din enhed, medmindre du deler det.** Der er ingen konti, ingen synkronisering til skyen og ingen servere hos os, der kan læse de apps, du bygger.
+Zeromade ("appen", "vi") er bygget op omkring et enkelt princip: **dit arbejde forbliver på din enhed, medmindre du deler det.** Der er ingen konti, ingen synkronisering til skyen og ingen servere hos os, der kan læse de apps, du bygger.
 
 For at holde appen kørende indsamler vi en lille mængde **anonyme brugs- og nedbrudsdata**. Denne politik forklarer præcis, hvad det er, hvad det ikke er, og hvem der modtager det.
 
@@ -15,11 +17,11 @@ For at holde appen kørende indsamler vi en lille mængde **anonyme brugs- og ne
 | **Dine apps, deres kode og deres data** | Forbliver på din enhed. Hvis du deler en app med et link, gemmer vi en krypteret kopi, som vi ikke kan læse, i 7 dage. |
 | **Anonyme brugs- og nedbrudsdata** | Indsamles via Google Firebase, så vi kan se, hvilke skærme der bruges, og rette nedbrud. |
 | **Konti, navne, e-mail, kontakter, placering, annoncer** | Indsamles ikke. Ingen annoncering, intet salg af data, ingen profilering af brugere. |
-| **Kamera, mikrofon, placering** | Kun for apps, du tilføjer, og kun når du har tilladt det for den app. Whittle sender aldrig noget af det til os eller andre steder hen. |
+| **Kamera, mikrofon, placering** | Kun for apps, du tilføjer, og kun når du har tilladt det for den app. Zeromade sender aldrig noget af det til os eller andre steder hen. |
 
 ## Hvad der forbliver på din enhed
 
-Alt, hvad du opretter i Whittle — de apps, du bygger eller importerer, deres kode (HTML, CSS, JavaScript), alle data, som disse apps gemmer, dit bibliotek og dine indstillinger — gemmes **lokalt i appens private lager**. Vi ser det aldrig. Kun en app, du vælger at dele med et link, uploades, og den er krypteret (se [Delte links](#shared-links)).
+Alt, hvad du opretter i Zeromade — de apps, du bygger eller importerer, deres kode (HTML, CSS, JavaScript), alle data, som disse apps gemmer, dit bibliotek og dine indstillinger — gemmes **lokalt i appens private lager**. Vi ser det aldrig. Kun en app, du vælger at dele med et link, uploades, og den er krypteret (se [Delte links](#shared-links)).
 
 Fordi dit arbejde kun findes på din enhed:
 
@@ -27,19 +29,19 @@ Fordi dit arbejde kun findes på din enhed:
 - Vi kan ikke gendanne dine data for dig, fordi vi aldrig har haft dem.
 - Hvis du vil flytte dit arbejde til en anden enhed, skal du selv eksportere eller dele det.
 
-De apps, du installerer, leveres til Whittles indbyggede visning af en **lokal forhåndsvisningsserver, der kun kører inde i appen** (`127.0.0.1`). Den kan ikke nås fra internettet og sender intet nogen steder hen.
+De apps, du installerer, leveres til Zeromades indbyggede visning af en **lokal forhåndsvisningsserver, der kun kører inde i appen** (`127.0.0.1`). Den kan ikke nås fra internettet og sender intet nogen steder hen.
 
 ## Kamera, mikrofon og placering {#camera-microphone-location}
 
-Whittle bruger aldrig selv dit kamera, din mikrofon eller din placering. **Apps, du tilføjer**, kan bede om dem via de samme standardfunktioner på nettet, som et websted bruger, og Whittle står imellem:
+Zeromade bruger aldrig selv dit kamera, din mikrofon eller din placering. **Apps, du tilføjer**, kan bede om dem via de samme standardfunktioner på nettet, som et websted bruger, og Zeromade står imellem:
 
-- **Du bestemmer, for hver app.** Første gang en app spørger, spørger Whittle dig først og fortæller, hvilken app det er, og hvad den vil have. Dit svar huskes kun for den app: at tillade én app lukker aldrig en anden ind. Hvis du tillader det, kan din enhed derefter spørge én gang, om Whittle selv må bruge det.
-- **Kun mens appen er åben.** Placering gælder kun "mens appen er i brug", og Whittle beder aldrig din enhed om placering i baggrunden. Når en app forlader skærmen, stopper Whittle desuden dens adgang til kamera, mikrofon og placering, indtil du vender tilbage til den. Mens en app bruger en af dem, vises en lille indikator øverst på skærmen.
-- **Skift mening når som helst** under **Indstillinger → Tilladelsescenter**, på appens egen side (hold på appen, og tryk derefter på **Tilladelser**) eller ved at slå adgangen fra for hele Whittle i din enheds indstillinger.
+- **Du bestemmer, for hver app.** Første gang en app spørger, spørger Zeromade dig først og fortæller, hvilken app det er, og hvad den vil have. Dit svar huskes kun for den app: at tillade én app lukker aldrig en anden ind. Hvis du tillader det, kan din enhed derefter spørge én gang, om Zeromade selv må bruge det.
+- **Kun mens appen er åben.** Placering gælder kun "mens appen er i brug", og Zeromade beder aldrig din enhed om placering i baggrunden. Når en app forlader skærmen, stopper Zeromade desuden dens adgang til kamera, mikrofon og placering, indtil du vender tilbage til den. Mens en app bruger en af dem, vises en lille indikator øverst på skærmen.
+- **Skift mening når som helst** under **Indstillinger → Tilladelsescenter**, på appens egen side (hold på appen, og tryk derefter på **Tilladelser**) eller ved at slå adgangen fra for hele Zeromade i din enheds indstillinger.
 
-**Whittle sender aldrig billeder fra kameraet, lyd fra mikrofonen eller din placering til os eller nogen andre.** De gives kun videre til den app, der bad om dem, inde i Whittles visning på din enhed.
+**Zeromade sender aldrig billeder fra kameraet, lyd fra mikrofonen eller din placering til os eller nogen andre.** De gives kun videre til den app, der bad om dem, inde i Zeromades visning på din enhed.
 
-**Det gemmer Whittle, kun på din enhed:** dit svar for hver app og tilladelse (tilladt eller ej, og hvornår) og en kort brugslog – hvornår hver brug begyndte og sluttede, med omkring de seneste 50 pr. app og tilladelse – som er det, Tilladelsescenter viser. Ingen af delene sendes til os. Når du sletter en app, slettes dens svar og log sammen med den; afinstallerer du Whittle, slettes det hele.
+**Det gemmer Zeromade, kun på din enhed:** dit svar for hver app og tilladelse (tilladt eller ej, og hvornår) og en kort brugslog – hvornår hver brug begyndte og sluttede, med omkring de seneste 50 pr. app og tilladelse – som er det, Tilladelsescenter viser. Ingen af delene sendes til os. Når du sletter en app, slettes dens svar og log sammen med den; afinstallerer du Zeromade, slettes det hele.
 
 **Hvad en app gør med den adgang, du giver den, er op til appen.** Apps, du tilføjer, er tredjepartsindhold – uanset om du selv har skrevet dem, en AI har gjort det, eller nogen har sendt dem til dig – og vi gennemgår dem ikke. Som enhver webside kan en app, du giver adgang, sende det, den modtager, over internettet, hvis dens kode gør det. Giv kun adgang til apps, du stoler på.
 
@@ -47,7 +49,7 @@ Whittle bruger aldrig selv dit kamera, din mikrofon eller din placering. **Apps,
 
 ### Brugsanalyse (Google Analytics for Firebase)
 
-Whittle bruger Google Analytics for Firebase til at forstå, hvordan appen bruges samlet set — hvilke skærme folk når frem til, og om en udgivelse har ødelagt noget. Dataene er knyttet til et tilfældigt genereret **app-instans-id**, ikke til dig.
+Zeromade bruger Google Analytics for Firebase til at forstå, hvordan appen bruges samlet set — hvilke skærme folk når frem til, og om en udgivelse har ødelagt noget. Dataene er knyttet til et tilfældigt genereret **app-instans-id**, ikke til dig.
 
 Følgende registreres:
 
@@ -56,13 +58,13 @@ Følgende registreres:
 - **Standardhændelser i Firebase** — første åbning, appopdateringer, sessionsstart og sessionslængde.
 - **Enheds- og appkontekst**, som indsamles automatisk af Firebase SDK — enhedsmodel, styresystemversion, appversion, sprog og et omtrentligt land eller en omtrentlig region udledt af din IP-adresse.
 
-Vi angiver **ingen** brugerdefinerede brugeregenskaber, og vi indsamler ikke et annoncerings-id. Whittle beder ikke om tilladelse via App Tracking Transparency på iOS, sporer dig ikke på tværs af andre apps eller websteder og viser ingen annoncer.
+Vi angiver **ingen** brugerdefinerede brugeregenskaber, og vi indsamler ikke et annoncerings-id. Zeromade beder ikke om tilladelse via App Tracking Transparency på iOS, sporer dig ikke på tværs af andre apps eller websteder og viser ingen annoncer.
 
 ### Nedbrudsrapporter (Firebase Crashlytics)
 
-Når Whittle går ned eller støder på en intern fejl, opretter Crashlytics en rapport, så vi kan rette fejlen. En rapport indeholder stakspor (stack trace), app- og styresystemversion, enhedens tilstand på tidspunktet for nedbruddet, et tilfældigt genereret Crashlytics-installations-id samt Whittles egne seneste advarsels- og fejllinjer fra loggen som såkaldte breadcrumbs.
+Når Zeromade går ned eller støder på en intern fejl, opretter Crashlytics en rapport, så vi kan rette fejlen. En rapport indeholder stakspor (stack trace), app- og styresystemversion, enhedens tilstand på tidspunktet for nedbruddet, et tilfældigt genereret Crashlytics-installations-id samt Zeromades egne seneste advarsels- og fejllinjer fra loggen som såkaldte breadcrumbs.
 
-Disse breadcrumbs er diagnostiske meddelelser skrevet af Whittle, ikke dit indhold. De kan dog nævne det interne id eller lagringsstien for en app, du har installeret, eller gengive en fejlmeddelelse fra den pågældende apps egen JavaScript. Nedbrudsrapporter indeholder aldrig koden til de apps, du bygger, de data, de gemmer, eller de prompts, du skriver.
+Disse breadcrumbs er diagnostiske meddelelser skrevet af Zeromade, ikke dit indhold. De kan dog nævne det interne id eller lagringsstien for en app, du har installeret, eller gengive en fejlmeddelelse fra den pågældende apps egen JavaScript. Nedbrudsrapporter indeholder aldrig koden til de apps, du bygger, de data, de gemmer, eller de prompts, du skriver.
 
 ### Pushnotifikationer (Firebase Cloud Messaging)
 
@@ -72,7 +74,7 @@ Notifikationer, som **apps, du bygger**, planlægger, er noget andet: Det er lok
 
 ### Sådan slår du det fra
 
-Der er i øjeblikket ingen kontakt i appen til at deaktivere analyse eller nedbrudsrapportering. Afinstallation af Whittle stopper det hele. Hvis du ønsker data knyttet til din installation slettet, kan du [kontakte os](#contact) — se [Dine rettigheder](#your-rights) nedenfor om, hvad vi kan og ikke kan gøre med pseudonyme data.
+Der er i øjeblikket ingen kontakt i appen til at deaktivere analyse eller nedbrudsrapportering. Afinstallation af Zeromade stopper det hele. Hvis du ønsker data knyttet til din installation slettet, kan du [kontakte os](#contact) — se [Dine rettigheder](#your-rights) nedenfor om, hvad vi kan og ikke kan gøre med pseudonyme data.
 
 ## Hvad vi aldrig indsamler
 
@@ -87,7 +89,7 @@ Der er i øjeblikket ingen kontakt i appen til at deaktivere analyse eller nedbr
 
 ### AI-assistenter, du selv vælger
 
-Whittle kan overdrage en prompt til at bygge en app til en tredjeparts AI-chatassistent, som du allerede har (for eksempel ChatGPT, Claude, Gemini, Perplexity, Copilot eller Poe), og lade dig indsætte resultatet igen. Hvis du bruger dette arbejdsforløb, sendes prompten og eventuel kode, du deler, til den pågældende tjeneste **af dig, gennem deres app**, i henhold til **deres** vilkår og privatlivspolitik. Vi driver eller kontrollerer ikke disse tjenester og modtager intet fra dem.
+Zeromade kan overdrage en prompt til at bygge en app til en tredjeparts AI-chatassistent, som du allerede har (for eksempel ChatGPT, Claude, Gemini, Perplexity, Copilot eller Poe), og lade dig indsætte resultatet igen. Hvis du bruger dette arbejdsforløb, sendes prompten og eventuel kode, du deler, til den pågældende tjeneste **af dig, gennem deres app**, i henhold til **deres** vilkår og privatlivspolitik. Vi driver eller kontrollerer ikke disse tjenester og modtager intet fra dem.
 
 ### Feedbackformular
 
@@ -95,13 +97,13 @@ Whittle kan overdrage en prompt til at bygge en app til en tredjeparts AI-chatas
 
 ### Udforsk
 
-Når du åbner Udforsk, henter Whittle listen over færdige apps fra vores websted, **zerobeat.space**, højst cirka én gang om dagen. Hvis du ser et eksempel på en af de apps eller tilføjer den, henter Whittle den også derfra. Hentningerne indeholder ingen identifikator og intet om dig eller dine apps. Som ved ethvert websted modtager vores hostingudbyder, Cloudflare, din IP-adresse for at kunne levere filerne.
+Når du åbner Udforsk, henter Zeromade listen over færdige apps fra vores websted, **zerobeat.space**, højst cirka én gang om dagen. Hvis du ser et eksempel på en af de apps eller tilføjer den, henter Zeromade den også derfra. Hentningerne indeholder ingen identifikator og intet om dig eller dine apps. Som ved ethvert websted modtager vores hostingudbyder, Cloudflare, din IP-adresse for at kunne levere filerne.
 
 ### Delte links {#shared-links}
 
 Når du deler en app, vælger du mellem at oprette et link og at sende en fil. Hvis du sender en fil, uploades der intet til os.
 
-Hvis du vælger at **oprette et link**, krypterer Whittle en kopi af appen på din enhed og uploader den til vores lager på **zerobeat.space**, som drives af Cloudflare:
+Hvis du vælger at **oprette et link**, krypterer Zeromade en kopi af appen på din enhed og uploader den til vores lager på **zerobeat.space**, som drives af Cloudflare:
 
 - **Hvad den indeholder:** appens kode, navn og ikon. De data, du har gemt i appen, er ikke med, men alt, der er skrevet ind i selve appens kode, er.
 - **Hvem der kan åbne den:** alle, der har linket. Nøglen, der dekrypterer appen, er en del af linket og sendes aldrig til vores server, så vi kan ikke læse filen.
@@ -112,7 +114,7 @@ Hvis nogen anmelder en delt app til os, indeholder deres e-mail hele linket, så
 
 ### Apps, du installerer
 
-En app, du bygger eller importerer, kører i en isoleret webvisning (sandbox) og kan foretage sine egne netværksanmodninger, hvis dens kode gør det. Whittle overvåger, videresender eller logger ikke denne trafik — men kan heller ikke stå inde for den. Gennemgå kode fra en AI eller en tredjepart, før du installerer den. Hvis du lader en app bruge dit kamera, din mikrofon eller din placering, gælder det samme for, hvad den gør med dem – se [Kamera, mikrofon og placering](#camera-microphone-location).
+En app, du bygger eller importerer, kører i en isoleret webvisning (sandbox) og kan foretage sine egne netværksanmodninger, hvis dens kode gør det. Zeromade overvåger, videresender eller logger ikke denne trafik — men kan heller ikke stå inde for den. Gennemgå kode fra en AI eller en tredjepart, før du installerer den. Hvis du lader en app bruge dit kamera, din mikrofon eller din placering, gælder det samme for, hvad den gør med dem – se [Kamera, mikrofon og placering](#camera-microphone-location).
 
 ### Oversigt
 
@@ -136,7 +138,7 @@ Analyse- og nedbrudsdata behandles af **Google LLC** som vores tjenesteudbyder p
 - Apps, der deles med et link, opbevares af Cloudflare, muligvis på servere uden for dit land, og slettes efter 7 dage.
 - Samlede statistikker, der ikke kan identificere nogen, kan opbevares længere.
 
-Hvis du befinder dig i EØS eller Storbritannien, er vores retsgrundlag for at indsamle anonyme brugs- og nedbrudsdata vores **legitime interesse** i at holde Whittle stabil og forbedre den (Art. 6(1)(f) GDPR / databeskyttelsesforordningen). Når du opretter et link, opbevarer vi den krypterede app for at levere den deling, du har bedt om (Art. 6(1)(b) GDPR / databeskyttelsesforordningen).
+Hvis du befinder dig i EØS eller Storbritannien, er vores retsgrundlag for at indsamle anonyme brugs- og nedbrudsdata vores **legitime interesse** i at holde Zeromade stabil og forbedre den (Art. 6(1)(f) GDPR / databeskyttelsesforordningen). Når du opretter et link, opbevarer vi den krypterede app for at levere den deling, du har bedt om (Art. 6(1)(b) GDPR / databeskyttelsesforordningen).
 
 ## Dine rettigheder {#your-rights}
 
@@ -146,11 +148,11 @@ Bemærk venligst, at alt det, der er beskrevet ovenfor, er **pseudonymt**: Det e
 
 ## Børns privatliv
 
-Whittle er ikke rettet mod børn under 13 år (eller den tilsvarende minimumsalder, hvor du bor), og vi indsamler ikke bevidst personoplysninger fra dem. Hvis du mener, at et barn har givet os personoplysninger, så kontakt os, og vi sletter det, vi kan.
+Zeromade er ikke rettet mod børn under 13 år (eller den tilsvarende minimumsalder, hvor du bor), og vi indsamler ikke bevidst personoplysninger fra dem. Hvis du mener, at et barn har givet os personoplysninger, så kontakt os, og vi sletter det, vi kan.
 
 ## Ændringer af denne politik
 
-Hvis Whittles databehandlingspraksis ændres, opdaterer vi denne politik og dens ikrafttrædelsesdato, før ændringen udgives. Væsentlige ændringer vil også fremgå af appens udgivelsesnoter.
+Hvis Zeromades databehandlingspraksis ændres, opdaterer vi denne politik og dens ikrafttrædelsesdato, før ændringen udgives. Væsentlige ændringer vil også fremgå af appens udgivelsesnoter.
 
 ## Kontakt {#contact}
 

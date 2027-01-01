@@ -2,9 +2,11 @@
 
 **Date d'entrée en vigueur :** 1er janvier 2027
 
+Zeromade s'appelait Whittle avant la version 2.0.0.
+
 *Cette traduction est fournie à titre indicatif. En cas de divergence avec la [version anglaise](privacy.html), la version anglaise prévaut.*
 
-Whittle (« l'application », « nous ») repose sur un principe simple : **votre travail reste sur votre appareil, sauf si vous le partagez.** Il n'y a ni compte, ni synchronisation dans le cloud, ni serveur nous appartenant qui puisse lire les apps que vous créez.
+Zeromade (« l'application », « nous ») repose sur un principe simple : **votre travail reste sur votre appareil, sauf si vous le partagez.** Il n'y a ni compte, ni synchronisation dans le cloud, ni serveur nous appartenant qui puisse lire les apps que vous créez.
 
 Pour assurer le bon fonctionnement de l'application, nous collectons toutefois une petite quantité de **données d'utilisation et de plantage anonymes**. La présente politique explique précisément de quoi il s'agit, ce que ces données ne sont pas, et qui les reçoit.
 
@@ -15,11 +17,11 @@ Pour assurer le bon fonctionnement de l'application, nous collectons toutefois u
 | **Vos apps, leur code et leurs données** | Restent sur votre appareil. Si vous partagez une app avec un lien, nous conservons pendant 7 jours une copie chiffrée que nous ne pouvons pas lire. |
 | **Données d'utilisation et de plantage anonymes** | Collectées via Google Firebase, afin que nous puissions voir quels écrans sont utilisés et corriger les plantages. |
 | **Comptes, noms, adresse e-mail, contacts, localisation, publicité** | Non collectés. Aucune publicité, aucune vente de données, aucun profilage des utilisateurs. |
-| **Caméra, micro, localisation** | Uniquement pour les apps que vous ajoutez, et seulement après que vous l'avez autorisé pour cette app. Whittle n'en envoie jamais rien, ni à nous ni ailleurs. |
+| **Caméra, micro, localisation** | Uniquement pour les apps que vous ajoutez, et seulement après que vous l'avez autorisé pour cette app. Zeromade n'en envoie jamais rien, ni à nous ni ailleurs. |
 
 ## Ce qui reste sur votre appareil
 
-Tout ce que vous créez dans Whittle — les apps que vous créez ou importez, leur code (HTML, CSS, JavaScript), toutes les données enregistrées par ces apps, votre bibliothèque et vos réglages — est stocké **localement, dans l'espace de stockage privé de l'application**. Nous n'y avons jamais accès. Seule une app que vous choisissez de partager avec un lien est téléversée, sous forme chiffrée (voir [Liens partagés](#shared-links)).
+Tout ce que vous créez dans Zeromade — les apps que vous créez ou importez, leur code (HTML, CSS, JavaScript), toutes les données enregistrées par ces apps, votre bibliothèque et vos réglages — est stocké **localement, dans l'espace de stockage privé de l'application**. Nous n'y avons jamais accès. Seule une app que vous choisissez de partager avec un lien est téléversée, sous forme chiffrée (voir [Liens partagés](#shared-links)).
 
 Votre travail n'existant que sur votre appareil :
 
@@ -27,19 +29,19 @@ Votre travail n'existant que sur votre appareil :
 - Nous ne pouvons pas récupérer vos données à votre place, car nous ne les avons jamais eues.
 - Pour transférer votre travail sur un autre appareil, exportez-le ou partagez-le vous-même.
 
-Les apps que vous installez sont servies à la visionneuse intégrée de Whittle par un **serveur d'aperçu strictement local fonctionnant à l'intérieur de l'application** (`127.0.0.1`). Il n'est pas accessible depuis Internet et n'envoie rien nulle part.
+Les apps que vous installez sont servies à la visionneuse intégrée de Zeromade par un **serveur d'aperçu strictement local fonctionnant à l'intérieur de l'application** (`127.0.0.1`). Il n'est pas accessible depuis Internet et n'envoie rien nulle part.
 
 ## Caméra, micro et localisation {#camera-microphone-location}
 
-Whittle n'utilise jamais lui-même votre caméra, votre micro ou votre localisation. **Les apps que vous ajoutez** peuvent les demander grâce aux mêmes fonctionnalités web standard qu'utilise un site web, et Whittle s'interpose :
+Zeromade n'utilise jamais lui-même votre caméra, votre micro ou votre localisation. **Les apps que vous ajoutez** peuvent les demander grâce aux mêmes fonctionnalités web standard qu'utilise un site web, et Zeromade s'interpose :
 
-- **Vous décidez, app par app.** La première fois qu'une app les demande, Whittle vous pose d'abord la question, en précisant de quelle app il s'agit et ce qu'elle souhaite. Votre réponse n'est retenue que pour cette app : autoriser une app ne donne jamais accès à une autre. Si vous acceptez, votre appareil peut ensuite vous demander, une seule fois, si Whittle lui-même peut y accéder.
-- **Uniquement lorsque l'app est ouverte.** La localisation n'est accordée que « lorsque l'app est active », et Whittle ne demande jamais à votre appareil l'accès à la localisation en arrière-plan. Dès qu'une app quitte l'écran, Whittle coupe en outre son accès à la caméra, au micro et à la localisation jusqu'à ce que vous y reveniez. Lorsqu'une app utilise l'un d'eux, un petit indicateur s'affiche en haut de l'écran.
-- **Vous pouvez changer d'avis à tout moment** dans **Réglages → Centre des autorisations**, sur la page de l'app (maintenez l'app enfoncée, puis touchez **Autorisations**), ou en désactivant l'accès pour l'ensemble de Whittle dans les réglages de votre appareil.
+- **Vous décidez, app par app.** La première fois qu'une app les demande, Zeromade vous pose d'abord la question, en précisant de quelle app il s'agit et ce qu'elle souhaite. Votre réponse n'est retenue que pour cette app : autoriser une app ne donne jamais accès à une autre. Si vous acceptez, votre appareil peut ensuite vous demander, une seule fois, si Zeromade lui-même peut y accéder.
+- **Uniquement lorsque l'app est ouverte.** La localisation n'est accordée que « lorsque l'app est active », et Zeromade ne demande jamais à votre appareil l'accès à la localisation en arrière-plan. Dès qu'une app quitte l'écran, Zeromade coupe en outre son accès à la caméra, au micro et à la localisation jusqu'à ce que vous y reveniez. Lorsqu'une app utilise l'un d'eux, un petit indicateur s'affiche en haut de l'écran.
+- **Vous pouvez changer d'avis à tout moment** dans **Réglages → Centre des autorisations**, sur la page de l'app (maintenez l'app enfoncée, puis touchez **Autorisations**), ou en désactivant l'accès pour l'ensemble de Zeromade dans les réglages de votre appareil.
 
-**Whittle n'envoie jamais d'images de la caméra, de son du micro ni votre localisation, ni à nous ni à qui que ce soit.** Il ne les transmet qu'à l'app qui les a demandés, dans la visionneuse de Whittle, sur votre appareil.
+**Zeromade n'envoie jamais d'images de la caméra, de son du micro ni votre localisation, ni à nous ni à qui que ce soit.** Il ne les transmet qu'à l'app qui les a demandés, dans la visionneuse de Zeromade, sur votre appareil.
 
-**Ce que Whittle conserve, uniquement sur votre appareil :** votre réponse pour chaque app et chaque autorisation (autorisée ou non, et quand), ainsi qu'un bref historique d'utilisation — le début et la fin de chaque utilisation, en conservant environ les 50 dernières par app et par autorisation —, c'est-à-dire ce qu'affiche le Centre des autorisations. Rien de tout cela ne nous est envoyé. Supprimer une app supprime avec elle ses réponses et son historique ; désinstaller Whittle supprime tout.
+**Ce que Zeromade conserve, uniquement sur votre appareil :** votre réponse pour chaque app et chaque autorisation (autorisée ou non, et quand), ainsi qu'un bref historique d'utilisation — le début et la fin de chaque utilisation, en conservant environ les 50 dernières par app et par autorisation —, c'est-à-dire ce qu'affiche le Centre des autorisations. Rien de tout cela ne nous est envoyé. Supprimer une app supprime avec elle ses réponses et son historique ; désinstaller Zeromade supprime tout.
 
 **Ce qu'une app fait de l'accès que vous lui accordez dépend de cette app.** Les apps que vous ajoutez sont des contenus tiers — que vous les ayez écrites vous-même, qu'une IA l'ait fait ou que quelqu'un vous les ait envoyées — et nous ne les examinons pas. Comme toute page web, une app à laquelle vous donnez accès peut envoyer ce qu'elle reçoit sur Internet si son code le prévoit. N'accordez l'accès qu'aux apps en qui vous avez confiance.
 
@@ -47,7 +49,7 @@ Whittle n'utilise jamais lui-même votre caméra, votre micro ou votre localisat
 
 ### Statistiques d'utilisation (Google Analytics for Firebase)
 
-Whittle utilise Google Analytics for Firebase pour comprendre, de manière agrégée, comment l'application est utilisée — quels écrans sont consultés, et si une nouvelle version a causé un problème. Ces données sont associées à un **identifiant d'instance d'application** généré aléatoirement, et non à vous.
+Zeromade utilise Google Analytics for Firebase pour comprendre, de manière agrégée, comment l'application est utilisée — quels écrans sont consultés, et si une nouvelle version a causé un problème. Ces données sont associées à un **identifiant d'instance d'application** généré aléatoirement, et non à vous.
 
 Ce qui est enregistré :
 
@@ -56,13 +58,13 @@ Ce qui est enregistré :
 - **Événements Firebase standard** — première ouverture, mises à jour de l'application, début et durée des sessions.
 - **Contexte de l'appareil et de l'application** collecté automatiquement par le SDK Firebase — modèle de l'appareil, version du système d'exploitation, version de l'application, langue, et pays ou région approximatifs déduits de votre adresse IP.
 
-Nous ne définissons **aucune** propriété utilisateur personnalisée et ne collectons aucun identifiant publicitaire. Whittle ne demande pas l'autorisation App Tracking Transparency sur iOS, ne vous suit pas dans d'autres apps ou sur d'autres sites web, et n'affiche aucune publicité.
+Nous ne définissons **aucune** propriété utilisateur personnalisée et ne collectons aucun identifiant publicitaire. Zeromade ne demande pas l'autorisation App Tracking Transparency sur iOS, ne vous suit pas dans d'autres apps ou sur d'autres sites web, et n'affiche aucune publicité.
 
 ### Rapports de plantage (Firebase Crashlytics)
 
-Lorsque Whittle plante ou rencontre une erreur interne, Crashlytics génère un rapport afin que nous puissions corriger le problème. Un rapport contient la trace d'appels (stack trace), la version de l'application et du système d'exploitation, l'état de l'appareil au moment du plantage, un identifiant d'installation Crashlytics généré aléatoirement, ainsi que les dernières lignes d'avertissement et d'erreur du journal propre à Whittle, sous forme de fil d'Ariane (breadcrumbs).
+Lorsque Zeromade plante ou rencontre une erreur interne, Crashlytics génère un rapport afin que nous puissions corriger le problème. Un rapport contient la trace d'appels (stack trace), la version de l'application et du système d'exploitation, l'état de l'appareil au moment du plantage, un identifiant d'installation Crashlytics généré aléatoirement, ainsi que les dernières lignes d'avertissement et d'erreur du journal propre à Zeromade, sous forme de fil d'Ariane (breadcrumbs).
 
-Ces breadcrumbs sont des messages de diagnostic rédigés par Whittle, et non votre contenu. Ils peuvent cependant mentionner l'identifiant interne ou le chemin de stockage d'une app que vous avez installée, ou reprendre un message d'erreur produit par le JavaScript propre à cette app. Les rapports de plantage ne contiennent jamais le code des apps que vous créez, les données qu'elles stockent ni les prompts que vous rédigez.
+Ces breadcrumbs sont des messages de diagnostic rédigés par Zeromade, et non votre contenu. Ils peuvent cependant mentionner l'identifiant interne ou le chemin de stockage d'une app que vous avez installée, ou reprendre un message d'erreur produit par le JavaScript propre à cette app. Les rapports de plantage ne contiennent jamais le code des apps que vous créez, les données qu'elles stockent ni les prompts que vous rédigez.
 
 ### Notifications push (Firebase Cloud Messaging)
 
@@ -72,7 +74,7 @@ Les notifications programmées par **les apps que vous créez** sont une chose d
 
 ### Désactivation
 
-Il n'existe actuellement aucun réglage dans l'application permettant de désactiver les statistiques d'utilisation ou les rapports de plantage. La désinstallation de Whittle met fin à toute collecte. Si vous souhaitez que les données associées à votre installation soient supprimées, [contactez-nous](#contact) — consultez la section [Vos droits](#your-rights) ci-dessous pour savoir ce que nous pouvons et ne pouvons pas faire avec des données pseudonymes.
+Il n'existe actuellement aucun réglage dans l'application permettant de désactiver les statistiques d'utilisation ou les rapports de plantage. La désinstallation de Zeromade met fin à toute collecte. Si vous souhaitez que les données associées à votre installation soient supprimées, [contactez-nous](#contact) — consultez la section [Vos droits](#your-rights) ci-dessous pour savoir ce que nous pouvons et ne pouvons pas faire avec des données pseudonymes.
 
 ## Ce que nous ne collectons jamais
 
@@ -87,7 +89,7 @@ Il n'existe actuellement aucun réglage dans l'application permettant de désact
 
 ### Les assistants IA de votre choix
 
-Whittle peut transmettre un prompt de création d'app à un assistant conversationnel d'IA tiers que vous utilisez déjà (par exemple ChatGPT, Claude, Gemini, Perplexity, Copilot ou Poe) et vous permettre d'y recoller le résultat. Si vous utilisez ce processus, le prompt et tout code que vous partagez sont envoyés à ce service **par vous, via leur application**, conformément à **leurs** conditions d'utilisation et à **leur** politique de confidentialité. Nous n'exploitons ni ne contrôlons ces services, et nous ne recevons rien de leur part.
+Zeromade peut transmettre un prompt de création d'app à un assistant conversationnel d'IA tiers que vous utilisez déjà (par exemple ChatGPT, Claude, Gemini, Perplexity, Copilot ou Poe) et vous permettre d'y recoller le résultat. Si vous utilisez ce processus, le prompt et tout code que vous partagez sont envoyés à ce service **par vous, via leur application**, conformément à **leurs** conditions d'utilisation et à **leur** politique de confidentialité. Nous n'exploitons ni ne contrôlons ces services, et nous ne recevons rien de leur part.
 
 ### Formulaire de commentaires
 
@@ -95,13 +97,13 @@ Whittle peut transmettre un prompt de création d'app à un assistant conversati
 
 ### Explorer
 
-Lorsque vous ouvrez Explorer, Whittle télécharge la liste des apps prêtes à l'emploi depuis notre site web, **zerobeat.space**, au plus une fois par jour environ. Si vous affichez l'aperçu de l'une de ces apps ou l'ajoutez, Whittle la télécharge également depuis ce site. Ces téléchargements ne contiennent aucun identifiant ni aucune information sur vous ou vos apps. Comme pour tout site web, notre hébergeur, Cloudflare, reçoit votre adresse IP afin de transmettre les fichiers.
+Lorsque vous ouvrez Explorer, Zeromade télécharge la liste des apps prêtes à l'emploi depuis notre site web, **zerobeat.space**, au plus une fois par jour environ. Si vous affichez l'aperçu de l'une de ces apps ou l'ajoutez, Zeromade la télécharge également depuis ce site. Ces téléchargements ne contiennent aucun identifiant ni aucune information sur vous ou vos apps. Comme pour tout site web, notre hébergeur, Cloudflare, reçoit votre adresse IP afin de transmettre les fichiers.
 
 ### Liens partagés {#shared-links}
 
 Lorsque vous partagez une app, vous choisissez entre créer un lien et envoyer un fichier. Si vous envoyez un fichier, rien n'est téléversé chez nous.
 
-Si vous choisissez de **créer un lien**, Whittle chiffre une copie de l'app sur votre appareil et la téléverse dans notre stockage sur **zerobeat.space**, géré par Cloudflare :
+Si vous choisissez de **créer un lien**, Zeromade chiffre une copie de l'app sur votre appareil et la téléverse dans notre stockage sur **zerobeat.space**, géré par Cloudflare :
 
 - **Ce qu'elle contient :** le code, le nom et l'icône de l'app. Les données que vous avez enregistrées dans l'app ne sont pas incluses, mais tout ce qui est écrit dans le code même de l'app l'est.
 - **Qui peut l'ouvrir :** toute personne qui a le lien. La clé qui déchiffre l'app fait partie du lien et n'est jamais envoyée à notre serveur ; nous ne pouvons donc pas lire le fichier.
@@ -112,7 +114,7 @@ Si quelqu'un nous signale une app partagée, son e-mail contient le lien complet
 
 ### Les apps que vous installez
 
-Une app que vous créez ou importez s'exécute dans une vue web isolée (sandbox) et peut effectuer ses propres requêtes réseau si son code le prévoit. Whittle ne surveille, ne relaie ni n'enregistre ce trafic — mais ne peut pas non plus s'en porter garant. Examinez le code provenant d'une IA ou d'un tiers avant de l'installer. Si vous autorisez une app à utiliser votre caméra, votre micro ou votre localisation, il en va de même pour ce qu'elle en fait — voir [Caméra, micro et localisation](#camera-microphone-location).
+Une app que vous créez ou importez s'exécute dans une vue web isolée (sandbox) et peut effectuer ses propres requêtes réseau si son code le prévoit. Zeromade ne surveille, ne relaie ni n'enregistre ce trafic — mais ne peut pas non plus s'en porter garant. Examinez le code provenant d'une IA ou d'un tiers avant de l'installer. Si vous autorisez une app à utiliser votre caméra, votre micro ou votre localisation, il en va de même pour ce qu'elle en fait — voir [Caméra, micro et localisation](#camera-microphone-location).
 
 ### Récapitulatif
 
@@ -136,7 +138,7 @@ Les données d'utilisation et de plantage sont traitées par **Google LLC** en t
 - Les apps partagées avec un lien sont stockées par Cloudflare, éventuellement sur des serveurs situés en dehors de votre pays, et supprimées au bout de 7 jours.
 - Des statistiques agrégées et non identifiantes peuvent être conservées plus longtemps.
 
-Si vous résidez dans l'EEE ou au Royaume-Uni, la base légale de la collecte des données d'utilisation et de plantage anonymes est notre **intérêt légitime** à assurer la stabilité de Whittle et à l'améliorer (art. 6(1)(f) RGPD). Lorsque vous créez un lien, nous stockons l'app chiffrée afin de fournir le partage que vous avez demandé (art. 6(1)(b) RGPD).
+Si vous résidez dans l'EEE ou au Royaume-Uni, la base légale de la collecte des données d'utilisation et de plantage anonymes est notre **intérêt légitime** à assurer la stabilité de Zeromade et à l'améliorer (art. 6(1)(f) RGPD). Lorsque vous créez un lien, nous stockons l'app chiffrée afin de fournir le partage que vous avez demandé (art. 6(1)(b) RGPD).
 
 ## Vos droits {#your-rights}
 
@@ -146,11 +148,11 @@ Veuillez noter que toutes les données décrites ci-dessus sont **pseudonymes** 
 
 ## Protection de la vie privée des enfants
 
-Whittle ne s'adresse pas aux enfants de moins de 13 ans (ou de l'âge minimum équivalent dans votre pays), et nous ne collectons pas sciemment de données personnelles les concernant. Si vous pensez qu'un enfant nous a fourni des données personnelles, contactez-nous et nous supprimerons ce que nous pouvons.
+Zeromade ne s'adresse pas aux enfants de moins de 13 ans (ou de l'âge minimum équivalent dans votre pays), et nous ne collectons pas sciemment de données personnelles les concernant. Si vous pensez qu'un enfant nous a fourni des données personnelles, contactez-nous et nous supprimerons ce que nous pouvons.
 
 ## Modifications de la présente politique
 
-Si les pratiques de Whittle en matière de données changent, nous mettrons à jour la présente politique et sa date d'entrée en vigueur avant le déploiement de ce changement. Les modifications importantes seront également signalées dans les notes de version de l'application.
+Si les pratiques de Zeromade en matière de données changent, nous mettrons à jour la présente politique et sa date d'entrée en vigueur avant le déploiement de ce changement. Les modifications importantes seront également signalées dans les notes de version de l'application.
 
 ## Contact {#contact}
 

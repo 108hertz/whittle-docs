@@ -2,9 +2,11 @@
 
 **Yürürlük tarihi:** 1 Ocak 2027
 
+Zeromade'in adı 2.0.0 sürümünden önce Whittle'dı.
+
 *Bu çeviri kolaylık sağlamak amacıyla sunulmaktadır. [İngilizce sürüm](privacy.html) ile arasında bir farklılık bulunması hâlinde İngilizce sürüm esas alınır.*
 
-Whittle ("uygulama", "biz") basit bir ilke üzerine kurulmuştur: **siz paylaşmadıkça çalışmalarınız cihazınızda kalır.** Hesap yoktur, bulut eşitlemesi yoktur ve oluşturduğunuz uygulamaları okuyabilen, bize ait hiçbir sunucu yoktur.
+Zeromade ("uygulama", "biz") basit bir ilke üzerine kurulmuştur: **siz paylaşmadıkça çalışmalarınız cihazınızda kalır.** Hesap yoktur, bulut eşitlemesi yoktur ve oluşturduğunuz uygulamaları okuyabilen, bize ait hiçbir sunucu yoktur.
 
 Uygulamanın çalışmaya devam etmesi için az miktarda **anonim kullanım ve çökme verisi** topluyoruz. Bu politika, bu verilerin tam olarak ne olduğunu, ne olmadığını ve kimlere ulaştığını açıklar.
 
@@ -15,11 +17,11 @@ Uygulamanın çalışmaya devam etmesi için az miktarda **anonim kullanım ve �
 | **Uygulamalarınız, kodları ve verileri** | Cihazınızda kalır. Bir uygulamayı bağlantıyla paylaşırsanız, okuyamadığımız şifrelenmiş bir kopyasını 7 gün saklarız. |
 | **Anonim kullanım ve çökme verileri** | Hangi ekranların kullanıldığını görebilmek ve çökmeleri giderebilmek için Google Firebase aracılığıyla toplanır. |
 | **Hesaplar, adlar, e-posta, kişiler, konum, reklamlar** | Toplanmaz. Reklam yoktur, veri satışı yoktur, kullanıcı profili oluşturma yoktur. |
-| **Kamera, mikrofon, konum** | Yalnızca eklediğiniz uygulamalar için ve yalnızca o uygulamaya izin verdikten sonra. Whittle bunların hiçbirini bize ya da başka bir yere göndermez. |
+| **Kamera, mikrofon, konum** | Yalnızca eklediğiniz uygulamalar için ve yalnızca o uygulamaya izin verdikten sonra. Zeromade bunların hiçbirini bize ya da başka bir yere göndermez. |
 
 ## Cihazınızda kalanlar
 
-Whittle'da oluşturduğunuz her şey — oluşturduğunuz veya içe aktardığınız uygulamalar, bunların kodu (HTML, CSS, JavaScript), bu uygulamaların kaydettiği tüm veriler, kitaplığınız ve ayarlarınız — **yerel olarak, uygulamanın özel depolama alanında** saklanır. Bunları hiçbir zaman görmeyiz. Yalnızca bağlantıyla paylaşmayı seçtiğiniz bir uygulama, şifrelenmiş olarak karşıya yüklenir (bkz. [Paylaşılan bağlantılar](#shared-links)).
+Zeromade'de oluşturduğunuz her şey — oluşturduğunuz veya içe aktardığınız uygulamalar, bunların kodu (HTML, CSS, JavaScript), bu uygulamaların kaydettiği tüm veriler, kitaplığınız ve ayarlarınız — **yerel olarak, uygulamanın özel depolama alanında** saklanır. Bunları hiçbir zaman görmeyiz. Yalnızca bağlantıyla paylaşmayı seçtiğiniz bir uygulama, şifrelenmiş olarak karşıya yüklenir (bkz. [Paylaşılan bağlantılar](#shared-links)).
 
 Çalışmalarınız yalnızca cihazınızda bulunduğundan:
 
@@ -27,19 +29,19 @@ Whittle'da oluşturduğunuz her şey — oluşturduğunuz veya içe aktardığı
 - Verilerinizi sizin için kurtaramayız, çünkü bu veriler hiçbir zaman bizde olmamıştır.
 - Çalışmalarınızı başka bir cihaza taşımak için bunları kendiniz dışa aktarmanız veya paylaşmanız gerekir.
 
-Yüklediğiniz uygulamalar, Whittle'ın yerleşik görüntüleyicisine **uygulamanın içinde çalışan ve yalnızca yerel olan bir önizleme sunucusu** (`127.0.0.1`) tarafından sunulur. Bu sunucuya internetten erişilemez ve hiçbir yere hiçbir şey göndermez.
+Yüklediğiniz uygulamalar, Zeromade'in yerleşik görüntüleyicisine **uygulamanın içinde çalışan ve yalnızca yerel olan bir önizleme sunucusu** (`127.0.0.1`) tarafından sunulur. Bu sunucuya internetten erişilemez ve hiçbir yere hiçbir şey göndermez.
 
 ## Kamera, mikrofon ve konum {#camera-microphone-location}
 
-Whittle'ın kendisi kameranızı, mikrofonunuzu veya konumunuzu hiçbir zaman kullanmaz. **Eklediğiniz uygulamalar**, herhangi bir web sitesinin kullandığı standart web özellikleriyle bunları isteyebilir; Whittle ise araya girer:
+Zeromade'in kendisi kameranızı, mikrofonunuzu veya konumunuzu hiçbir zaman kullanmaz. **Eklediğiniz uygulamalar**, herhangi bir web sitesinin kullandığı standart web özellikleriyle bunları isteyebilir; Zeromade ise araya girer:
 
-- **Her uygulama için siz karar verirsiniz.** Bir uygulama ilk kez istediğinde Whittle önce size sorar ve hangi uygulamanın ne istediğini belirtir. Yanıtınız yalnızca o uygulama için hatırlanır: bir uygulamaya izin vermek, başka bir uygulamaya asla erişim açmaz. İzin verirseniz cihazınız ardından Whittle'ın kendisinin bunu kullanıp kullanamayacağını bir kez sorabilir.
-- **Yalnızca uygulama açıkken.** Konum yalnızca "uygulama kullanılırken" geçerlidir ve Whittle cihazınızdan hiçbir zaman arka planda konum erişimi istemez. Bir uygulama ekrandan çıktığında Whittle, siz ona geri dönene kadar uygulamanın kamera, mikrofon ve konum erişimini ayrıca keser. Bir uygulama bunlardan birini kullanırken ekranın üst kısmında küçük bir gösterge görünür.
-- **Fikrinizi istediğiniz zaman değiştirin**: **Ayarlar → İzin Merkezi**'nden, uygulamanın kendi sayfasından (uygulamayı basılı tutun, ardından **İzinler**'e dokunun) ya da cihazınızın ayarlarında Whittle'ın tamamı için erişimi kapatarak.
+- **Her uygulama için siz karar verirsiniz.** Bir uygulama ilk kez istediğinde Zeromade önce size sorar ve hangi uygulamanın ne istediğini belirtir. Yanıtınız yalnızca o uygulama için hatırlanır: bir uygulamaya izin vermek, başka bir uygulamaya asla erişim açmaz. İzin verirseniz cihazınız ardından Zeromade'in kendisinin bunu kullanıp kullanamayacağını bir kez sorabilir.
+- **Yalnızca uygulama açıkken.** Konum yalnızca "uygulama kullanılırken" geçerlidir ve Zeromade cihazınızdan hiçbir zaman arka planda konum erişimi istemez. Bir uygulama ekrandan çıktığında Zeromade, siz ona geri dönene kadar uygulamanın kamera, mikrofon ve konum erişimini ayrıca keser. Bir uygulama bunlardan birini kullanırken ekranın üst kısmında küçük bir gösterge görünür.
+- **Fikrinizi istediğiniz zaman değiştirin**: **Ayarlar → İzin Merkezi**'nden, uygulamanın kendi sayfasından (uygulamayı basılı tutun, ardından **İzinler**'e dokunun) ya da cihazınızın ayarlarında Zeromade'in tamamı için erişimi kapatarak.
 
-**Whittle, kameradan görüntüleri, mikrofondan sesi veya konumunuzu hiçbir zaman bize ya da başka birine göndermez.** Bunları yalnızca isteyen uygulamaya, cihazınızdaki Whittle görüntüleyicisinin içinde iletir.
+**Zeromade, kameradan görüntüleri, mikrofondan sesi veya konumunuzu hiçbir zaman bize ya da başka birine göndermez.** Bunları yalnızca isteyen uygulamaya, cihazınızdaki Zeromade görüntüleyicisinin içinde iletir.
 
-**Whittle'ın yalnızca cihazınızda sakladıkları:** her uygulama ve izin için yanıtınız (izin verilip verilmediği ve ne zaman) ve kısa bir kullanım kaydı — her kullanımın ne zaman başlayıp bittiği; uygulama ve izin başına yaklaşık son 50 kullanım tutulur. İzin Merkezi'nin gösterdiği de budur. Bunların hiçbiri bize gönderilmez. Bir uygulamayı sildiğinizde yanıtları ve kaydı da onunla birlikte silinir; Whittle'ı kaldırdığınızda her şey silinir.
+**Zeromade'in yalnızca cihazınızda sakladıkları:** her uygulama ve izin için yanıtınız (izin verilip verilmediği ve ne zaman) ve kısa bir kullanım kaydı — her kullanımın ne zaman başlayıp bittiği; uygulama ve izin başına yaklaşık son 50 kullanım tutulur. İzin Merkezi'nin gösterdiği de budur. Bunların hiçbiri bize gönderilmez. Bir uygulamayı sildiğinizde yanıtları ve kaydı da onunla birlikte silinir; Zeromade'i kaldırdığınızda her şey silinir.
 
 **Bir uygulamanın verdiğiniz erişimle ne yapacağı o uygulamaya bağlıdır.** Eklediğiniz uygulamalar, ister kendiniz yazmış olun, ister bir yapay zekâ yazmış olsun, ister biri size göndermiş olsun, üçüncü taraf içeriktir ve biz bunları incelemeyiz. Her web sayfası gibi, erişim verdiğiniz bir uygulama da kodu böyle yapıyorsa aldıklarını internet üzerinden gönderebilir. Yalnızca güvendiğiniz uygulamalara erişim verin.
 
@@ -47,7 +49,7 @@ Whittle'ın kendisi kameranızı, mikrofonunuzu veya konumunuzu hiçbir zaman ku
 
 ### Kullanım analizi (Google Analytics for Firebase)
 
-Whittle, uygulamanın toplu olarak nasıl kullanıldığını — kullanıcıların hangi ekranlara ulaştığını ve bir sürümün bir şeyi bozup bozmadığını — anlamak için Google Analytics for Firebase'i kullanır. Bu veriler size değil, rastgele oluşturulan bir **uygulama örneği kimliğine** bağlıdır.
+Zeromade, uygulamanın toplu olarak nasıl kullanıldığını — kullanıcıların hangi ekranlara ulaştığını ve bir sürümün bir şeyi bozup bozmadığını — anlamak için Google Analytics for Firebase'i kullanır. Bu veriler size değil, rastgele oluşturulan bir **uygulama örneği kimliğine** bağlıdır.
 
 Kaydedilenler:
 
@@ -56,13 +58,13 @@ Kaydedilenler:
 - **Standart Firebase olayları** — ilk açılış, uygulama güncellemeleri, oturum başlangıçları ve oturum süresi.
 - **Cihaz ve uygulama bağlamı** — Firebase SDK'sı tarafından otomatik olarak toplanan cihaz modeli, işletim sistemi sürümü, uygulama sürümü, dil ve IP adresinizden türetilen yaklaşık ülke veya bölge.
 
-Herhangi bir özel kullanıcı özelliği **tanımlamıyoruz** ve reklam kimliği toplamıyoruz. Whittle, iOS'ta Uygulama İzleme Şeffaflığı (App Tracking Transparency) izni istemez, sizi diğer uygulamalar veya web siteleri genelinde izlemez ve reklam göstermez.
+Herhangi bir özel kullanıcı özelliği **tanımlamıyoruz** ve reklam kimliği toplamıyoruz. Zeromade, iOS'ta Uygulama İzleme Şeffaflığı (App Tracking Transparency) izni istemez, sizi diğer uygulamalar veya web siteleri genelinde izlemez ve reklam göstermez.
 
 ### Çökme raporları (Firebase Crashlytics)
 
-Whittle çöktüğünde veya dahili bir hatayla karşılaştığında, sorunu giderebilmemiz için Crashlytics bir rapor oluşturur. Rapor; yığın izini (stack trace), uygulama ve işletim sistemi sürümünü, çökme anındaki cihaz durumunu, rastgele oluşturulan bir Crashlytics kurulum kimliğini ve iz kayıtları (breadcrumb) olarak Whittle'ın kendi son uyarı ve hata günlüğü satırlarını içerir.
+Zeromade çöktüğünde veya dahili bir hatayla karşılaştığında, sorunu giderebilmemiz için Crashlytics bir rapor oluşturur. Rapor; yığın izini (stack trace), uygulama ve işletim sistemi sürümünü, çökme anındaki cihaz durumunu, rastgele oluşturulan bir Crashlytics kurulum kimliğini ve iz kayıtları (breadcrumb) olarak Zeromade'in kendi son uyarı ve hata günlüğü satırlarını içerir.
 
-Bu iz kayıtları, sizin içeriğiniz değil, Whittle tarafından yazılan tanılama mesajlarıdır. Ancak bunlar, yüklediğiniz bir uygulamanın dahili tanımlayıcısından veya depolama yolundan söz edebilir ya da o uygulamanın kendi JavaScript kodunun ürettiği bir hata mesajını tekrarlayabilir. Çökme raporları, oluşturduğunuz uygulamaların kodunu, bu uygulamaların depoladığı verileri veya yazdığınız istemleri hiçbir zaman içermez.
+Bu iz kayıtları, sizin içeriğiniz değil, Zeromade tarafından yazılan tanılama mesajlarıdır. Ancak bunlar, yüklediğiniz bir uygulamanın dahili tanımlayıcısından veya depolama yolundan söz edebilir ya da o uygulamanın kendi JavaScript kodunun ürettiği bir hata mesajını tekrarlayabilir. Çökme raporları, oluşturduğunuz uygulamaların kodunu, bu uygulamaların depoladığı verileri veya yazdığınız istemleri hiçbir zaman içermez.
 
 ### Anlık bildirimler (Firebase Cloud Messaging)
 
@@ -72,7 +74,7 @@ Bildirimlere izin verirseniz, uygulamayla ilgili ara sıra duyurular gönderebil
 
 ### Kapatma
 
-Şu anda analizi veya çökme raporlamasını devre dışı bırakmaya yarayan bir uygulama içi anahtar bulunmamaktadır. Whittle'ı kaldırmak tüm veri toplamayı durdurur. Kurulumunuzla ilişkili verilerin silinmesini istiyorsanız [bizimle iletişime geçin](#contact) — takma adlı (pseudonim) verilerle neler yapabileceğimizi ve neler yapamayacağımızı öğrenmek için aşağıdaki [Haklarınız](#your-rights) bölümüne bakın.
+Şu anda analizi veya çökme raporlamasını devre dışı bırakmaya yarayan bir uygulama içi anahtar bulunmamaktadır. Zeromade'i kaldırmak tüm veri toplamayı durdurur. Kurulumunuzla ilişkili verilerin silinmesini istiyorsanız [bizimle iletişime geçin](#contact) — takma adlı (pseudonim) verilerle neler yapabileceğimizi ve neler yapamayacağımızı öğrenmek için aşağıdaki [Haklarınız](#your-rights) bölümüne bakın.
 
 ## Hiçbir zaman toplamadıklarımız
 
@@ -87,7 +89,7 @@ Bildirimlere izin verirseniz, uygulamayla ilgili ara sıra duyurular gönderebil
 
 ### Seçtiğiniz yapay zekâ asistanları
 
-Whittle, uygulama oluşturma istemini halihazırda kullandığınız üçüncü taraf bir yapay zekâ sohbet asistanına (örneğin ChatGPT, Claude, Gemini, Perplexity, Copilot veya Poe) aktarabilir ve sonucu geri yapıştırmanıza olanak tanır. Bu iş akışını kullanırsanız, istem ve paylaştığınız tüm kodlar o hizmete **sizin tarafınızdan, o hizmetin uygulaması aracılığıyla** ve **o hizmetin** koşulları ile gizlilik politikası kapsamında gönderilir. Bu hizmetleri işletmeyiz, kontrol etmeyiz ve onlardan hiçbir şey almayız.
+Zeromade, uygulama oluşturma istemini halihazırda kullandığınız üçüncü taraf bir yapay zekâ sohbet asistanına (örneğin ChatGPT, Claude, Gemini, Perplexity, Copilot veya Poe) aktarabilir ve sonucu geri yapıştırmanıza olanak tanır. Bu iş akışını kullanırsanız, istem ve paylaştığınız tüm kodlar o hizmete **sizin tarafınızdan, o hizmetin uygulaması aracılığıyla** ve **o hizmetin** koşulları ile gizlilik politikası kapsamında gönderilir. Bu hizmetleri işletmeyiz, kontrol etmeyiz ve onlardan hiçbir şey almayız.
 
 ### Geri bildirim formu
 
@@ -95,13 +97,13 @@ Whittle, uygulama oluşturma istemini halihazırda kullandığınız üçüncü 
 
 ### Keşfet
 
-Keşfet'i açtığınızda Whittle, hazır uygulamaların listesini web sitemiz **zerobeat.space** üzerinden, günde en fazla yaklaşık bir kez indirir. Bu uygulamalardan birini önizler veya eklerseniz Whittle onu da oradan indirir. Bu indirmeler herhangi bir tanımlayıcı ya da siz veya uygulamalarınız hakkında bilgi içermez. Her web sitesinde olduğu gibi, barındırma sağlayıcımız Cloudflare dosyaları iletmek için IP adresinizi alır.
+Keşfet'i açtığınızda Zeromade, hazır uygulamaların listesini web sitemiz **zerobeat.space** üzerinden, günde en fazla yaklaşık bir kez indirir. Bu uygulamalardan birini önizler veya eklerseniz Zeromade onu da oradan indirir. Bu indirmeler herhangi bir tanımlayıcı ya da siz veya uygulamalarınız hakkında bilgi içermez. Her web sitesinde olduğu gibi, barındırma sağlayıcımız Cloudflare dosyaları iletmek için IP adresinizi alır.
 
 ### Paylaşılan bağlantılar {#shared-links}
 
 Bir uygulamayı paylaşırken bağlantı oluşturmak ile dosya göndermek arasında seçim yaparsınız. Dosya gönderirseniz bize hiçbir şey yüklenmez.
 
-**Bağlantı oluşturmayı** seçerseniz Whittle, uygulamanın bir kopyasını cihazınızda şifreler ve Cloudflare tarafından işletilen **zerobeat.space** üzerindeki depolama alanımıza yükler:
+**Bağlantı oluşturmayı** seçerseniz Zeromade, uygulamanın bir kopyasını cihazınızda şifreler ve Cloudflare tarafından işletilen **zerobeat.space** üzerindeki depolama alanımıza yükler:
 
 - **İçinde ne var:** uygulamanın kodu, adı ve simgesi. Uygulamaya kaydettiğiniz veriler dahil değildir, ancak uygulamanın kendi kodunda yazılı olan her şey dahildir.
 - **Kim açabilir:** bağlantıya sahip olan herkes. Uygulamanın şifresini çözen anahtar bağlantının bir parçasıdır ve sunucumuza hiçbir zaman gönderilmez; bu yüzden dosyayı okuyamayız.
@@ -112,7 +114,7 @@ Biri paylaşılan bir uygulamayı bize bildirirse e-postası bağlantının tama
 
 ### Yüklediğiniz uygulamalar
 
-Oluşturduğunuz veya içe aktardığınız bir uygulama, korumalı alanda (sandbox) çalışan bir web görünümünde yürütülür ve kodu bunu gerektiriyorsa kendi ağ isteklerini yapabilir. Whittle bu trafiği izlemez, bir ara sunucu üzerinden geçirmez veya günlüğe kaydetmez — ancak bu trafiğin güvenilirliğine de kefil olamaz. Yapay zekâdan veya üçüncü bir taraftan gelen kodu yüklemeden önce inceleyin. Bir uygulamanın kameranızı, mikrofonunuzu veya konumunuzu kullanmasına izin verirseniz, bunlarla ne yaptığı için de aynısı geçerlidir — bkz. [Kamera, mikrofon ve konum](#camera-microphone-location).
+Oluşturduğunuz veya içe aktardığınız bir uygulama, korumalı alanda (sandbox) çalışan bir web görünümünde yürütülür ve kodu bunu gerektiriyorsa kendi ağ isteklerini yapabilir. Zeromade bu trafiği izlemez, bir ara sunucu üzerinden geçirmez veya günlüğe kaydetmez — ancak bu trafiğin güvenilirliğine de kefil olamaz. Yapay zekâdan veya üçüncü bir taraftan gelen kodu yüklemeden önce inceleyin. Bir uygulamanın kameranızı, mikrofonunuzu veya konumunuzu kullanmasına izin verirseniz, bunlarla ne yaptığı için de aynısı geçerlidir — bkz. [Kamera, mikrofon ve konum](#camera-microphone-location).
 
 ### Özet
 
@@ -136,7 +138,7 @@ Analiz ve çökme verileri, hizmet sağlayıcımız olarak **Google LLC** taraf�
 - Bağlantıyla paylaşılan uygulamalar Cloudflare tarafından, muhtemelen ülkeniz dışındaki sunucularda saklanır ve 7 gün sonra silinir.
 - Toplulaştırılmış ve kimlik belirlemeyen istatistikler daha uzun süre saklanabilir.
 
-AEA'da (Avrupa Ekonomik Alanı) veya Birleşik Krallık'ta bulunuyorsanız, anonim kullanım ve çökme verilerini toplamamızın hukuki dayanağı, Whittle'ı istikrarlı tutma ve geliştirme konusundaki **meşru menfaatimizdir** (GDPR Madde 6(1)(f)). Bağlantı oluşturduğunuzda, istediğiniz paylaşımı sağlamak için şifrelenmiş uygulamayı saklarız (GDPR Madde 6(1)(b)).
+AEA'da (Avrupa Ekonomik Alanı) veya Birleşik Krallık'ta bulunuyorsanız, anonim kullanım ve çökme verilerini toplamamızın hukuki dayanağı, Zeromade'i istikrarlı tutma ve geliştirme konusundaki **meşru menfaatimizdir** (GDPR Madde 6(1)(f)). Bağlantı oluşturduğunuzda, istediğiniz paylaşımı sağlamak için şifrelenmiş uygulamayı saklarız (GDPR Madde 6(1)(b)).
 
 ## Haklarınız {#your-rights}
 
@@ -146,11 +148,11 @@ Lütfen yukarıda açıklanan her şeyin **takma adlı (pseudonim)** olduğunu u
 
 ## Çocukların gizliliği
 
-Whittle, 13 yaşın (veya yaşadığınız yerdeki eşdeğer asgari yaşın) altındaki çocuklara yönelik değildir ve bu çocuklardan bilerek kişisel veri toplamayız. Bir çocuğun bize kişisel veri sağladığını düşünüyorsanız bizimle iletişime geçin; silebildiğimiz her şeyi sileriz.
+Zeromade, 13 yaşın (veya yaşadığınız yerdeki eşdeğer asgari yaşın) altındaki çocuklara yönelik değildir ve bu çocuklardan bilerek kişisel veri toplamayız. Bir çocuğun bize kişisel veri sağladığını düşünüyorsanız bizimle iletişime geçin; silebildiğimiz her şeyi sileriz.
 
 ## Bu politikadaki değişiklikler
 
-Whittle'ın veri uygulamaları değişirse, değişiklik yayına girmeden önce bu politikayı ve yürürlük tarihini güncelleriz. Önemli değişiklikler ayrıca uygulamanın sürüm notlarında da belirtilir.
+Zeromade'in veri uygulamaları değişirse, değişiklik yayına girmeden önce bu politikayı ve yürürlük tarihini güncelleriz. Önemli değişiklikler ayrıca uygulamanın sürüm notlarında da belirtilir.
 
 ## İletişim {#contact}
 
