@@ -1,8 +1,8 @@
 # Privacy Policy
 
-**Effective date:** December 30, 2026
+**Effective date:** January 1, 2027
 
-Whittle ("the app", "we") is built around a simple principle: **your work stays on your device.** There are no accounts, no cloud sync, and no servers of ours that ever see the apps you build.
+Whittle ("the app", "we") is built around a simple principle: **your work stays on your device unless you share it.** There are no accounts, no cloud sync, and no servers of ours that can read the apps you build.
 
 To keep the app working we do collect a small amount of **anonymous usage and crash data**. This policy explains exactly what that is, what it is not, and who receives it.
 
@@ -10,14 +10,14 @@ To keep the app working we do collect a small amount of **anonymous usage and cr
 
 | | |
 |---|---|
-| **Your apps, their code and their data** | Stay on your device. We never receive them. |
+| **Your apps, their code and their data** | Stay on your device. If you share an app with a link, we keep an encrypted copy that we can't read for 7 days. |
 | **Anonymous usage & crash data** | Collected via Google Firebase, so we can see which screens are used and fix crashes. |
 | **Accounts, names, email, contacts, location, ads** | Not collected. No advertising, no data selling, no user profiling. |
 | **Camera, microphone, location** | Only for apps you add, and only after you allow it for that app. Whittle never sends any of it to us or anywhere else. |
 
 ## What stays on your device
 
-Everything you create in Whittle — the apps you build or import, their code (HTML, CSS, JavaScript), any data those apps save, your library, and your settings — is stored **locally, in the app's private storage**. We never see it, and it is never uploaded.
+Everything you create in Whittle — the apps you build or import, their code (HTML, CSS, JavaScript), any data those apps save, your library, and your settings — is stored **locally, in the app's private storage**. We never see it. Only an app you choose to share with a link is uploaded, encrypted (see [Shared links](#shared-links)).
 
 Because your work lives only on your device:
 
@@ -60,7 +60,7 @@ We do **not** set any custom user properties, and we do not collect an advertisi
 
 When Whittle crashes or hits an internal error, Crashlytics files a report so we can fix it. A report contains the stack trace, the app and OS version, device state at the time of the crash, a randomly generated Crashlytics installation ID, and Whittle's own recent warning and error log lines as breadcrumbs.
 
-Those breadcrumbs are diagnostic messages written by Whittle, not your content. They can, however, mention the internal identifier or storage path of an app you installed, or repeat an error message produced by that app's own JavaScript. We never upload the code of the apps you build, the data they store, or the prompts you write.
+Those breadcrumbs are diagnostic messages written by Whittle, not your content. They can, however, mention the internal identifier or storage path of an app you installed, or repeat an error message produced by that app's own JavaScript. Crash reports never include the code of the apps you build, the data they store, or the prompts you write.
 
 ### Push notifications (Firebase Cloud Messaging)
 
@@ -77,7 +77,7 @@ There is currently no in-app switch to disable analytics or crash reporting. Uni
 - No name, email address, phone number, or account of any kind — there is no sign-up.
 - No precise location, contacts, photos, calendar, or microphone data.
 - No camera images, microphone audio or location from the apps you add — those go only to the app you allowed (see [Camera, microphone and location](#camera-microphone-location)).
-- No contents of the apps you build, the prompts you write, or the data your apps store.
+- No contents of the apps you build, the prompts you write, or the data your apps store. An app you share with a link reaches us encrypted, so we can't read it (see [Shared links](#shared-links)).
 - No advertising ID, no cross-app or cross-site tracking, no ad networks.
 - We do not sell or share personal information, and we do not use your data to train AI models.
 
@@ -95,6 +95,19 @@ Whittle can hand an app-building prompt to a third-party AI chat assistant you a
 
 When you open Explore, Whittle downloads its list of ready-made apps from our website, **zerobeat.space**, at most about once a day. If you preview or add one of those apps, Whittle downloads it from there too. These downloads carry no identifier and nothing about you or your apps. As with any website, our hosting provider, Cloudflare, receives your IP address to deliver the files.
 
+### Shared links {#shared-links}
+
+When you share an app, you choose between creating a link and sending a file. If you send a file, nothing is uploaded to us.
+
+If you choose **Create link**, Whittle encrypts a copy of the app on your device and uploads it to our storage on **zerobeat.space**, run by Cloudflare:
+
+- **What is in it:** the app's code, name and icon. The data you saved in the app is not included, but anything written into the app's own code is.
+- **Who can open it:** anyone who has the link. The key that decrypts the app is part of the link and is never sent to our server, so we can't read the file.
+- **How long:** the copy is deleted automatically after 7 days. To have it deleted sooner, [contact us](#contact) with the part of the link before the **#**.
+- **What else we receive:** nothing that identifies you. Cloudflare receives your IP address to carry the upload, and the IP address of anyone who opens the link. It may also be used briefly to limit too many uploads in a row.
+
+If someone reports a shared app to us, their email contains the whole link, so we can then open that app to check it.
+
 ### Apps you install
 
 An app you build or import runs in a sandboxed web view and can make its own network requests if its code does so. Whittle does not monitor, proxy, or log that traffic — but it also cannot vouch for it. Review code from an AI or a third party before installing it. If you let an app use your camera, microphone or location, the same goes for what it does with them — see [Camera, microphone and location](#camera-microphone-location).
@@ -107,6 +120,7 @@ An app you build or import runs in a sandboxed web view and can make its own net
 | Firebase Crashlytics | On a crash or internal error | Stack trace, device state, app log breadcrumbs, installation ID |
 | Firebase Cloud Messaging | If you allow notifications | A device registration token |
 | zerobeat.space (hosted by Cloudflare) | When you open Explore, or preview or add a downloaded app | Your IP address and which file is requested |
+| Shared links on zerobeat.space (hosted by Cloudflare) | Only if you create a link to share an app, or open one | The encrypted app, and the IP address of whoever creates or opens the link |
 | Google Forms | Only if you send feedback | Whatever you write in the form |
 | External AI assistants | Only if you use the AI workflow | Whatever you yourself share with them |
 | Google Play / Apple App Store | Installing and updating the app | Governed by Google's and Apple's own policies |
@@ -117,9 +131,10 @@ Analytics and crash data are processed by **Google LLC** as our service provider
 
 - Analytics data is retained for the period set on our Firebase project, following Google's default retention for app-instance data.
 - Crash reports are retained by Crashlytics for approximately 90 days.
+- Apps shared with a link are stored by Cloudflare, possibly on servers outside your country, and deleted after 7 days.
 - Aggregated, non-identifying statistics may be kept longer.
 
-If you are in the EEA or the UK, our legal basis for collecting anonymous usage and crash data is our **legitimate interest** in keeping Whittle stable and improving it (Art. 6(1)(f) GDPR).
+If you are in the EEA or the UK, our legal basis for collecting anonymous usage and crash data is our **legitimate interest** in keeping Whittle stable and improving it (Art. 6(1)(f) GDPR). When you create a link, we store the encrypted app in order to provide the sharing you asked for (Art. 6(1)(b) GDPR).
 
 ## Your rights
 

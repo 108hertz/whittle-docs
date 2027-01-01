@@ -1,10 +1,10 @@
 # Politique de confidentialité
 
-**Date d'entrée en vigueur :** 30 décembre 2026
+**Date d'entrée en vigueur :** 1er janvier 2027
 
 *Cette traduction est fournie à titre indicatif. En cas de divergence avec la [version anglaise](privacy.html), la version anglaise prévaut.*
 
-Whittle (« l'application », « nous ») repose sur un principe simple : **votre travail reste sur votre appareil.** Il n'y a ni compte, ni synchronisation dans le cloud, ni serveur nous appartenant qui verrait un jour les apps que vous créez.
+Whittle (« l'application », « nous ») repose sur un principe simple : **votre travail reste sur votre appareil, sauf si vous le partagez.** Il n'y a ni compte, ni synchronisation dans le cloud, ni serveur nous appartenant qui puisse lire les apps que vous créez.
 
 Pour assurer le bon fonctionnement de l'application, nous collectons toutefois une petite quantité de **données d'utilisation et de plantage anonymes**. La présente politique explique précisément de quoi il s'agit, ce que ces données ne sont pas, et qui les reçoit.
 
@@ -12,14 +12,14 @@ Pour assurer le bon fonctionnement de l'application, nous collectons toutefois u
 
 | | |
 |---|---|
-| **Vos apps, leur code et leurs données** | Restent sur votre appareil. Nous ne les recevons jamais. |
+| **Vos apps, leur code et leurs données** | Restent sur votre appareil. Si vous partagez une app avec un lien, nous conservons pendant 7 jours une copie chiffrée que nous ne pouvons pas lire. |
 | **Données d'utilisation et de plantage anonymes** | Collectées via Google Firebase, afin que nous puissions voir quels écrans sont utilisés et corriger les plantages. |
 | **Comptes, noms, adresse e-mail, contacts, localisation, publicité** | Non collectés. Aucune publicité, aucune vente de données, aucun profilage des utilisateurs. |
 | **Caméra, micro, localisation** | Uniquement pour les apps que vous ajoutez, et seulement après que vous l'avez autorisé pour cette app. Whittle n'en envoie jamais rien, ni à nous ni ailleurs. |
 
 ## Ce qui reste sur votre appareil
 
-Tout ce que vous créez dans Whittle — les apps que vous créez ou importez, leur code (HTML, CSS, JavaScript), toutes les données enregistrées par ces apps, votre bibliothèque et vos réglages — est stocké **localement, dans l'espace de stockage privé de l'application**. Nous n'y avons jamais accès et rien n'est jamais téléversé.
+Tout ce que vous créez dans Whittle — les apps que vous créez ou importez, leur code (HTML, CSS, JavaScript), toutes les données enregistrées par ces apps, votre bibliothèque et vos réglages — est stocké **localement, dans l'espace de stockage privé de l'application**. Nous n'y avons jamais accès. Seule une app que vous choisissez de partager avec un lien est téléversée, sous forme chiffrée (voir [Liens partagés](#shared-links)).
 
 Votre travail n'existant que sur votre appareil :
 
@@ -62,7 +62,7 @@ Nous ne définissons **aucune** propriété utilisateur personnalisée et ne col
 
 Lorsque Whittle plante ou rencontre une erreur interne, Crashlytics génère un rapport afin que nous puissions corriger le problème. Un rapport contient la trace d'appels (stack trace), la version de l'application et du système d'exploitation, l'état de l'appareil au moment du plantage, un identifiant d'installation Crashlytics généré aléatoirement, ainsi que les dernières lignes d'avertissement et d'erreur du journal propre à Whittle, sous forme de fil d'Ariane (breadcrumbs).
 
-Ces breadcrumbs sont des messages de diagnostic rédigés par Whittle, et non votre contenu. Ils peuvent cependant mentionner l'identifiant interne ou le chemin de stockage d'une app que vous avez installée, ou reprendre un message d'erreur produit par le JavaScript propre à cette app. Nous ne téléversons jamais le code des apps que vous créez, les données qu'elles stockent ni les prompts que vous rédigez.
+Ces breadcrumbs sont des messages de diagnostic rédigés par Whittle, et non votre contenu. Ils peuvent cependant mentionner l'identifiant interne ou le chemin de stockage d'une app que vous avez installée, ou reprendre un message d'erreur produit par le JavaScript propre à cette app. Les rapports de plantage ne contiennent jamais le code des apps que vous créez, les données qu'elles stockent ni les prompts que vous rédigez.
 
 ### Notifications push (Firebase Cloud Messaging)
 
@@ -79,7 +79,7 @@ Il n'existe actuellement aucun réglage dans l'application permettant de désact
 - Aucun nom, adresse e-mail, numéro de téléphone ni compte d'aucune sorte — il n'y a pas d'inscription.
 - Aucune donnée de localisation précise, de contacts, de photos, de calendrier ou de microphone.
 - Aucune image de la caméra, aucun son du micro ni aucune localisation provenant des apps que vous ajoutez : ils ne vont qu'à l'app que vous avez autorisée (voir [Caméra, micro et localisation](#camera-microphone-location)).
-- Aucun contenu des apps que vous créez, des prompts que vous rédigez ou des données stockées par vos apps.
+- Aucun contenu des apps que vous créez, des prompts que vous rédigez ou des données stockées par vos apps. Une app que vous partagez avec un lien nous parvient chiffrée : nous ne pouvons pas la lire (voir [Liens partagés](#shared-links)).
 - Aucun identifiant publicitaire, aucun suivi entre apps ou entre sites, aucun réseau publicitaire.
 - Nous ne vendons ni ne partageons d'informations personnelles, et nous n'utilisons pas vos données pour entraîner des modèles d'IA.
 
@@ -97,6 +97,19 @@ Whittle peut transmettre un prompt de création d'app à un assistant conversati
 
 Lorsque vous ouvrez Explorer, Whittle télécharge la liste des apps prêtes à l'emploi depuis notre site web, **zerobeat.space**, au plus une fois par jour environ. Si vous affichez l'aperçu de l'une de ces apps ou l'ajoutez, Whittle la télécharge également depuis ce site. Ces téléchargements ne contiennent aucun identifiant ni aucune information sur vous ou vos apps. Comme pour tout site web, notre hébergeur, Cloudflare, reçoit votre adresse IP afin de transmettre les fichiers.
 
+### Liens partagés {#shared-links}
+
+Lorsque vous partagez une app, vous choisissez entre créer un lien et envoyer un fichier. Si vous envoyez un fichier, rien n'est téléversé chez nous.
+
+Si vous choisissez de **créer un lien**, Whittle chiffre une copie de l'app sur votre appareil et la téléverse dans notre stockage sur **zerobeat.space**, géré par Cloudflare :
+
+- **Ce qu'elle contient :** le code, le nom et l'icône de l'app. Les données que vous avez enregistrées dans l'app ne sont pas incluses, mais tout ce qui est écrit dans le code même de l'app l'est.
+- **Qui peut l'ouvrir :** toute personne qui a le lien. La clé qui déchiffre l'app fait partie du lien et n'est jamais envoyée à notre serveur ; nous ne pouvons donc pas lire le fichier.
+- **Combien de temps :** la copie est supprimée automatiquement au bout de 7 jours. Pour la faire supprimer plus tôt, [contactez-nous](#contact) en indiquant la partie du lien située avant le **#**.
+- **Ce que nous recevons d'autre :** rien qui vous identifie. Cloudflare reçoit votre adresse IP pour transmettre le fichier, ainsi que celle de toute personne qui ouvre le lien. Elle peut aussi servir brièvement à limiter un trop grand nombre d'envois successifs.
+
+Si quelqu'un nous signale une app partagée, son e-mail contient le lien complet ; nous pouvons alors ouvrir cette app pour la vérifier.
+
 ### Les apps que vous installez
 
 Une app que vous créez ou importez s'exécute dans une vue web isolée (sandbox) et peut effectuer ses propres requêtes réseau si son code le prévoit. Whittle ne surveille, ne relaie ni n'enregistre ce trafic — mais ne peut pas non plus s'en porter garant. Examinez le code provenant d'une IA ou d'un tiers avant de l'installer. Si vous autorisez une app à utiliser votre caméra, votre micro ou votre localisation, il en va de même pour ce qu'elle en fait — voir [Caméra, micro et localisation](#camera-microphone-location).
@@ -109,6 +122,7 @@ Une app que vous créez ou importez s'exécute dans une vue web isolée (sandbox
 | Firebase Crashlytics | Lors d'un plantage ou d'une erreur interne | Trace d'appels, état de l'appareil, breadcrumbs du journal de l'application, identifiant d'installation |
 | Firebase Cloud Messaging | Si vous autorisez les notifications | Un jeton d'enregistrement de l'appareil |
 | zerobeat.space (hébergé par Cloudflare) | Lorsque vous ouvrez Explorer, ou affichez ou ajoutez une app téléchargée | Votre adresse IP et le fichier demandé |
+| Liens partagés sur zerobeat.space (hébergé par Cloudflare) | Uniquement si vous créez un lien pour partager une app, ou en ouvrez un | L'app chiffrée et l'adresse IP de la personne qui crée ou ouvre le lien |
 | Google Forms | Uniquement si vous envoyez un commentaire | Tout ce que vous écrivez dans le formulaire |
 | Assistants IA externes | Uniquement si vous utilisez le processus avec l'IA | Tout ce que vous partagez vous-même avec eux |
 | Google Play / Apple App Store | Installation et mise à jour de l'application | Régi par les politiques propres à Google et à Apple |
@@ -119,9 +133,10 @@ Les données d'utilisation et de plantage sont traitées par **Google LLC** en t
 
 - Les données d'utilisation sont conservées pendant la durée définie dans notre projet Firebase, conformément à la durée de conservation par défaut de Google pour les données d'instance d'application.
 - Les rapports de plantage sont conservés par Crashlytics pendant environ 90 jours.
+- Les apps partagées avec un lien sont stockées par Cloudflare, éventuellement sur des serveurs situés en dehors de votre pays, et supprimées au bout de 7 jours.
 - Des statistiques agrégées et non identifiantes peuvent être conservées plus longtemps.
 
-Si vous résidez dans l'EEE ou au Royaume-Uni, la base légale de la collecte des données d'utilisation et de plantage anonymes est notre **intérêt légitime** à assurer la stabilité de Whittle et à l'améliorer (art. 6(1)(f) RGPD).
+Si vous résidez dans l'EEE ou au Royaume-Uni, la base légale de la collecte des données d'utilisation et de plantage anonymes est notre **intérêt légitime** à assurer la stabilité de Whittle et à l'améliorer (art. 6(1)(f) RGPD). Lorsque vous créez un lien, nous stockons l'app chiffrée afin de fournir le partage que vous avez demandé (art. 6(1)(b) RGPD).
 
 ## Vos droits {#your-rights}
 

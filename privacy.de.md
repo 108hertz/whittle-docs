@@ -1,10 +1,10 @@
 # Datenschutzerklärung
 
-**Gültig ab:** 30. Dezember 2026
+**Gültig ab:** 1. Januar 2027
 
 *Diese Übersetzung wird ausschließlich zur Erleichterung bereitgestellt. Bei Abweichungen von der [englischen Fassung](privacy.html) ist die englische Fassung maßgeblich.*
 
-Whittle („die App“, „wir“) beruht auf einem einfachen Grundsatz: **Ihre Arbeit bleibt auf Ihrem Gerät.** Es gibt keine Konten, keine Cloud-Synchronisierung und keine eigenen Server, die jemals die von Ihnen erstellten Apps zu sehen bekommen.
+Whittle („die App“, „wir“) beruht auf einem einfachen Grundsatz: **Ihre Arbeit bleibt auf Ihrem Gerät, sofern Sie sie nicht teilen.** Es gibt keine Konten, keine Cloud-Synchronisierung und keine eigenen Server, die die von Ihnen erstellten Apps lesen können.
 
 Damit die App funktioniert, erheben wir eine geringe Menge **anonymer Nutzungs- und Absturzdaten**. Diese Erklärung legt genau dar, worum es sich dabei handelt, worum nicht und wer diese Daten erhält.
 
@@ -12,14 +12,14 @@ Damit die App funktioniert, erheben wir eine geringe Menge **anonymer Nutzungs- 
 
 | | |
 |---|---|
-| **Ihre Apps, deren Code und deren Daten** | Bleiben auf Ihrem Gerät. Wir erhalten sie nie. |
+| **Ihre Apps, deren Code und deren Daten** | Bleiben auf Ihrem Gerät. Wenn Sie eine App per Link teilen, bewahren wir 7 Tage lang eine verschlüsselte Kopie auf, die wir nicht lesen können. |
 | **Anonyme Nutzungs- und Absturzdaten** | Werden über Google Firebase erhoben, damit wir sehen können, welche Bildschirme genutzt werden, und Abstürze beheben können. |
 | **Konten, Namen, E-Mail-Adressen, Kontakte, Standort, Werbung** | Werden nicht erhoben. Keine Werbung, kein Verkauf von Daten, keine Profilbildung. |
 | **Kamera, Mikrofon, Standort** | Nur für Apps, die Sie hinzufügen, und erst nachdem Sie es für diese App erlaubt haben. Whittle sendet nichts davon an uns oder anderswohin. |
 
 ## Was auf Ihrem Gerät bleibt
 
-Alles, was Sie in Whittle erstellen – die Apps, die Sie erstellen oder importieren, deren Code (HTML, CSS, JavaScript), alle Daten, die diese Apps speichern, Ihre Bibliothek und Ihre Einstellungen –, wird **lokal im privaten Speicher der App** abgelegt. Wir sehen diese Inhalte nie, und sie werden nie hochgeladen.
+Alles, was Sie in Whittle erstellen – die Apps, die Sie erstellen oder importieren, deren Code (HTML, CSS, JavaScript), alle Daten, die diese Apps speichern, Ihre Bibliothek und Ihre Einstellungen –, wird **lokal im privaten Speicher der App** abgelegt. Wir sehen diese Inhalte nie. Nur eine App, die Sie per Link teilen möchten, wird hochgeladen, und zwar verschlüsselt (siehe [Geteilte Links](#shared-links)).
 
 Da Ihre Arbeit ausschließlich auf Ihrem Gerät gespeichert ist, gilt:
 
@@ -62,7 +62,7 @@ Wir setzen **keine** benutzerdefinierten Nutzereigenschaften und erheben keine W
 
 Wenn Whittle abstürzt oder auf einen internen Fehler stößt, erstellt Crashlytics einen Bericht, damit wir das Problem beheben können. Ein solcher Bericht enthält den Stacktrace, die App- und Betriebssystemversion, den Gerätezustand zum Zeitpunkt des Absturzes, eine zufällig generierte Crashlytics-Installations-ID sowie die letzten von Whittle selbst geschriebenen Warn- und Fehlerprotokollzeilen als sogenannte Breadcrumbs.
 
-Diese Breadcrumbs sind von Whittle verfasste Diagnosemeldungen, nicht Ihre Inhalte. Sie können jedoch die interne Kennung oder den Speicherpfad einer von Ihnen installierten App nennen oder eine Fehlermeldung wiedergeben, die vom JavaScript dieser App selbst erzeugt wurde. Wir laden niemals den Code der von Ihnen erstellten Apps, die von ihnen gespeicherten Daten oder die von Ihnen verfassten Prompts hoch.
+Diese Breadcrumbs sind von Whittle verfasste Diagnosemeldungen, nicht Ihre Inhalte. Sie können jedoch die interne Kennung oder den Speicherpfad einer von Ihnen installierten App nennen oder eine Fehlermeldung wiedergeben, die vom JavaScript dieser App selbst erzeugt wurde. Absturzberichte enthalten niemals den Code der von Ihnen erstellten Apps, die von ihnen gespeicherten Daten oder die von Ihnen verfassten Prompts.
 
 ### Push-Benachrichtigungen (Firebase Cloud Messaging)
 
@@ -79,7 +79,7 @@ Derzeit gibt es in der App keinen Schalter, um die Analyse oder die Absturzberic
 - Keinen Namen, keine E-Mail-Adresse, keine Telefonnummer und keinerlei Konto – es gibt keine Registrierung.
 - Keine genauen Standortdaten, Kontakte, Fotos, Kalender- oder Mikrofondaten.
 - Keine Kamerabilder, Mikrofonaufnahmen oder Standortdaten aus den Apps, die Sie hinzufügen – diese gehen nur an die App, der Sie es erlaubt haben (siehe [Kamera, Mikrofon und Standort](#camera-microphone-location)).
-- Keine Inhalte der von Ihnen erstellten Apps, der von Ihnen verfassten Prompts oder der von Ihren Apps gespeicherten Daten.
+- Keine Inhalte der von Ihnen erstellten Apps, der von Ihnen verfassten Prompts oder der von Ihren Apps gespeicherten Daten. Eine App, die Sie per Link teilen, erreicht uns verschlüsselt, sodass wir sie nicht lesen können (siehe [Geteilte Links](#shared-links)).
 - Keine Werbe-ID, kein App- oder websiteübergreifendes Tracking, keine Werbenetzwerke.
 - Wir verkaufen oder teilen keine personenbezogenen Daten und verwenden Ihre Daten nicht zum Training von KI-Modellen.
 
@@ -97,6 +97,19 @@ Whittle kann einen Prompt zur App-Erstellung an einen KI-Chat-Assistenten eines 
 
 Wenn Sie „Entdecken“ öffnen, lädt Whittle die Liste der fertigen Apps von unserer Website **zerobeat.space** herunter, höchstens etwa einmal am Tag. Wenn Sie eine dieser Apps in der Vorschau ansehen oder hinzufügen, lädt Whittle sie ebenfalls von dort. Diese Downloads enthalten keine Kennung und nichts über Sie oder Ihre Apps. Wie bei jeder Website erhält unser Hosting-Anbieter Cloudflare Ihre IP-Adresse, um die Dateien auszuliefern.
 
+### Geteilte Links {#shared-links}
+
+Wenn Sie eine App teilen, entscheiden Sie, ob Sie einen Link erstellen oder eine Datei senden. Wenn Sie eine Datei senden, wird nichts zu uns hochgeladen.
+
+Wenn Sie **einen Link erstellen**, verschlüsselt Whittle auf Ihrem Gerät eine Kopie der App und lädt sie in unseren Speicher auf **zerobeat.space** hoch, der von Cloudflare betrieben wird:
+
+- **Was sie enthält:** Code, Name und Symbol der App. Die Daten, die Sie in der App gespeichert haben, sind nicht enthalten, wohl aber alles, was im Code der App selbst steht.
+- **Wer sie öffnen kann:** alle, die den Link haben. Der Schlüssel zum Entschlüsseln der App ist Teil des Links und wird nie an unseren Server gesendet. Deshalb können wir die Datei nicht lesen.
+- **Wie lange:** Die Kopie wird nach 7 Tagen automatisch gelöscht. Wenn sie früher gelöscht werden soll, [schreiben Sie uns](#contact) und nennen Sie den Teil des Links vor dem **#**.
+- **Was wir sonst noch erhalten:** nichts, was Sie identifiziert. Cloudflare erhält Ihre IP-Adresse, um die Datei zu übertragen, und die IP-Adresse aller, die den Link öffnen. Sie kann außerdem kurzzeitig dazu dienen, zu viele Uploads hintereinander zu begrenzen.
+
+Wenn uns jemand eine geteilte App meldet, enthält die E-Mail den vollständigen Link. Wir können die App dann öffnen, um sie zu prüfen.
+
 ### Von Ihnen installierte Apps
 
 Eine App, die Sie erstellen oder importieren, läuft in einer abgeschotteten Web-Ansicht (Sandbox) und kann eigene Netzwerkanfragen stellen, wenn ihr Code dies vorsieht. Whittle überwacht, vermittelt oder protokolliert diesen Datenverkehr nicht – kann aber auch nicht für ihn einstehen. Prüfen Sie Code von einer KI oder einem Dritten, bevor Sie ihn installieren. Wenn Sie einer App die Nutzung Ihrer Kamera, Ihres Mikrofons oder Ihres Standorts erlauben, gilt dasselbe für das, was sie damit macht – siehe [Kamera, Mikrofon und Standort](#camera-microphone-location).
@@ -109,6 +122,7 @@ Eine App, die Sie erstellen oder importieren, läuft in einer abgeschotteten Web
 | Firebase Crashlytics | Bei einem Absturz oder internen Fehler | Stacktrace, Gerätezustand, Breadcrumbs aus dem App-Protokoll, Installations-ID |
 | Firebase Cloud Messaging | Wenn Sie Benachrichtigungen zulassen | Ein Registrierungstoken des Geräts |
 | zerobeat.space (gehostet von Cloudflare) | Wenn Sie „Entdecken“ öffnen oder eine heruntergeladene App ansehen oder hinzufügen | Ihre IP-Adresse und welche Datei angefordert wird |
+| Geteilte Links auf zerobeat.space (gehostet von Cloudflare) | Nur wenn Sie einen Link zum Teilen einer App erstellen oder einen solchen öffnen | Die verschlüsselte App und die IP-Adresse der Person, die den Link erstellt oder öffnet |
 | Google Forms | Nur wenn Sie Feedback senden | Alles, was Sie in das Formular schreiben |
 | Externe KI-Assistenten | Nur wenn Sie den KI-Ablauf nutzen | Alles, was Sie selbst mit ihnen teilen |
 | Google Play / Apple App Store | Installation und Aktualisierung der App | Unterliegt den eigenen Richtlinien von Google bzw. Apple |
@@ -119,9 +133,10 @@ Analyse- und Absturzdaten werden von **Google LLC** als unserem Dienstleister au
 
 - Analysedaten werden für den in unserem Firebase-Projekt festgelegten Zeitraum gespeichert, entsprechend der Standardaufbewahrungsdauer von Google für App-Instanz-Daten.
 - Absturzberichte werden von Crashlytics etwa 90 Tage lang gespeichert.
+- Per Link geteilte Apps werden von Cloudflare gespeichert, möglicherweise auf Servern außerhalb Ihres Landes, und nach 7 Tagen gelöscht.
 - Aggregierte, nicht identifizierende Statistiken können länger aufbewahrt werden.
 
-Wenn Sie sich im EWR oder im Vereinigten Königreich befinden, ist die Rechtsgrundlage für die Erhebung anonymer Nutzungs- und Absturzdaten unser **berechtigtes Interesse** daran, Whittle stabil zu halten und zu verbessern (Art. 6 Abs. 1 lit. f DSGVO).
+Wenn Sie sich im EWR oder im Vereinigten Königreich befinden, ist die Rechtsgrundlage für die Erhebung anonymer Nutzungs- und Absturzdaten unser **berechtigtes Interesse** daran, Whittle stabil zu halten und zu verbessern (Art. 6 Abs. 1 lit. f DSGVO). Wenn Sie einen Link erstellen, speichern wir die verschlüsselte App, um das von Ihnen gewünschte Teilen zu ermöglichen (Art. 6 Abs. 1 lit. b DSGVO).
 
 ## Ihre Rechte {#your-rights}
 

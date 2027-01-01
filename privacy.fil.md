@@ -1,10 +1,10 @@
 # Patakaran sa Privacy
 
-**Petsa ng bisa:** Disyembre 30, 2026
+**Petsa ng bisa:** Enero 1, 2027
 
 *Ito ay salin na ibinigay para sa inyong kaginhawahan. Kung may pagkakaiba ito sa [bersyong Ingles](privacy.html), ang bersyong Ingles ang mananaig.*
 
-Ang Whittle ("ang app", "kami") ay binuo sa isang simpleng prinsipyo: **nananatili sa inyong device ang inyong gawa.** Walang mga account, walang cloud sync, at walang server namin na nakakakita kailanman sa mga app na inyong binubuo.
+Ang Whittle ("ang app", "kami") ay binuo sa isang simpleng prinsipyo: **nananatili sa inyong device ang inyong gawa maliban kung ibahagi ninyo ito.** Walang mga account, walang cloud sync, at walang server namin na nakakabasa sa mga app na inyong binubuo.
 
 Upang patuloy na gumana ang app, nangongolekta kami ng kaunting **anonimong datos tungkol sa paggamit at sa mga crash**. Ipinapaliwanag ng patakarang ito kung ano mismo ang datos na iyon, kung ano ang hindi ito, at kung sino ang tumatanggap nito.
 
@@ -12,14 +12,14 @@ Upang patuloy na gumana ang app, nangongolekta kami ng kaunting **anonimong dato
 
 | | |
 |---|---|
-| **Ang inyong mga app, ang code nila at ang datos nila** | Nananatili sa inyong device. Hindi namin kailanman natatanggap ang mga ito. |
+| **Ang inyong mga app, ang code nila at ang datos nila** | Nananatili sa inyong device. Kung magbahagi kayo ng app gamit ang link, nagtatago kami sa loob ng 7 araw ng naka-encrypt na kopya na hindi namin nababasa. |
 | **Anonimong datos ng paggamit at ng mga crash** | Kinokolekta sa pamamagitan ng Google Firebase, upang makita namin kung aling mga screen ang ginagamit at maayos ang mga crash. |
 | **Mga account, pangalan, email, contact, lokasyon, ad** | Hindi kinokolekta. Walang advertising, walang pagbebenta ng datos, walang pag-profile ng user. |
 | **Camera, mikropono, lokasyon** | Para lamang sa mga app na idinaragdag ninyo, at pagkatapos lamang ninyong payagan ito para sa app na iyon. Hindi kailanman ipinapadala ng Whittle ang alinman dito sa amin o saanman. |
 
 ## Ano ang nananatili sa inyong device
 
-Lahat ng nilikha ninyo sa Whittle — ang mga app na inyong binuo o in-import, ang code ng mga ito (HTML, CSS, JavaScript), anumang datos na sine-save ng mga app na iyon, ang inyong library, at ang inyong mga setting — ay naka-imbak **nang lokal, sa pribadong storage ng app**. Hindi namin ito kailanman nakikita, at hindi ito kailanman ina-upload.
+Lahat ng nilikha ninyo sa Whittle — ang mga app na inyong binuo o in-import, ang code ng mga ito (HTML, CSS, JavaScript), anumang datos na sine-save ng mga app na iyon, ang inyong library, at ang inyong mga setting — ay naka-imbak **nang lokal, sa pribadong storage ng app**. Hindi namin ito kailanman nakikita. Ang app lamang na pinili ninyong ibahagi gamit ang link ang ina-upload, at naka-encrypt ito (tingnan ang [Mga ibinahaging link](#shared-links)).
 
 Dahil ang inyong gawa ay nasa inyong device lamang:
 
@@ -62,7 +62,7 @@ Ang itinatala:
 
 Kapag nag-crash ang Whittle o nagkaroon ng internal na error, gumagawa ang Crashlytics ng ulat upang maayos namin ito. Naglalaman ang ulat ng stack trace, bersyon ng app at ng OS, estado ng device sa oras ng crash, isang random na nabuong Crashlytics installation ID, at ang mga pinakabagong linya ng babala at error sa sariling log ng Whittle bilang mga breadcrumb.
 
-Ang mga breadcrumb na iyon ay mga diagnostic na mensaheng isinulat ng Whittle, hindi ang inyong nilalaman. Gayunpaman, maaaring mabanggit sa mga ito ang internal na identifier o storage path ng isang app na inyong in-install, o maulit ang isang mensahe ng error na nilikha ng sariling JavaScript ng app na iyon. Hindi namin kailanman ina-upload ang code ng mga app na inyong binubuo, ang datos na iniimbak ng mga ito, o ang mga prompt na inyong isinusulat.
+Ang mga breadcrumb na iyon ay mga diagnostic na mensaheng isinulat ng Whittle, hindi ang inyong nilalaman. Gayunpaman, maaaring mabanggit sa mga ito ang internal na identifier o storage path ng isang app na inyong in-install, o maulit ang isang mensahe ng error na nilikha ng sariling JavaScript ng app na iyon. Hindi kailanman kasama sa mga ulat ng crash ang code ng mga app na inyong binubuo, ang datos na iniimbak ng mga ito, o ang mga prompt na inyong isinusulat.
 
 ### Mga push notification (Firebase Cloud Messaging)
 
@@ -79,7 +79,7 @@ Sa kasalukuyan, walang switch sa loob ng app para i-disable ang analytics o ang 
 - Walang pangalan, email address, numero ng telepono, o anumang uri ng account — walang pag-sign up.
 - Walang eksaktong lokasyon, mga contact, mga larawan, kalendaryo, o datos ng mikropono.
 - Walang larawan mula sa camera, audio mula sa mikropono o lokasyon mula sa mga app na idinaragdag ninyo — napupunta lamang ang mga ito sa app na pinayagan ninyo (tingnan ang [Camera, mikropono at lokasyon](#camera-microphone-location)).
-- Walang nilalaman ng mga app na inyong binubuo, ng mga prompt na inyong isinusulat, o ng datos na iniimbak ng inyong mga app.
+- Walang nilalaman ng mga app na inyong binubuo, ng mga prompt na inyong isinusulat, o ng datos na iniimbak ng inyong mga app. Naka-encrypt na dumarating sa amin ang app na ibinabahagi ninyo gamit ang link, kaya hindi namin ito nababasa (tingnan ang [Mga ibinahaging link](#shared-links)).
 - Walang advertising ID, walang pagsubaybay sa iba't ibang app o site, walang ad network.
 - Hindi kami nagbebenta o nagbabahagi ng personal na impormasyon, at hindi namin ginagamit ang inyong datos upang sanayin ang mga AI model.
 
@@ -97,6 +97,19 @@ Ang "Magpadala ng feedback" ay nagbubukas ng isang Google Form sa inyong browser
 
 Kapag binuksan ninyo ang Tuklasin, dina-download ng Whittle ang listahan ng mga handang gamiting app mula sa aming website, ang **zerobeat.space**, nang humigit-kumulang isang beses sa isang araw at hindi na hihigit pa. Kung i-preview o idagdag ninyo ang isa sa mga app na iyon, doon din ito dina-download ng Whittle. Walang identifier ang mga download na ito at walang anumang tungkol sa inyo o sa inyong mga app. Gaya ng sa anumang website, natatanggap ng aming hosting provider na Cloudflare ang inyong IP address para maihatid ang mga file.
 
+### Mga ibinahaging link {#shared-links}
+
+Kapag nagbahagi kayo ng app, pipili kayo kung gagawa ng link o magpapadala ng file. Kung file ang ipapadala ninyo, walang ina-upload sa amin.
+
+Kung pipiliin ninyong **gumawa ng link**, ine-encrypt ng Whittle ang isang kopya ng app sa inyong device at ina-upload ito sa aming storage sa **zerobeat.space**, na pinapatakbo ng Cloudflare:
+
+- **Ano ang laman nito:** ang code, pangalan at icon ng app. Hindi kasama ang datos na na-save ninyo sa app, pero kasama ang anumang nakasulat sa mismong code ng app.
+- **Sino ang makakapagbukas nito:** sinumang may link. Bahagi ng link ang key na nagde-decrypt sa app at hindi ito kailanman ipinapadala sa aming server, kaya hindi namin nababasa ang file.
+- **Gaano katagal:** awtomatikong binubura ang kopya pagkalipas ng 7 araw. Kung gusto ninyong mabura ito nang mas maaga, [makipag-ugnayan sa amin](#contact) at ibigay ang bahagi ng link bago ang **#**.
+- **Ano pa ang natatanggap namin:** walang anumang tumutukoy sa inyo. Natatanggap ng Cloudflare ang inyong IP address para maihatid ang file, at ang IP address ng sinumang magbubukas ng link. Maaari din itong gamitin sandali para limitahan ang sobrang daming sunod-sunod na pag-upload.
+
+Kung may mag-ulat sa amin ng ibinahaging app, nasa email nila ang buong link, kaya mabubuksan namin ang app na iyon para suriin.
+
 ### Mga app na inyong ini-install
 
 Ang isang app na inyong binuo o in-import ay tumatakbo sa isang sandboxed na web view at maaaring gumawa ng sarili nitong mga network request kung gagawin iyon ng code nito. Hindi sinusubaybayan, pinapadaan sa proxy, o itinatala ng Whittle ang trapikong iyon — ngunit hindi rin nito ito magagarantiyahan. Suriin ang code mula sa isang AI o third party bago ito i-install. Kung papayagan ninyo ang isang app na gamitin ang inyong camera, mikropono o lokasyon, ganoon din ang naaangkop sa ginagawa nito sa mga ito — tingnan ang [Camera, mikropono at lokasyon](#camera-microphone-location).
@@ -109,6 +122,7 @@ Ang isang app na inyong binuo o in-import ay tumatakbo sa isang sandboxed na web
 | Firebase Crashlytics | Sa isang crash o internal na error | Stack trace, estado ng device, mga breadcrumb mula sa log ng app, installation ID |
 | Firebase Cloud Messaging | Kung papayagan ninyo ang mga notification | Isang registration token ng device |
 | zerobeat.space (naka-host sa Cloudflare) | Kapag binuksan ninyo ang Tuklasin, o nag-preview o nagdagdag ng na-download na app | Ang inyong IP address at kung aling file ang hinihingi |
+| Mga ibinahaging link sa zerobeat.space (naka-host sa Cloudflare) | Kung gagawa lamang kayo ng link para magbahagi ng app, o magbubukas ng ganoong link | Ang naka-encrypt na app, at ang IP address ng gumagawa o nagbubukas ng link |
 | Google Forms | Kung magpapadala lamang kayo ng feedback | Anuman ang inyong isulat sa form |
 | Mga panlabas na AI assistant | Kung gagamitin lamang ninyo ang AI workflow | Anuman ang kayo mismo ang magbahagi sa kanila |
 | Google Play / Apple App Store | Pag-install at pag-update ng app | Saklaw ng sariling mga patakaran ng Google at ng Apple |
@@ -119,9 +133,10 @@ Ang datos ng analytics at ng mga crash ay pinoproseso ng **Google LLC** bilang a
 
 - Ang datos ng analytics ay pinananatili sa loob ng panahong itinakda sa aming Firebase project, alinsunod sa default na retention ng Google para sa datos ng app instance.
 - Ang mga ulat ng crash ay pinananatili ng Crashlytics nang humigit-kumulang 90 araw.
+- Ang mga app na ibinahagi gamit ang link ay iniimbak ng Cloudflare, posibleng sa mga server sa labas ng inyong bansa, at binubura pagkalipas ng 7 araw.
 - Ang pinagsama-sama at hindi nagpapakilalang mga estadistika ay maaaring itago nang mas matagal.
 
-Kung kayo ay nasa EEA o sa UK, ang aming legal na batayan para sa pagkolekta ng anonimong datos ng paggamit at ng mga crash ay ang aming **lehitimong interes** na panatilihing matatag at pagbutihin ang Whittle (Art. 6(1)(f) GDPR).
+Kung kayo ay nasa EEA o sa UK, ang aming legal na batayan para sa pagkolekta ng anonimong datos ng paggamit at ng mga crash ay ang aming **lehitimong interes** na panatilihing matatag at pagbutihin ang Whittle (Art. 6(1)(f) GDPR). Kapag gumawa kayo ng link, iniimbak namin ang naka-encrypt na app para maibigay ang pagbabahaging hiniling ninyo (Art. 6(1)(b) GDPR).
 
 ## Inyong mga karapatan {#your-rights}
 

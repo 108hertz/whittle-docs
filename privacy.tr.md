@@ -1,10 +1,10 @@
 # Gizlilik Politikası
 
-**Yürürlük tarihi:** 30 Aralık 2026
+**Yürürlük tarihi:** 1 Ocak 2027
 
 *Bu çeviri kolaylık sağlamak amacıyla sunulmaktadır. [İngilizce sürüm](privacy.html) ile arasında bir farklılık bulunması hâlinde İngilizce sürüm esas alınır.*
 
-Whittle ("uygulama", "biz") basit bir ilke üzerine kurulmuştur: **çalışmalarınız cihazınızda kalır.** Hesap yoktur, bulut eşitlemesi yoktur ve oluşturduğunuz uygulamaları gören, bize ait hiçbir sunucu yoktur.
+Whittle ("uygulama", "biz") basit bir ilke üzerine kurulmuştur: **siz paylaşmadıkça çalışmalarınız cihazınızda kalır.** Hesap yoktur, bulut eşitlemesi yoktur ve oluşturduğunuz uygulamaları okuyabilen, bize ait hiçbir sunucu yoktur.
 
 Uygulamanın çalışmaya devam etmesi için az miktarda **anonim kullanım ve çökme verisi** topluyoruz. Bu politika, bu verilerin tam olarak ne olduğunu, ne olmadığını ve kimlere ulaştığını açıklar.
 
@@ -12,14 +12,14 @@ Uygulamanın çalışmaya devam etmesi için az miktarda **anonim kullanım ve �
 
 | | |
 |---|---|
-| **Uygulamalarınız, kodları ve verileri** | Cihazınızda kalır. Bize hiçbir zaman ulaşmaz. |
+| **Uygulamalarınız, kodları ve verileri** | Cihazınızda kalır. Bir uygulamayı bağlantıyla paylaşırsanız, okuyamadığımız şifrelenmiş bir kopyasını 7 gün saklarız. |
 | **Anonim kullanım ve çökme verileri** | Hangi ekranların kullanıldığını görebilmek ve çökmeleri giderebilmek için Google Firebase aracılığıyla toplanır. |
 | **Hesaplar, adlar, e-posta, kişiler, konum, reklamlar** | Toplanmaz. Reklam yoktur, veri satışı yoktur, kullanıcı profili oluşturma yoktur. |
 | **Kamera, mikrofon, konum** | Yalnızca eklediğiniz uygulamalar için ve yalnızca o uygulamaya izin verdikten sonra. Whittle bunların hiçbirini bize ya da başka bir yere göndermez. |
 
 ## Cihazınızda kalanlar
 
-Whittle'da oluşturduğunuz her şey — oluşturduğunuz veya içe aktardığınız uygulamalar, bunların kodu (HTML, CSS, JavaScript), bu uygulamaların kaydettiği tüm veriler, kitaplığınız ve ayarlarınız — **yerel olarak, uygulamanın özel depolama alanında** saklanır. Bunları hiçbir zaman görmeyiz ve hiçbir zaman karşıya yüklenmezler.
+Whittle'da oluşturduğunuz her şey — oluşturduğunuz veya içe aktardığınız uygulamalar, bunların kodu (HTML, CSS, JavaScript), bu uygulamaların kaydettiği tüm veriler, kitaplığınız ve ayarlarınız — **yerel olarak, uygulamanın özel depolama alanında** saklanır. Bunları hiçbir zaman görmeyiz. Yalnızca bağlantıyla paylaşmayı seçtiğiniz bir uygulama, şifrelenmiş olarak karşıya yüklenir (bkz. [Paylaşılan bağlantılar](#shared-links)).
 
 Çalışmalarınız yalnızca cihazınızda bulunduğundan:
 
@@ -62,7 +62,7 @@ Herhangi bir özel kullanıcı özelliği **tanımlamıyoruz** ve reklam kimliğ
 
 Whittle çöktüğünde veya dahili bir hatayla karşılaştığında, sorunu giderebilmemiz için Crashlytics bir rapor oluşturur. Rapor; yığın izini (stack trace), uygulama ve işletim sistemi sürümünü, çökme anındaki cihaz durumunu, rastgele oluşturulan bir Crashlytics kurulum kimliğini ve iz kayıtları (breadcrumb) olarak Whittle'ın kendi son uyarı ve hata günlüğü satırlarını içerir.
 
-Bu iz kayıtları, sizin içeriğiniz değil, Whittle tarafından yazılan tanılama mesajlarıdır. Ancak bunlar, yüklediğiniz bir uygulamanın dahili tanımlayıcısından veya depolama yolundan söz edebilir ya da o uygulamanın kendi JavaScript kodunun ürettiği bir hata mesajını tekrarlayabilir. Oluşturduğunuz uygulamaların kodunu, bu uygulamaların depoladığı verileri veya yazdığınız istemleri hiçbir zaman karşıya yüklemeyiz.
+Bu iz kayıtları, sizin içeriğiniz değil, Whittle tarafından yazılan tanılama mesajlarıdır. Ancak bunlar, yüklediğiniz bir uygulamanın dahili tanımlayıcısından veya depolama yolundan söz edebilir ya da o uygulamanın kendi JavaScript kodunun ürettiği bir hata mesajını tekrarlayabilir. Çökme raporları, oluşturduğunuz uygulamaların kodunu, bu uygulamaların depoladığı verileri veya yazdığınız istemleri hiçbir zaman içermez.
 
 ### Anlık bildirimler (Firebase Cloud Messaging)
 
@@ -79,7 +79,7 @@ Bildirimlere izin verirseniz, uygulamayla ilgili ara sıra duyurular gönderebil
 - Ad, e-posta adresi, telefon numarası veya herhangi bir türde hesap yoktur — kayıt olma yoktur.
 - Kesin konum, kişiler, fotoğraflar, takvim veya mikrofon verisi yoktur.
 - Eklediğiniz uygulamalardan kamera görüntüsü, mikrofon sesi veya konum yok — bunlar yalnızca izin verdiğiniz uygulamaya gider (bkz. [Kamera, mikrofon ve konum](#camera-microphone-location)).
-- Oluşturduğunuz uygulamaların içeriği, yazdığınız istemler veya uygulamalarınızın depoladığı veriler yoktur.
+- Oluşturduğunuz uygulamaların içeriği, yazdığınız istemler veya uygulamalarınızın depoladığı veriler yoktur. Bağlantıyla paylaştığınız bir uygulama bize şifrelenmiş olarak ulaşır, bu yüzden onu okuyamayız (bkz. [Paylaşılan bağlantılar](#shared-links)).
 - Reklam kimliği yoktur, uygulamalar veya siteler arası izleme yoktur, reklam ağı yoktur.
 - Kişisel bilgileri satmayız veya paylaşmayız ve verilerinizi yapay zekâ modellerini eğitmek için kullanmayız.
 
@@ -97,6 +97,19 @@ Whittle, uygulama oluşturma istemini halihazırda kullandığınız üçüncü 
 
 Keşfet'i açtığınızda Whittle, hazır uygulamaların listesini web sitemiz **zerobeat.space** üzerinden, günde en fazla yaklaşık bir kez indirir. Bu uygulamalardan birini önizler veya eklerseniz Whittle onu da oradan indirir. Bu indirmeler herhangi bir tanımlayıcı ya da siz veya uygulamalarınız hakkında bilgi içermez. Her web sitesinde olduğu gibi, barındırma sağlayıcımız Cloudflare dosyaları iletmek için IP adresinizi alır.
 
+### Paylaşılan bağlantılar {#shared-links}
+
+Bir uygulamayı paylaşırken bağlantı oluşturmak ile dosya göndermek arasında seçim yaparsınız. Dosya gönderirseniz bize hiçbir şey yüklenmez.
+
+**Bağlantı oluşturmayı** seçerseniz Whittle, uygulamanın bir kopyasını cihazınızda şifreler ve Cloudflare tarafından işletilen **zerobeat.space** üzerindeki depolama alanımıza yükler:
+
+- **İçinde ne var:** uygulamanın kodu, adı ve simgesi. Uygulamaya kaydettiğiniz veriler dahil değildir, ancak uygulamanın kendi kodunda yazılı olan her şey dahildir.
+- **Kim açabilir:** bağlantıya sahip olan herkes. Uygulamanın şifresini çözen anahtar bağlantının bir parçasıdır ve sunucumuza hiçbir zaman gönderilmez; bu yüzden dosyayı okuyamayız.
+- **Ne kadar süre:** kopya 7 gün sonra otomatik olarak silinir. Daha erken silinmesini isterseniz, bağlantının **#** işaretinden önceki kısmıyla [bize ulaşın](#contact).
+- **Başka ne alırız:** kimliğinizi belirten hiçbir şey. Cloudflare, dosyayı iletmek için IP adresinizi ve bağlantıyı açan herkesin IP adresini alır. Bu adres, art arda çok fazla yüklemeyi sınırlamak için de kısa süreliğine kullanılabilir.
+
+Biri paylaşılan bir uygulamayı bize bildirirse e-postası bağlantının tamamını içerir; böylece o uygulamayı incelemek için açabiliriz.
+
 ### Yüklediğiniz uygulamalar
 
 Oluşturduğunuz veya içe aktardığınız bir uygulama, korumalı alanda (sandbox) çalışan bir web görünümünde yürütülür ve kodu bunu gerektiriyorsa kendi ağ isteklerini yapabilir. Whittle bu trafiği izlemez, bir ara sunucu üzerinden geçirmez veya günlüğe kaydetmez — ancak bu trafiğin güvenilirliğine de kefil olamaz. Yapay zekâdan veya üçüncü bir taraftan gelen kodu yüklemeden önce inceleyin. Bir uygulamanın kameranızı, mikrofonunuzu veya konumunuzu kullanmasına izin verirseniz, bunlarla ne yaptığı için de aynısı geçerlidir — bkz. [Kamera, mikrofon ve konum](#camera-microphone-location).
@@ -109,6 +122,7 @@ Oluşturduğunuz veya içe aktardığınız bir uygulama, korumalı alanda (sand
 | Firebase Crashlytics | Bir çökme veya dahili hata olduğunda | Yığın izi, cihaz durumu, uygulama günlüğü iz kayıtları, kurulum kimliği |
 | Firebase Cloud Messaging | Bildirimlere izin verirseniz | Bir cihaz kayıt belirteci |
 | zerobeat.space (Cloudflare üzerinde barındırılır) | Keşfet'i açtığınızda veya indirilen bir uygulamayı önizlediğinizde ya da eklediğinizde | IP adresiniz ve hangi dosyanın istendiği |
+| zerobeat.space üzerindeki paylaşılan bağlantılar (Cloudflare üzerinde barındırılır) | Yalnızca bir uygulamayı paylaşmak için bağlantı oluşturursanız veya böyle bir bağlantıyı açarsanız | Şifrelenmiş uygulama ve bağlantıyı oluşturan veya açan kişinin IP adresi |
 | Google Forms | Yalnızca geri bildirim gönderirseniz | Forma yazdığınız her şey |
 | Harici yapay zekâ asistanları | Yalnızca yapay zekâ iş akışını kullanırsanız | Onlarla bizzat sizin paylaştığınız her şey |
 | Google Play / Apple App Store | Uygulamanın yüklenmesi ve güncellenmesi | Google'ın ve Apple'ın kendi politikalarına tabidir |
@@ -119,9 +133,10 @@ Analiz ve çökme verileri, hizmet sağlayıcımız olarak **Google LLC** taraf�
 
 - Analiz verileri, Google'ın uygulama örneği verileri için varsayılan saklama süresine uygun olarak, Firebase projemizde belirlenen süre boyunca saklanır.
 - Çökme raporları Crashlytics tarafından yaklaşık 90 gün boyunca saklanır.
+- Bağlantıyla paylaşılan uygulamalar Cloudflare tarafından, muhtemelen ülkeniz dışındaki sunucularda saklanır ve 7 gün sonra silinir.
 - Toplulaştırılmış ve kimlik belirlemeyen istatistikler daha uzun süre saklanabilir.
 
-AEA'da (Avrupa Ekonomik Alanı) veya Birleşik Krallık'ta bulunuyorsanız, anonim kullanım ve çökme verilerini toplamamızın hukuki dayanağı, Whittle'ı istikrarlı tutma ve geliştirme konusundaki **meşru menfaatimizdir** (GDPR Madde 6(1)(f)).
+AEA'da (Avrupa Ekonomik Alanı) veya Birleşik Krallık'ta bulunuyorsanız, anonim kullanım ve çökme verilerini toplamamızın hukuki dayanağı, Whittle'ı istikrarlı tutma ve geliştirme konusundaki **meşru menfaatimizdir** (GDPR Madde 6(1)(f)). Bağlantı oluşturduğunuzda, istediğiniz paylaşımı sağlamak için şifrelenmiş uygulamayı saklarız (GDPR Madde 6(1)(b)).
 
 ## Haklarınız {#your-rights}
 

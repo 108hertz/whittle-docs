@@ -1,10 +1,10 @@
 # Personvernerklæring
 
-**Gjelder fra:** 30. desember 2026
+**Gjelder fra:** 1. januar 2027
 
 *Dette er en oversettelse som tilbys av praktiske hensyn. Dersom den avviker fra den [engelske versjonen](privacy.html), er det den engelske versjonen som gjelder.*
 
-Whittle («appen», «vi») er bygget rundt et enkelt prinsipp: **arbeidet ditt blir på enheten din.** Det finnes ingen kontoer, ingen skysynkronisering og ingen servere hos oss som noen gang ser appene du lager.
+Whittle («appen», «vi») er bygget rundt et enkelt prinsipp: **arbeidet ditt blir på enheten din med mindre du deler det.** Det finnes ingen kontoer, ingen skysynkronisering og ingen servere hos oss som kan lese appene du lager.
 
 For at appen skal fungere, samler vi inn en liten mengde **anonyme bruks- og krasjdata**. Denne erklæringen forklarer nøyaktig hva dette er, hva det ikke er, og hvem som mottar det.
 
@@ -12,14 +12,14 @@ For at appen skal fungere, samler vi inn en liten mengde **anonyme bruks- og kra
 
 | | |
 |---|---|
-| **Appene dine, koden deres og dataene deres** | Blir på enheten din. Vi mottar dem aldri. |
+| **Appene dine, koden deres og dataene deres** | Blir på enheten din. Hvis du deler en app med en lenke, oppbevarer vi en kryptert kopi som vi ikke kan lese, i 7 dager. |
 | **Anonyme bruks- og krasjdata** | Samles inn via Google Firebase, slik at vi kan se hvilke skjermbilder som brukes, og rette krasj. |
 | **Kontoer, navn, e-post, kontakter, posisjon, annonser** | Samles ikke inn. Ingen annonsering, ingen salg av data, ingen profilering av brukere. |
 | **Kamera, mikrofon, posisjon** | Bare for apper du legger til, og først etter at du har tillatt det for den appen. Whittle sender aldri noe av det til oss eller andre steder. |
 
 ## Hva som blir på enheten din
 
-Alt du lager i Whittle – appene du bygger eller importerer, koden deres (HTML, CSS, JavaScript), alle data disse appene lagrer, biblioteket ditt og innstillingene dine – lagres **lokalt, i appens private lagringsområde**. Vi ser det aldri, og det lastes aldri opp.
+Alt du lager i Whittle – appene du bygger eller importerer, koden deres (HTML, CSS, JavaScript), alle data disse appene lagrer, biblioteket ditt og innstillingene dine – lagres **lokalt, i appens private lagringsområde**. Vi ser det aldri. Bare en app du velger å dele med en lenke, lastes opp, og den er kryptert (se [Delte lenker](#shared-links)).
 
 Fordi arbeidet ditt bare finnes på enheten din:
 
@@ -62,7 +62,7 @@ Vi angir **ingen** egendefinerte brukeregenskaper, og vi samler ikke inn noen an
 
 Når Whittle krasjer eller får en intern feil, oppretter Crashlytics en rapport slik at vi kan rette feilen. En rapport inneholder stakksporingen, app- og OS-versjon, enhetens tilstand på tidspunktet for krasjet, en tilfeldig generert Crashlytics-installasjons-ID og Whittles egne nylige advarsels- og feillogglinjer som brødsmuler.
 
-Disse brødsmulene er diagnostiske meldinger skrevet av Whittle, ikke innholdet ditt. De kan likevel nevne den interne identifikatoren eller lagringsbanen til en app du har installert, eller gjengi en feilmelding produsert av appens egen JavaScript. Vi laster aldri opp koden til appene du lager, dataene de lagrer, eller instruksjonene du skriver.
+Disse brødsmulene er diagnostiske meldinger skrevet av Whittle, ikke innholdet ditt. De kan likevel nevne den interne identifikatoren eller lagringsbanen til en app du har installert, eller gjengi en feilmelding produsert av appens egen JavaScript. Krasjrapporter inneholder aldri koden til appene du lager, dataene de lagrer, eller instruksjonene du skriver.
 
 ### Push-varsler (Firebase Cloud Messaging)
 
@@ -79,7 +79,7 @@ Det finnes foreløpig ingen bryter i appen for å deaktivere analyse eller krasj
 - Ikke navn, e-postadresse, telefonnummer eller konto av noe slag – det finnes ingen registrering.
 - Ikke nøyaktig posisjon, kontakter, bilder, kalender eller mikrofondata.
 - Ingen bilder fra kameraet, lyd fra mikrofonen eller posisjon fra appene du legger til – de går bare til appen du har gitt lov (se [Kamera, mikrofon og posisjon](#camera-microphone-location)).
-- Ikke innholdet i appene du lager, instruksjonene du skriver, eller dataene appene dine lagrer.
+- Ikke innholdet i appene du lager, instruksjonene du skriver, eller dataene appene dine lagrer. En app du deler med en lenke, kommer kryptert til oss, så vi kan ikke lese den (se [Delte lenker](#shared-links)).
 - Ingen annonse-ID, ingen sporing på tvers av apper eller nettsteder, ingen annonsenettverk.
 - Vi selger eller deler ikke personopplysninger, og vi bruker ikke dataene dine til å trene KI-modeller.
 
@@ -97,6 +97,19 @@ Whittle kan overlevere en instruksjon for å bygge en app til en tredjeparts KI-
 
 Når du åpner Utforsk, laster Whittle ned listen over ferdige apper fra nettstedet vårt, **zerobeat.space**, høyst omtrent én gang om dagen. Hvis du forhåndsviser eller legger til en av disse appene, laster Whittle den også ned derfra. Nedlastingene inneholder ingen identifikator og ingenting om deg eller appene dine. Som med alle nettsteder mottar vertsleverandøren vår, Cloudflare, IP-adressen din for å kunne levere filene.
 
+### Delte lenker {#shared-links}
+
+Når du deler en app, velger du mellom å opprette en lenke og å sende en fil. Hvis du sender en fil, lastes ingenting opp til oss.
+
+Hvis du velger å **opprette en lenke**, krypterer Whittle en kopi av appen på enheten din og laster den opp til lagringen vår på **zerobeat.space**, som driftes av Cloudflare:
+
+- **Hva den inneholder:** appens kode, navn og ikon. Dataene du har lagret i appen, er ikke med, men alt som er skrevet inn i selve koden til appen, er det.
+- **Hvem som kan åpne den:** alle som har lenken. Nøkkelen som dekrypterer appen, er en del av lenken og sendes aldri til serveren vår, så vi kan ikke lese filen.
+- **Hvor lenge:** kopien slettes automatisk etter 7 dager. Vil du ha den slettet før, kan du [kontakte oss](#contact) med den delen av lenken som står før **#**.
+- **Hva vi ellers mottar:** ingenting som identifiserer deg. Cloudflare mottar IP-adressen din for å kunne overføre filen, og IP-adressen til alle som åpner lenken. Den kan også brukes kortvarig til å begrense for mange opplastinger på rad.
+
+Hvis noen rapporterer en delt app til oss, inneholder e-posten deres hele lenken, slik at vi da kan åpne appen og kontrollere den.
+
 ### Apper du installerer
 
 En app du lager eller importerer, kjører i en isolert nettvisning (sandkasse) og kan sende egne nettverksforespørsler dersom koden gjør det. Whittle overvåker, videreformidler eller logger ikke denne trafikken – men kan heller ikke gå god for den. Gå gjennom kode fra en KI eller en tredjepart før du installerer den. Hvis du lar en app bruke kameraet, mikrofonen eller posisjonen din, gjelder det samme for hva den gjør med dem – se [Kamera, mikrofon og posisjon](#camera-microphone-location).
@@ -109,6 +122,7 @@ En app du lager eller importerer, kjører i en isolert nettvisning (sandkasse) o
 | Firebase Crashlytics | Ved krasj eller intern feil | Stakksporing, enhetens tilstand, brødsmuler fra appens logg, installasjons-ID |
 | Firebase Cloud Messaging | Hvis du tillater varsler | Et registreringstoken for enheten |
 | zerobeat.space (driftet av Cloudflare) | Når du åpner Utforsk, eller forhåndsviser eller legger til en nedlastet app | IP-adressen din og hvilken fil som hentes |
+| Delte lenker på zerobeat.space (driftet av Cloudflare) | Bare hvis du oppretter en lenke for å dele en app, eller åpner en | Den krypterte appen og IP-adressen til den som oppretter eller åpner lenken |
 | Google Forms | Bare hvis du sender tilbakemelding | Det du skriver i skjemaet |
 | Eksterne KI-assistenter | Bare hvis du bruker KI-arbeidsflyten | Det du selv deler med dem |
 | Google Play / Apple App Store | Ved installasjon og oppdatering av appen | Underlagt Googles og Apples egne retningslinjer |
@@ -119,9 +133,10 @@ Analyse- og krasjdata behandles av **Google LLC** som vår tjenesteleverandør, 
 
 - Analysedata oppbevares i perioden som er angitt i Firebase-prosjektet vårt, i tråd med Googles standard oppbevaringstid for data om appinstanser.
 - Krasjrapporter oppbevares av Crashlytics i omtrent 90 dager.
+- Apper som deles med en lenke, lagres av Cloudflare, muligens på servere utenfor landet ditt, og slettes etter 7 dager.
 - Aggregert statistikk som ikke kan identifisere noen, kan oppbevares lenger.
 
-Befinner du deg i EØS eller Storbritannia, er vårt behandlingsgrunnlag for innsamling av anonyme bruks- og krasjdata vår **berettigede interesse** i å holde Whittle stabil og forbedre den (personvernforordningen (GDPR) art. 6 nr. 1 bokstav f).
+Befinner du deg i EØS eller Storbritannia, er vårt behandlingsgrunnlag for innsamling av anonyme bruks- og krasjdata vår **berettigede interesse** i å holde Whittle stabil og forbedre den (personvernforordningen (GDPR) art. 6 nr. 1 bokstav f). Når du oppretter en lenke, lagrer vi den krypterte appen for å levere delingen du har bedt om (personvernforordningen (GDPR) art. 6 nr. 1 bokstav b).
 
 ## Dine rettigheter {#your-rights}
 
